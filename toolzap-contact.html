@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="Contact ToolZap — questions, tool suggestions, or bug reports. Email aftabarabdalla@gmail.com or follow us on Facebook, YouTube and TikTok." />
+    <link rel="icon" href="data:," />
+    <title>Contact — ToolZap</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --green-900:#0b3d2e;
+        --green-800:#0e4d3a;
+        --green-700:#14634b;
+        --green-600:#1a7a5c;
+        --green-100:#e3f2ea;
+        --green-50:#f0f8f3;
+        --accent:#f5b921;
+        --ink:#16211c;
+        --muted:#52635a;
+        --line:#dde7e0;
+        --white:#ffffff;
+        --radius:16px;
+      }
+      *{box-sizing:border-box}
+      html{-webkit-text-size-adjust:100%}
+      body{
+        margin:0;
+        font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+        color:var(--ink);
+        background:var(--white);
+        line-height:1.6;
+        display:flex;
+        flex-direction:column;
+        min-height:100vh;
+      }
+      a{color:var(--green-700)}
+      a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+      /* ---------- Header ---------- */
+      .site-header{
+        background:var(--green-900);
+        color:var(--white);
+      }
+      .header-inner{
+        max-width:960px;margin:0 auto;
+        padding:18px 24px;
+        display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+      }
+      .logo{
+        display:inline-flex;align-items:center;gap:10px;
+        color:var(--white);text-decoration:none;
+        font-size:1.45rem;font-weight:800;letter-spacing:-.02em;
+        min-height:44px;padding:4px 2px;
+      }
+      .logo .bolt{
+        display:inline-flex;align-items:center;justify-content:center;
+        width:36px;height:36px;border-radius:10px;
+        background:var(--accent);color:var(--green-900);flex:none;
+      }
+      .logo .bolt svg{width:20px;height:20px;display:block}
+      .logo em{font-style:normal;color:var(--accent)}
+      .header-nav{display:flex;gap:6px;flex-wrap:wrap}
+      .header-nav a{
+        color:#cfe6da;text-decoration:none;font-weight:600;font-size:.95rem;
+        padding:10px 14px;border-radius:999px;min-height:44px;
+        display:inline-flex;align-items:center;
+      }
+      .header-nav a:hover{background:rgba(255,255,255,.1);color:#fff}
+      .header-nav a[aria-current="page"]{background:rgba(255,255,255,.14);color:#fff}
+
+      /* ---------- Content ---------- */
+      main{flex:1;width:100%}
+      .wrap{max-width:960px;margin:0 auto;padding:56px 24px 72px}
+      h1{
+        font-size:clamp(2rem,5vw,2.75rem);line-height:1.12;letter-spacing:-.025em;
+        margin:0 0 14px;font-weight:800;color:var(--green-900);
+      }
+      .lede{font-size:1.13rem;color:var(--muted);margin:0 0 40px;max-width:42rem}
+      h2{
+        font-size:1.3rem;font-weight:800;letter-spacing:-.015em;
+        color:var(--green-900);margin:0 0 8px;
+      }
+      section{margin-top:44px}
+      section:first-of-type{margin-top:0}
+      p{margin:0 0 14px}
+      .muted{color:var(--muted)}
+
+      .email-card{
+        background:var(--green-50);
+        border:1px solid var(--green-100);
+        border-radius:var(--radius);
+        padding:32px;
+      }
+      .email-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+      .btn-email{
+        display:inline-flex;align-items:center;gap:10px;
+        background:var(--green-700);color:#fff;text-decoration:none;
+        font-weight:700;font-size:1.02rem;
+        padding:14px 24px;border-radius:12px;min-height:52px;
+        word-break:break-all;
+        transition:background .15s ease;
+      }
+      .btn-email:hover{background:var(--green-800)}
+      .btn-email svg{width:20px;height:20px;flex:none}
+      .btn-copy{
+        display:inline-flex;align-items:center;gap:8px;
+        background:#fff;color:var(--green-800);
+        border:1.5px solid var(--green-700);
+        font:inherit;font-weight:700;font-size:.98rem;
+        padding:13px 20px;border-radius:12px;min-height:52px;cursor:pointer;
+        transition:background .15s ease;
+      }
+      .btn-copy:hover{background:var(--green-100)}
+      .btn-copy svg{width:18px;height:18px;flex:none}
+      .copy-status{font-size:.92rem;color:var(--green-700);font-weight:600;margin:12px 0 0;min-height:1.4em}
+
+      .social-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+      .social-btn{
+        display:inline-flex;align-items:center;gap:11px;
+        text-decoration:none;font-weight:700;font-size:1rem;
+        padding:13px 22px 13px 16px;border-radius:12px;min-height:52px;
+        color:#fff;transition:filter .15s ease,transform .15s ease;
+      }
+      .social-btn:hover{filter:brightness(1.1)}
+      .social-btn svg{width:22px;height:22px;flex:none;display:block}
+      .social-btn small{display:block;font-weight:500;font-size:.8rem;opacity:.85;line-height:1.25}
+      .social-btn .label{line-height:1.25;text-align:left}
+      .btn-facebook{background:#1877f2}
+      .btn-youtube{background:#e62117}
+      .btn-tiktok{background:#111111}
+
+      .tips{
+        list-style:none;margin:20px 0 0;padding:0;
+        display:grid;grid-template-columns:repeat(3,1fr);gap:14px;
+      }
+      .tips li{
+        border:1px solid var(--line);border-radius:var(--radius);
+        padding:22px;background:#fff;
+      }
+      .tips .num{
+        display:inline-flex;align-items:center;justify-content:center;
+        width:32px;height:32px;border-radius:50%;
+        background:var(--green-900);color:var(--accent);
+        font-weight:800;font-size:.95rem;margin-bottom:12px;
+      }
+      .tips strong{display:block;color:var(--green-900);margin-bottom:4px}
+      .tips span{color:var(--muted);font-size:.95rem}
+
+      /* ---------- Footer ---------- */
+      .site-footer{background:var(--green-900);color:#cfe6da}
+      .footer-inner{
+        max-width:960px;margin:0 auto;padding:36px 24px 40px;
+        display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center;
+      }
+      .footer-logo{
+        display:inline-flex;align-items:center;gap:9px;color:#fff;text-decoration:none;
+        font-weight:800;font-size:1.2rem;letter-spacing:-.02em;min-height:44px;padding:4px 2px;
+      }
+      .footer-logo .bolt{
+        display:inline-flex;align-items:center;justify-content:center;
+        width:30px;height:30px;border-radius:8px;background:var(--accent);color:var(--green-900);
+      }
+      .footer-logo .bolt svg{width:17px;height:17px;display:block}
+      .footer-logo em{font-style:normal;color:var(--accent)}
+      .footer-nav{display:flex;gap:8px 26px;flex-wrap:wrap;justify-content:center}
+      .footer-nav a{
+        color:#cfe6da;text-decoration:none;font-weight:600;
+        padding:10px 6px;min-height:44px;display:inline-flex;align-items:center;
+      }
+      .footer-nav a:hover{color:#fff;text-decoration:underline}
+      .footer-nav a[aria-current="page"]{color:#fff}
+      .copyright{margin:0;font-size:.9rem;color:#9dbfae}
+
+      @media (max-width:720px){
+        .wrap{padding:40px 20px 56px}
+        .header-inner{padding:14px 20px}
+        .header-nav{display:none}
+        .email-card{padding:24px 20px}
+        .btn-email,.btn-copy{width:100%;justify-content:center}
+        .social-btn{flex:1 1 100%}
+        .tips{grid-template-columns:1fr}
+      }
+      @media (prefers-reduced-motion:reduce){
+        *{transition:none !important}
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="https://toolzap.top/" aria-label="ToolZap — home">
+          <span class="bolt" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg>
+          </span>
+          <span>Tool<em>Zap</em></span>
+        </a>
+        <nav class="header-nav" aria-label="Site">
+          <a href="/">Home</a>
+          <a href="/about.html">About</a>
+          <a href="/contact.html" aria-current="page">Contact</a>
+          <a href="/privacy-policy.html">Privacy Policy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="wrap">
+        <h1>Contact Us</h1>
+        <p class="lede">Have a question, a suggestion for a new tool, or found a problem with one of the tools? We&rsquo;d love to hear from you.</p>
+
+        <section aria-labelledby="email-heading">
+          <div class="email-card">
+            <h2 id="email-heading">Email us</h2>
+            <p class="muted">The best way to reach us is by email. We usually reply within a few days.</p>
+            <div class="email-actions">
+              <a class="btn-email" href="mailto:aftabarabdalla@gmail.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                aftabarabdalla@gmail.com
+              </a>
+              <button class="btn-copy" type="button" id="copy-email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                Copy email
+              </button>
+            </div>
+            <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+          </div>
+        </section>
+
+        <section aria-labelledby="social-heading">
+          <h2 id="social-heading">Follow us on social media</h2>
+          <p class="muted">You can also find us here:</p>
+          <div class="social-row">
+            <a class="social-btn btn-facebook" href="https://www.facebook.com/aftaba2x/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>
+              <span class="label">Facebook<small>@aftaba2x</small></span>
+            </a>
+            <a class="social-btn btn-youtube" href="https://www.youtube.com/user/aftaba2x" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg>
+              <span class="label">YouTube<small>@aftaba2x</small></span>
+            </a>
+            <a class="social-btn btn-tiktok" href="https://www.tiktok.com/@sarkar_aftab" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2 1.8 3.6 3.9 3.9v3c-1.5 0-2.9-.5-3.9-1.3v6.6c0 3.4-2.4 5.8-5.6 5.8A5.5 5.5 0 0 1 5.5 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .9-3 2.4 0 1.4 1.1 2.5 2.5 2.5 1.5 0 2.6-1.1 2.6-2.9V3h3z"/></svg>
+              <span class="label">TikTok<small>@sarkar_aftab</small></span>
+            </a>
+          </div>
+        </section>
+
+        <section aria-labelledby="before-heading">
+          <h2 id="before-heading">Before you write</h2>
+          <p class="muted">If a tool isn&rsquo;t working, please tell us the following — that helps us fix it faster:</p>
+          <ul class="tips">
+            <li>
+              <span class="num" aria-hidden="true">1</span>
+              <strong>Which tool it is</strong>
+              <span>The name of the tool where you ran into the problem.</span>
+            </li>
+            <li>
+              <span class="num" aria-hidden="true">2</span>
+              <strong>What you tried</strong>
+              <span>What you did, and what happened instead of what you expected.</span>
+            </li>
+            <li>
+              <span class="num" aria-hidden="true">3</span>
+              <strong>Your device &amp; browser</strong>
+              <span>For example, an Android phone with Chrome, or a laptop with Safari.</span>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="footer-logo" href="https://toolzap.top/" aria-label="ToolZap — home">
+          <span class="bolt" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg>
+          </span>
+          <span>Tool<em>Zap</em></span>
+        </a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/">Home</a>
+          <a href="/about.html">About</a>
+          <a href="/contact.html" aria-current="page">Contact</a>
+          <a href="/privacy-policy.html">Privacy Policy</a>
+        </nav>
+        <p class="copyright">&copy; <span id="year">2026</span> ToolZap. Free online tools, right in your browser.</p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      var copyBtn = document.getElementById('copy-email');
+      var copyStatus = document.getElementById('copy-status');
+      copyBtn.addEventListener('click', function () {
+        var email = 'aftabarabdalla@gmail.com';
+        function done() {
+          copyStatus.textContent = 'Copied — ' + email;
+          setTimeout(function () { copyStatus.textContent = ''; }, 4000);
+        }
+        function fallback() {
+          var ta = document.createElement('textarea');
+          ta.value = email;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'absolute';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); done(); }
+          catch (e) { copyStatus.textContent = email; }
+          document.body.removeChild(ta);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(done, fallback);
+        } else {
+          fallback();
+        }
+      });
+    </script>
+  </body>
+</html>

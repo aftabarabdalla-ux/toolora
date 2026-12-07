@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="About ToolZap — a free collection of 23 everyday online tools. No sign-up, no paywalls, works right in your browser." />
+<link rel="icon" href="data:," />
+<title>About — ToolZap</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#0b3d2e;
+    --green-deep:#082e22;
+    --green-soft:#e8f3ee;
+    --lime:#b8e62e;
+    --lime-dark:#5a8a00;
+    --ink:#16211c;
+    --muted:#52635a;
+    --line:#dde7e0;
+    --white:#ffffff;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--white);
+    color:var(--ink);
+    font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--green)}
+  /* ---------- Header ---------- */
+  header{
+    background:var(--green);
+    color:#fff;
+  }
+  .header-inner{
+    max-width:980px;margin:0 auto;padding:0 20px;
+    min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  }
+  .logo{
+    display:inline-flex;align-items:center;gap:10px;
+    color:#fff;text-decoration:none;
+    font-family:"Sora",sans-serif;font-weight:800;font-size:1.45rem;letter-spacing:-.02em;
+    min-height:44px;padding:6px 2px;
+  }
+  .logo .zap{color:var(--lime)}
+  .logo-mark{
+    width:34px;height:34px;flex:0 0 34px;border-radius:9px;
+    background:var(--lime);display:grid;place-items:center;
+  }
+  .logo-mark svg{width:19px;height:19px;fill:var(--green)}
+  nav.main-nav{display:flex;gap:4px}
+  nav.main-nav a{
+    color:#d9ece2;text-decoration:none;font-weight:600;font-size:.95rem;
+    padding:10px 13px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center;
+  }
+  nav.main-nav a:hover{background:rgba(255,255,255,.1);color:#fff}
+  nav.main-nav a[aria-current="page"]{color:#fff;background:rgba(255,255,255,.14)}
+  @media (max-width:560px){ nav.main-nav a{padding:10px 8px;font-size:.9rem} }
+  @media (max-width:430px){ nav.main-nav a.hide-sm{display:none} }
+
+  /* ---------- Content ---------- */
+  main{max-width:860px;margin:0 auto;padding:52px 20px 72px}
+  h1{
+    font-family:"Sora",sans-serif;font-weight:800;letter-spacing:-.025em;
+    font-size:clamp(2rem,5.5vw,2.9rem);line-height:1.12;margin:0 0 18px;color:var(--green);
+  }
+  h2{
+    font-family:"Sora",sans-serif;font-weight:700;letter-spacing:-.015em;
+    font-size:1.45rem;line-height:1.25;margin:0 0 12px;color:var(--green);
+  }
+  p{margin:0 0 16px;color:#2c3a33}
+  .lead{font-size:1.14rem;line-height:1.7;color:#24352c}
+  .lead strong{color:var(--green)}
+
+  .stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:14px;
+    margin:32px 0 8px;
+  }
+  .stat{
+    background:var(--green-soft);border:1px solid var(--line);border-radius:14px;
+    padding:20px 18px;text-align:center;
+  }
+  .stat .num{
+    font-family:"Sora",sans-serif;font-weight:800;font-size:1.7rem;line-height:1;
+    color:var(--green);display:block;margin-bottom:6px;
+  }
+  .stat .label{font-size:.9rem;font-weight:600;color:var(--muted)}
+  @media (max-width:520px){
+    .stats{grid-template-columns:1fr 1fr 1fr;gap:9px}
+    .stat{padding:16px 8px}
+    .stat .num{font-size:1.35rem}
+    .stat .label{font-size:.8rem}
+  }
+
+  section{margin-top:48px}
+  .rule{border:0;border-top:1px solid var(--line);margin:48px 0 0}
+
+  /* What you can do */
+  .do-list{
+    list-style:none;margin:20px 0 0;padding:0;
+    display:grid;grid-template-columns:1fr 1fr;gap:12px;
+  }
+  .do-list li{
+    display:flex;gap:12px;align-items:flex-start;
+    border:1px solid var(--line);border-radius:12px;padding:16px 18px;
+    font-weight:500;color:#24352c;background:#fff;
+  }
+  .do-list .check{
+    flex:0 0 24px;width:24px;height:24px;border-radius:50%;
+    background:var(--green);display:grid;place-items:center;margin-top:1px;
+  }
+  .do-list .check svg{width:13px;height:13px;stroke:var(--lime);stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  @media (max-width:640px){ .do-list{grid-template-columns:1fr} }
+
+  /* About me */
+  .about-me{
+    display:flex;gap:22px;align-items:flex-start;
+    background:#f7faf8;border:1px solid var(--line);border-radius:16px;
+    padding:28px;
+  }
+  .avatar{
+    flex:0 0 72px;width:72px;height:72px;border-radius:50%;
+    background:var(--green);color:var(--lime);
+    font-family:"Sora",sans-serif;font-weight:800;font-size:1.5rem;
+    display:grid;place-items:center;letter-spacing:.02em;
+  }
+  .about-me h2{margin-bottom:8px}
+  .about-me p:last-of-type{margin-bottom:0}
+  .about-me a{font-weight:700;text-underline-offset:3px}
+  @media (max-width:560px){
+    .about-me{flex-direction:column;gap:16px;padding:24px 22px}
+  }
+
+  /* Social */
+  .social-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+  .social-btn{
+    display:inline-flex;align-items:center;gap:10px;
+    min-height:48px;padding:11px 20px;border-radius:999px;
+    border:1.5px solid var(--green);color:var(--green);
+    font-weight:700;font-size:.98rem;text-decoration:none;background:#fff;
+    transition:background .15s ease,color .15s ease;
+  }
+  .social-btn svg{width:20px;height:20px;fill:currentColor;flex:0 0 20px}
+  .social-btn:hover,.social-btn:focus-visible{background:var(--green);color:#fff}
+  .social-btn:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+
+  /* CTA */
+  .cta{
+    margin-top:52px;background:var(--green);border-radius:16px;
+    padding:34px 30px;text-align:center;color:#e6f2ec;
+  }
+  .cta p{color:#e6f2ec;font-size:1.08rem;margin:0 auto 20px;max-width:520px}
+  .cta a.btn{
+    display:inline-flex;align-items:center;gap:9px;
+    background:var(--lime);color:var(--green-deep);
+    font-family:"Sora",sans-serif;font-weight:800;font-size:1.02rem;
+    text-decoration:none;padding:14px 30px;border-radius:999px;min-height:52px;
+    transition:transform .15s ease,background .15s ease;
+  }
+  .cta a.btn:hover{background:#c9f04e}
+  .cta a.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  .cta a.btn svg{width:17px;height:17px;stroke:currentColor;stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .cta a.btn,.social-btn{transition:none}
+  }
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--green-deep);color:#cfe3d8}
+  .footer-inner{
+    max-width:980px;margin:0 auto;padding:34px 20px 38px;
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;
+  }
+  .footer-brand{
+    font-family:"Sora",sans-serif;font-weight:800;font-size:1.15rem;color:#fff;letter-spacing:-.02em;
+  }
+  .footer-brand .zap{color:var(--lime)}
+  .footer-links{display:flex;flex-wrap:wrap;gap:2px 6px}
+  .footer-links a{
+    color:#cfe3d8;text-decoration:none;font-weight:600;font-size:.95rem;
+    padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px;
+  }
+  .footer-links a:hover{color:#fff;background:rgba(255,255,255,.08)}
+  .footer-links a[aria-current="page"]{color:#fff;text-decoration:underline;text-underline-offset:4px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a class="logo" href="https://toolzap.top/" aria-label="ToolZap — home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg>
+      </span>
+      <span>Tool<span class="zap">Zap</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/about.html" aria-current="page">About</a>
+      <a href="/contact.html" class="hide-sm">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <h1>About ToolZap</h1>
+  <p class="lead">ToolZap is a free collection of everyday online tools — <strong>23 tools in one place</strong>. Word counters, QR code generator, password generator, calculators, unit and currency converters, PDF tools, image tools and more. Everything is free, works right in your browser, and needs no sign-up.</p>
+
+  <div class="stats">
+    <div class="stat"><span class="num">23</span><span class="label">Free tools</span></div>
+    <div class="stat"><span class="num">100%</span><span class="label">Free to use</span></div>
+    <div class="stat"><span class="num">0</span><span class="label">Sign-ups needed</span></div>
+  </div>
+
+  <section>
+    <h2>Why I built it</h2>
+    <p>I built ToolZap because useful tools should be simple, fast and free for everyone — no accounts, no paywalls, no clutter. Just open the tool you need and get your work done.</p>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <h2>What you can do on ToolZap</h2>
+    <ul class="do-list">
+      <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6"/></svg></span>Count words and characters in your text</li>
+      <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6"/></svg></span>Generate QR codes and strong passwords</li>
+      <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6"/></svg></span>Convert units, currencies and time zones</li>
+      <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6"/></svg></span>Calculate loans, discounts, GST/VAT, percentages and BMI</li>
+      <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6"/></svg></span>Format JSON, encode HTML and change text case</li>
+      <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6"/></svg></span>Work with PDFs and images — convert, merge and compress</li>
+      <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6"/></svg></span>Test your typing speed and focus with the Pomodoro timer</li>
+    </ul>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <div class="about-me">
+      <div class="avatar" aria-hidden="true">AA</div>
+      <div>
+        <h2>About me</h2>
+        <p>Hi, I'm <strong>Aftab Ahmad</strong> from Pakistan. I created ToolZap and I keep adding new tools to it. If you have an idea for a tool you'd like to see here, or you found a problem with any tool, I'd love to hear from you — just visit the <a href="/contact.html">Contact page</a>.</p>
+      </div>
+    </div>
+
+    <h2 style="margin-top:36px">Follow me</h2>
+    <p>Follow me on social media:</p>
+    <div class="social-row">
+      <a class="social-btn" href="https://www.facebook.com/aftaba2x/" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7h2.8z"/></svg>
+        Facebook
+      </a>
+      <a class="social-btn" href="https://www.youtube.com/user/aftaba2x" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.3 5 12 5 12 5s-6.3 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.5.4 7.8.4 7.8.4s6.3 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg>
+        YouTube
+      </a>
+      <a class="social-btn" href="https://www.tiktok.com/@sarkar_aftab" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2.2 1.8 3.6 4 3.9v3c-1.6 0-3-.5-4-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.3 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.5 2.5 1.5 0 2.6-1.1 2.6-2.9V3h3.2z"/></svg>
+        TikTok
+      </a>
+    </div>
+  </section>
+
+  <div class="cta">
+    <p>All tools are free to use, on any device.</p>
+    <a class="btn" href="https://toolzap.top/">Try them now
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-brand">Tool<span class="zap">Zap</span></span>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="/about.html" aria-current="page">About</a>
+      <a href="/contact.html">Contact</a>
+      <a href="/privacy-policy.html">Privacy Policy</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
