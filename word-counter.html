@@ -144,6 +144,11 @@ footer nav a:hover,footer nav a:focus-visible{color:var(--accent);text-decoratio
 @media print{body.cv-print *{visibility:hidden!important}body.cv-print #cvPreview,body.cv-print #cvPreview *{visibility:visible!important}body.cv-print #cvPreview{position:absolute!important;left:0;top:0;width:100%;border:0!important;border-radius:0!important;box-shadow:none!important}}
 
 .fulllink{display:inline-block;margin-top:10px;font-weight:800;font-size:13px;color:var(--accent)}
+
+.sig-canvas{width:100%;height:220px;background:#fff;border:2px dashed var(--line);border-radius:16px;touch-action:none;cursor:crosshair;display:block}
+.sig-tab.active{background:var(--accent)!important;color:#fff!important;border-color:var(--accent)!important}
+.inv-sec{font-size:12px;font-weight:800;letter-spacing:.12em;color:#0E7569;border-bottom:1px solid #EDE6D6;padding-bottom:4px;margin:18px 0 8px;text-transform:uppercase}
+@media print{body.inv-print *{visibility:hidden!important}body.inv-print #invPreview,body.inv-print #invPreview *{visibility:visible!important}body.inv-print #invPreview{position:absolute!important;left:0;top:0;width:100%;border:0!important;border-radius:0!important;box-shadow:none!important}}
 </style>
 <style>@media(max-width:700px){.why{grid-template-columns:1fr!important}}</style>
 </head>
@@ -185,7 +190,7 @@ footer nav a:hover,footer nav a:focus-visible{color:var(--accent);text-decoratio
   </section>
   <section style="margin-top:30px">
     <h2 style="font-family:Fraunces,serif;font-size:26px;margin:0 0 12px">All free tools</h2>
-    <div class="filters" style="margin:0"><a class="chip" href="/word-counter.html">Word Counter</a><a class="chip" href="/character-counter.html">Character Counter</a><a class="chip" href="/qr-code-generator.html">QR Code Generator</a><a class="chip" href="/password-generator.html">Password Generator</a><a class="chip" href="/unit-converter.html">Unit Converter</a><a class="chip" href="/time-zone-converter.html">Time Zone Converter</a><a class="chip" href="/json-formatter.html">JSON Formatter</a><a class="chip" href="/html-encoder-decoder.html">HTML Encoder / Decoder</a><a class="chip" href="/text-case-converter.html">Text Case Converter</a><a class="chip" href="/loan-calculator.html">Loan Calculator</a><a class="chip" href="/discount-calculator.html">Discount Calculator</a><a class="chip" href="/gst-vat-calculator.html">GST / VAT Calculator</a><a class="chip" href="/image-to-pdf.html">Image to PDF</a><a class="chip" href="/pdf-to-jpg.html">PDF to JPG</a><a class="chip" href="/cgpa-calculator.html">CGPA Calculator</a><a class="chip" href="/percentage-calculator.html">Percentage Calculator</a><a class="chip" href="/bmi-calculator.html">BMI Calculator</a><a class="chip" href="/scientific-calculator.html">Scientific Calculator</a><a class="chip" href="/image-compressor-resizer.html">Image Compressor & Resizer</a><a class="chip" href="/typing-speed-test.html">Typing Speed Test</a><a class="chip" href="/pomodoro-timer.html">Pomodoro Timer</a><a class="chip" href="/currency-converter.html">Currency Converter</a><a class="chip" href="/pdf-merge-compress.html">PDF Merge & Compress</a><a class="chip" href="/cv-maker.html">CV Maker</a></div>
+    <div class="filters" style="margin:0"><a class="chip" href="/word-counter.html">Word Counter</a><a class="chip" href="/character-counter.html">Character Counter</a><a class="chip" href="/qr-code-generator.html">QR Code Generator</a><a class="chip" href="/password-generator.html">Password Generator</a><a class="chip" href="/unit-converter.html">Unit Converter</a><a class="chip" href="/time-zone-converter.html">Time Zone Converter</a><a class="chip" href="/json-formatter.html">JSON Formatter</a><a class="chip" href="/html-encoder-decoder.html">HTML Encoder / Decoder</a><a class="chip" href="/text-case-converter.html">Text Case Converter</a><a class="chip" href="/loan-calculator.html">Loan Calculator</a><a class="chip" href="/discount-calculator.html">Discount Calculator</a><a class="chip" href="/gst-vat-calculator.html">GST / VAT Calculator</a><a class="chip" href="/image-to-pdf.html">Image to PDF</a><a class="chip" href="/pdf-to-jpg.html">PDF to JPG</a><a class="chip" href="/cgpa-calculator.html">CGPA Calculator</a><a class="chip" href="/percentage-calculator.html">Percentage Calculator</a><a class="chip" href="/bmi-calculator.html">BMI Calculator</a><a class="chip" href="/scientific-calculator.html">Scientific Calculator</a><a class="chip" href="/image-compressor-resizer.html">Image Compressor & Resizer</a><a class="chip" href="/typing-speed-test.html">Typing Speed Test</a><a class="chip" href="/pomodoro-timer.html">Pomodoro Timer</a><a class="chip" href="/currency-converter.html">Currency Converter</a><a class="chip" href="/pdf-merge-compress.html">PDF Merge & Compress</a><a class="chip" href="/cv-maker.html">CV Maker</a><a class="chip" href="/gpa-calculator.html">GPA Calculator</a><a class="chip" href="/marks-percentage-calculator.html">Marks Percentage Calculator</a><a class="chip" href="/invoice-generator.html">Invoice Generator</a><a class="chip" href="/profit-margin-calculator.html">Profit Margin Calculator</a><a class="chip" href="/whatsapp-qr-generator.html">WhatsApp QR Generator</a><a class="chip" href="/hashtag-generator.html">Hashtag Generator</a><a class="chip" href="/username-generator.html">Username Generator</a><a class="chip" href="/signature-maker.html">Signature Maker</a></div>
   </section>
 </main>
 <section class="section">
@@ -195,7 +200,7 @@ footer nav a:hover,footer nav a:focus-visible{color:var(--accent);text-decoratio
     <div><b style="font-size:17px">📱 Works everywhere</b><p style="color:var(--muted);font-size:14px;margin:6px 0 0">Phone, tablet or laptop — the layout adapts so every tool is easy to tap and read.</p></div>
   </div>
 </section>
-<footer><span>© ToolZap — Free online tools for everyday work.<br>Made for students, writers, businesses &amp; developers.</span><nav aria-label="Footer"><a href="/privacy-policy.html">Privacy Policy</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></nav><nav aria-label="Social media"><a href="https://www.facebook.com/aftaba2x/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.youtube.com/user/aftaba2x" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.tiktok.com/@sarkar_aftab" target="_blank" rel="noopener noreferrer">TikTok</a></nav></footer>
+<footer><span>© ToolZap — 32 free online tools for everyday work.<br>Made for students, writers, businesses &amp; developers.</span><nav aria-label="Footer"><a href="/privacy-policy.html">Privacy Policy</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></nav><nav aria-label="Social media"><a href="https://www.facebook.com/aftaba2x/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.youtube.com/user/aftaba2x" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.tiktok.com/@sarkar_aftab" target="_blank" rel="noopener noreferrer">TikTok</a></nav></footer>
 <div id="toast" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:#141210;color:#FFFBF2;padding:13px 20px;border-radius:999px;font-weight:700;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25)"></div>
 <div id="grid" class="hidden"></div><p id="noResult" class="hidden"></p>
 <script>
@@ -223,8 +228,16 @@ const TOOLS=[
  {id:'pomodoro',cat:'text',icon:'🍅',cls:'c3',title:'Pomodoro Timer',desc:'25-minute focus sessions with breaks and a cycle counter.'},
  {id:'currency',cat:'convert',icon:'💱',cls:'c1',title:'Currency Converter',desc:'Live exchange rates for USD, EUR, GBP, SAR, PKR, INR, AED & more.'},
  {id:'pdfmerge',cat:'file',icon:'📚',cls:'c2',title:'PDF Merge & Compress',desc:'Merge many PDFs into one, or compress a PDF to a smaller size.'}, {id:'cv',cat:'file',icon:'💼',cls:'c5',title:'CV Maker',desc:'Build a professional CV with live preview — form or prompt — and download it as PDF.'},
+ {id:'gpa',cat:'calc',icon:'🎯',cls:'c1',title:'GPA Calculator',desc:'GPA by subjects, credits & grade points — 4.0 or 10-point scale.'},
+ {id:'marks',cat:'calc',icon:'💯',cls:'c2',title:'Marks Percentage Calculator',desc:'Obtained / total marks percentage across all your subjects.'},
+ {id:'invoice',cat:'file',icon:'🧾',cls:'c3',title:'Invoice Generator',desc:'Professional invoice with items, tax & discount — print or save PDF.'},
+ {id:'margin',cat:'calc',icon:'📈',cls:'c4',title:'Profit Margin Calculator',desc:'Profit, margin % and markup % from cost & selling price.'},
+ {id:'waqr',cat:'file',icon:'💬',cls:'c6',title:'WhatsApp QR Generator',desc:'WhatsApp QR code with a pre-filled message for your number.'},
+ {id:'hashtag',cat:'text',icon:'#',cls:'c5',title:'Hashtag Generator',desc:'Relevant hashtags from your topic — copy and paste.'},
+ {id:'username',cat:'text',icon:'@',cls:'c1',title:'Username Generator',desc:'Creative username ideas from your name or keyword.'},
+ {id:'signature',cat:'file',icon:'✍️',cls:'c2',title:'Signature Maker',desc:'Draw or type your signature and download it as PNG.'},
 ];
-const PAGES={word:'word-counter.html',char:'character-counter.html',qr:'qr-code-generator.html',pass:'password-generator.html',unit:'unit-converter.html',tz:'time-zone-converter.html',json:'json-formatter.html',html:'html-encoder-decoder.html',case:'text-case-converter.html',loan:'loan-calculator.html',discount:'discount-calculator.html',gst:'gst-vat-calculator.html',imgpdf:'image-to-pdf.html',pdfjpg:'pdf-to-jpg.html',cgpa:'cgpa-calculator.html',pct:'percentage-calculator.html',bmi:'bmi-calculator.html',sci:'scientific-calculator.html',imgcomp:'image-compressor-resizer.html',typing:'typing-speed-test.html',pomodoro:'pomodoro-timer.html',currency:'currency-converter.html',pdfmerge:'pdf-merge-compress.html',cv:'cv-maker.html'};
+const PAGES={word:'word-counter.html',char:'character-counter.html',qr:'qr-code-generator.html',pass:'password-generator.html',unit:'unit-converter.html',tz:'time-zone-converter.html',json:'json-formatter.html',html:'html-encoder-decoder.html',case:'text-case-converter.html',loan:'loan-calculator.html',discount:'discount-calculator.html',gst:'gst-vat-calculator.html',imgpdf:'image-to-pdf.html',pdfjpg:'pdf-to-jpg.html',cgpa:'cgpa-calculator.html',pct:'percentage-calculator.html',bmi:'bmi-calculator.html',sci:'scientific-calculator.html',imgcomp:'image-compressor-resizer.html',typing:'typing-speed-test.html',pomodoro:'pomodoro-timer.html',currency:'currency-converter.html',pdfmerge:'pdf-merge-compress.html',cv:'cv-maker.html',gpa:'gpa-calculator.html',marks:'marks-percentage-calculator.html',invoice:'invoice-generator.html',margin:'profit-margin-calculator.html',waqr:'whatsapp-qr-generator.html',hashtag:'hashtag-generator.html',username:'username-generator.html',signature:'signature-maker.html'};
 const grid=document.getElementById('grid');
 function renderGrid(list){
   grid.innerHTML=list.map(t=>`<article class="tool-card" onclick="openTool('${t.id}')" tabindex="0" role="button" aria-label="${t.title}"><span class="tag">${t.cat}</span><div class="icon ${t.cls}">${t.icon}</div><h3>${t.title}</h3><p>${t.desc}</p><div class="open">Open tool →</div><a class="fulllink" href="/${PAGES[t.id]}" onclick="event.stopPropagation()">Open full page →</a></article>`).join('');
@@ -300,6 +313,14 @@ cv:`<div class="btnrow" style="margin-top:0"><button class="btn btn-accent cv-ta
 </div>
 <h3 style="margin:26px 0 8px">Live preview</h3>
 <div id="cvPreview" style="background:#fff;color:#111;border:1px solid var(--line);border-radius:16px;padding:28px;max-width:800px"></div>`,
+gpa:`<div class="row"><div><label>Grade scale</label><select id="gpaScale"><option value="4">4.0 scale</option><option value="10">10-point scale</option></select></div><div><label>&nbsp;</label><button class="btn btn-ghost" style="width:100%" onclick="addGpaRow()">+ Add Subject</button></div></div><div id="gpaRows"></div><div class="stats"><div class="stat"><b id="gpaResult">—</b><span>Your GPA</span></div><div class="stat"><b id="gpaCredits">—</b><span>Total credits</span></div><div class="stat"><b id="gpaPoints">—</b><span>Quality points</span></div><div class="stat"><b id="gpaScaleOut">4.0</b><span>Scale</span></div></div><p id="gpaMsg" style="color:var(--muted);font-size:13px">GPA = total (credit × grade point) ÷ total credits. Enter grade points on the scale you selected.</p>`,
+marks:`<div class="btnrow" style="margin-top:0"><button class="btn btn-ghost" onclick="addMarksRow()">+ Add Subject</button></div><div id="marksRows"></div><div class="stats"><div class="stat"><b id="marksObtained">—</b><span>Obtained marks</span></div><div class="stat"><b id="marksTotal">—</b><span>Total marks</span></div><div class="stat"><b id="marksPct">—</b><span>Percentage</span></div><div class="stat"><b id="marksGrade">—</b><span>Grade (guide)</span></div></div><p style="color:var(--muted);font-size:13px">Percentage = (obtained ÷ total) × 100. Grade bands are a general guide — your school or board may differ.</p>`,
+invoice:`<div class="row"><div><label>Your business name</label><input type="text" id="invBiz" value="My Business" placeholder="e.g. ToolZap Studio"></div><div><label>Client name</label><input type="text" id="invClient" value="Client Name" placeholder="e.g. Ahmed Khan"></div></div><div class="row3"><div><label>Invoice number</label><input type="text" id="invNo" value="INV-001"></div><div><label>Invoice date</label><input type="text" id="invDate" placeholder="2026-12-09"></div><div><label>Currency symbol</label><input type="text" id="invCur" value="$"></div></div><label>Business details (address, email, phone — optional)</label><input type="text" id="invBizInfo" placeholder="Riyadh, Saudi Arabia · hello@example.com"><h3 style="margin:20px 0 4px">Items</h3><div id="invRows"></div><div class="btnrow"><button class="btn btn-ghost" onclick="addInvRow()">+ Add item</button></div><div class="row"><div><label>Discount %</label><input type="number" id="invDisc" value="0" min="0" max="100"></div><div><label>Tax %</label><input type="number" id="invTax" value="0" min="0"></div></div><label>Notes (optional)</label><input type="text" id="invNotes" placeholder="Thank you for your business."><div class="btnrow"><button class="btn btn-accent" onclick="printInvoice()">⬇ Print / Save PDF</button><button class="btn" onclick="downloadInvoice()">Download invoice</button></div><p style="color:var(--muted);font-size:13px">Print uses your browser dialog — choose “Save as PDF”. Your data never leaves your device.</p><h3 style="margin:26px 0 8px">Live preview</h3><div id="invPreview" style="background:#fff;color:#111;border:1px solid var(--line);border-radius:16px;padding:28px;max-width:800px"></div>`,
+margin:`<div class="row"><div><label>Cost price</label><input type="number" id="mgCost" value="80"></div><div><label>Selling price</label><input type="number" id="mgPrice" value="100"></div></div><div class="stats"><div class="stat"><b id="mgProfit">—</b><span>Profit</span></div><div class="stat"><b id="mgMargin">—</b><span>Profit margin</span></div><div class="stat"><b id="mgMarkup">—</b><span>Markup</span></div><div class="stat"><b id="mgRatio">—</b><span>Price ÷ cost</span></div></div><h3 style="margin:24px 0 4px">Price for a target margin</h3><div class="row"><div><label>Target margin %</label><input type="number" id="mgTarget" value="30"></div><div><label>Required selling price</label><div class="result" style="margin:0"><b id="mgTargetPrice">—</b></div></div></div><p style="color:var(--muted);font-size:13px">Margin is profit as a % of selling price; markup is profit as a % of cost. They are not the same number.</p>`,
+waqr:`<div class="row"><div><label>WhatsApp number (country code + number, digits only)</label><input type="text" id="waNum" value="966500000000" placeholder="e.g. 9665xxxxxxxx or 923xxxxxxxxx"></div><div><label>Size</label><select id="waSize"><option value="200">Small (200px)</option><option value="300" selected>Medium (300px)</option><option value="500">Large (500px)</option></select></div></div><label>Pre-filled message (optional)</label><input type="text" id="waMsg" value="Hi! I found you on ToolZap." placeholder="Hi, I want to order…"><div class="btnrow"><button class="btn btn-accent" onclick="genWaQR()">Generate WhatsApp QR</button><button class="btn" onclick="dlWaQR()">Download PNG</button><button class="btn btn-ghost" onclick="copyText('waLink')">Copy wa.me link</button></div><label>Your wa.me link</label><input type="text" id="waLink" readonly><div class="qrbox"><div id="waOut"></div></div><p id="waNote" style="color:var(--muted);font-size:13px">Use full international format with country code, digits only — no +, spaces or dashes. Test with your phone before printing.</p>`,
+hashtag:`<label>Topic / keywords</label><input type="text" id="htTopic" value="coffee shop riyadh" placeholder="e.g. home workout, coffee shop, travel pakistan"><div class="row"><div><label>How many hashtags</label><select id="htCount"><option value="10">10</option><option value="15" selected>15</option><option value="20">20</option><option value="30">30</option></select></div><div><label>&nbsp;</label><button class="btn btn-accent" style="width:100%" onclick="genHashtags()">Generate Hashtags</button></div></div><label>Your hashtags</label><textarea id="htOut" readonly style="min-height:110px"></textarea><div class="btnrow"><button class="btn" onclick="copyText('htOut')">Copy hashtags</button></div><p style="color:var(--muted);font-size:13px">Built from your keywords — relevant tags, no fake “trending” claims. Remove any tag that does not fit your post.</p>`,
+username:`<label>Your name or keyword</label><input type="text" id="unBase" value="aftab" placeholder="e.g. aftab, coffee, gamer"><div class="row"><div><label>Style</label><select id="unStyle"><option value="clean">Clean</option><option value="creative" selected>Creative</option><option value="gaming">Gaming</option></select></div><div><label>&nbsp;</label><button class="btn btn-accent" style="width:100%" onclick="genUsernames()">Generate Usernames</button></div></div><label>Username ideas (one per line)</label><textarea id="unOut" readonly style="min-height:180px"></textarea><div class="btnrow"><button class="btn" onclick="copyText('unOut')">Copy list</button><button class="btn btn-ghost" onclick="genUsernames()">↻ More ideas</button></div><p style="color:var(--muted);font-size:13px">Check availability on the platform itself — this tool generates ideas, it cannot reserve names.</p>`,
+signature:`<div class="btnrow" style="margin-top:0"><button class="btn btn-accent sig-tab active" id="sigTabDraw" onclick="sigMode('draw')">✍️ Draw</button><button class="btn btn-ghost sig-tab" id="sigTabType" onclick="sigMode('type')">⌨️ Type</button></div><div id="sigTypeBox" class="hidden"><div class="row"><div><label>Your name</label><input type="text" id="sigName" value="Aftab Ahmad" placeholder="Type your name"></div><div><label>Handwriting style</label><select id="sigFont"><option value="cursive">Cursive</option><option value="'Segoe Script',cursive">Script</option><option value="'Brush Script MT',cursive">Brush</option><option value="'Comic Sans MS',cursive">Casual</option></select></div></div></div><label>Signature pad</label><canvas id="sigCanvas" class="sig-canvas" width="900" height="300"></canvas><div class="row"><div><label>Ink colour</label><select id="sigColor"><option value="#141210">Black</option><option value="#1D4ED8">Blue</option><option value="#0E7569">Teal</option></select></div><div><label>Thickness: <span id="sigWidthVal">3</span></label><input type="range" id="sigWidth" min="1" max="8" value="3"></div></div><div class="btnrow"><button class="btn btn-accent" onclick="downloadSignature()">⬇ Download PNG</button><button class="btn btn-ghost" onclick="clearSignature()">Clear</button></div><p style="color:var(--muted);font-size:13px">Transparent background PNG. Your signature is created in your browser and never uploaded.</p>`,
 };
 
 const UNITS={
@@ -338,6 +359,14 @@ const INIT={
   window.addEventListener('afterprint',function(){document.body.classList.remove('cv-print');});
   updateCVPreview();
  },
+ gpa(){document.getElementById('gpaRows').addEventListener('input',calcGPA);document.getElementById('gpaScale').addEventListener('change',calcGPA);addGpaRow('Mathematics',4,3.7);addGpaRow('Science',4,3.3);addGpaRow('English',3,4.0);calcGPA()},
+ marks(){document.getElementById('marksRows').addEventListener('input',calcMarks);addMarksRow('Mathematics',88,100);addMarksRow('Science',82,100);addMarksRow('English',90,100);calcMarks()},
+ invoice(){['invBiz','invClient','invNo','invDate','invCur','invBizInfo','invDisc','invTax','invNotes'].forEach(function(id){document.getElementById(id).addEventListener('input',updateInvoice);});document.getElementById('invRows').addEventListener('input',updateInvoice);addInvRow('Service / product',1,100);window.addEventListener('afterprint',function(){document.body.classList.remove('inv-print');});updateInvoice()},
+ margin(){['mgCost','mgPrice','mgTarget'].forEach(function(id){document.getElementById(id).addEventListener('input',calcMargin);});calcMargin()},
+ waqr(){genWaQR()},
+ hashtag(){genHashtags()},
+ username(){genUsernames()},
+ signature(){const c=document.getElementById('sigCanvas');c.addEventListener('mousedown',sigStart);c.addEventListener('mousemove',sigMove);c.addEventListener('mouseup',sigEnd);c.addEventListener('mouseleave',sigEnd);c.addEventListener('touchstart',sigStart,{passive:false});c.addEventListener('touchmove',sigMove,{passive:false});c.addEventListener('touchend',sigEnd);document.getElementById('sigWidth').addEventListener('input',function(e){document.getElementById('sigWidthVal').textContent=e.target.value;});['sigName','sigFont','sigColor'].forEach(function(id){document.getElementById(id).addEventListener('input',function(){if(sigModeState==='type')renderTypedSignature();});});},
 };
 
 function genQR(){const txt=document.getElementById('qrText').value||' ';const size=+document.getElementById('qrSize').value;const out=document.getElementById('qrOut');out.innerHTML='';new QRCode(out,{text:txt,width:size,height:size,correctLevel:QRCode.CorrectLevel.M})}
@@ -806,6 +835,235 @@ function genCVFromPrompt(){
   msg.textContent='';
   toast(found.length?('CV generated — found: '+found.join(', ')+'. Check and edit anything.'):'Could not recognise many details — please check the form and edit.');
 }
+/* ---- Niche tools batch 1 ---- */
+function tzEsc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function tzNum(id){const el=document.getElementById(id);const v=el?parseFloat(el.value):NaN;return isNaN(v)?0:v}
+/* GPA */
+function addGpaRow(subject,credits,gp){
+  const div=document.createElement('div');div.className='gpa-row';
+  div.style.cssText='border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:10px';
+  div.innerHTML='<div class="row3"><div><label>Subject</label><input type="text" class="gpa-subject" value="'+tzEsc(subject||'')+'" placeholder="e.g. Mathematics"></div><div><label>Credits</label><input type="number" class="gpa-credits" value="'+(credits==null?3:credits)+'" min="0" step="0.5"></div><div><label>Grade point</label><input type="number" class="gpa-gp" value="'+(gp==null?3.7:gp)+'" min="0" step="0.1"></div></div><div class="btnrow"><button class="btn btn-ghost" onclick="this.closest(\'.gpa-row\').remove();calcGPA()">Remove</button></div>';
+  document.getElementById('gpaRows').appendChild(div);
+}
+function calcGPA(){
+  const scale=parseFloat(document.getElementById('gpaScale').value)||4;
+  let credits=0,points=0,over=false;
+  document.querySelectorAll('.gpa-row').forEach(function(r){
+    const c=parseFloat(r.querySelector('.gpa-credits').value)||0;
+    const g=parseFloat(r.querySelector('.gpa-gp').value)||0;
+    if(g>scale)over=true;
+    if(c>0&&g>=0){credits+=c;points+=c*g;}
+  });
+  document.getElementById('gpaResult').textContent=credits>0?(points/credits).toFixed(2):'—';
+  document.getElementById('gpaCredits').textContent=credits>0?fmt(credits):'—';
+  document.getElementById('gpaPoints').textContent=credits>0?points.toFixed(2):'—';
+  document.getElementById('gpaScaleOut').textContent=scale===10?'10':'4.0';
+  document.getElementById('gpaMsg').textContent=over?('Note: a grade point is above the '+scale+' scale — check the scale or the value.'):'GPA = total (credit × grade point) ÷ total credits. Enter grade points on the scale you selected.';
+}
+/* Marks percentage */
+function addMarksRow(subject,obtained,total){
+  const div=document.createElement('div');div.className='marks-row';
+  div.style.cssText='border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:10px';
+  div.innerHTML='<div class="row3"><div><label>Subject</label><input type="text" class="marks-subject" value="'+tzEsc(subject||'')+'" placeholder="e.g. English"></div><div><label>Obtained marks</label><input type="number" class="marks-obtained" value="'+(obtained==null?85:obtained)+'" min="0"></div><div><label>Total marks</label><input type="number" class="marks-total" value="'+(total==null?100:total)+'" min="0"></div></div><div class="btnrow"><button class="btn btn-ghost" onclick="this.closest(\'.marks-row\').remove();calcMarks()">Remove</button></div>';
+  document.getElementById('marksRows').appendChild(div);
+}
+function calcMarks(){
+  let obtained=0,total=0;
+  document.querySelectorAll('.marks-row').forEach(function(r){
+    const o=parseFloat(r.querySelector('.marks-obtained').value)||0;
+    const t=parseFloat(r.querySelector('.marks-total').value)||0;
+    if(t>0){obtained+=o;total+=t;}
+  });
+  const pct=total>0?(obtained/total*100):0;
+  document.getElementById('marksObtained').textContent=total>0?fmt(obtained):'—';
+  document.getElementById('marksTotal').textContent=total>0?fmt(total):'—';
+  document.getElementById('marksPct').textContent=total>0?pct.toFixed(2)+'%':'—';
+  document.getElementById('marksGrade').textContent=total>0?(pct>=90?'A+':pct>=80?'A':pct>=70?'B':pct>=60?'C':pct>=50?'D':pct>=40?'E':'F'):'—';
+}
+/* Invoice generator */
+function addInvRow(desc,qty,price){
+  const div=document.createElement('div');div.className='inv-row';
+  div.style.cssText='border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:10px';
+  div.innerHTML='<div class="row3"><div><label>Item / service</label><input type="text" class="inv-desc" value="'+tzEsc(desc||'')+'" placeholder="e.g. Web design"></div><div><label>Quantity</label><input type="number" class="inv-qty" value="'+(qty==null?1:qty)+'" min="0" step="any"></div><div><label>Unit price</label><input type="number" class="inv-price" value="'+(price==null?100:price)+'" min="0" step="any"></div></div><div class="btnrow"><button class="btn btn-ghost" onclick="this.closest(\'.inv-row\').remove();updateInvoice()">Remove</button></div>';
+  document.getElementById('invRows').appendChild(div);
+}
+function invTotals(){
+  let subtotal=0;const items=[];
+  document.querySelectorAll('.inv-row').forEach(function(r){
+    const desc=r.querySelector('.inv-desc').value.trim();
+    const qty=parseFloat(r.querySelector('.inv-qty').value)||0;
+    const price=parseFloat(r.querySelector('.inv-price').value)||0;
+    const line=qty*price;subtotal+=line;
+    items.push({desc:desc,qty:qty,price:price,line:line});
+  });
+  const discPct=Math.min(100,Math.max(0,tzNum('invDisc')));
+  const taxPct=Math.max(0,tzNum('invTax'));
+  const discount=subtotal*discPct/100;
+  const taxable=subtotal-discount;
+  const tax=taxable*taxPct/100;
+  return {items:items,subtotal:subtotal,discPct:discPct,discount:discount,taxPct:taxPct,tax:tax,total:taxable+tax};
+}
+function updateInvoice(){
+  const cur=(document.getElementById('invCur').value||'$').trim()||'$';
+  const t=invTotals();
+  const rows=t.items.filter(function(i){return i.desc||i.line>0;}).map(function(i){
+    return '<tr><td style="padding:8px;border-bottom:1px solid #EDE6D6">'+tzEsc(i.desc||'Item')+'</td><td style="padding:8px;border-bottom:1px solid #EDE6D6;text-align:right">'+fmt(i.qty)+'</td><td style="padding:8px;border-bottom:1px solid #EDE6D6;text-align:right">'+tzEsc(cur)+money(i.price)+'</td><td style="padding:8px;border-bottom:1px solid #EDE6D6;text-align:right">'+tzEsc(cur)+money(i.line)+'</td></tr>';
+  }).join('');
+  const biz=document.getElementById('invBiz').value.trim()||'Your Business';
+  const client=document.getElementById('invClient').value.trim()||'Client';
+  const no=document.getElementById('invNo').value.trim();
+  const date=document.getElementById('invDate').value.trim();
+  const info=document.getElementById('invBizInfo').value.trim();
+  const notes=document.getElementById('invNotes').value.trim();
+  document.getElementById('invPreview').innerHTML=
+    '<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-bottom:2px solid #0E7569;padding-bottom:14px">'
+    +'<div><div style="font-family:Fraunces,serif;font-size:28px;font-weight:900;line-height:1.1">'+tzEsc(biz)+'</div>'
+    +(info?'<div style="font-size:13px;color:#555;margin-top:4px">'+tzEsc(info)+'</div>':'')+'</div>'
+    +'<div style="text-align:right"><div style="font-size:20px;font-weight:900;color:#0E7569">INVOICE</div>'
+    +(no?'<div style="font-size:13px;color:#555">'+tzEsc(no)+'</div>':'')
+    +(date?'<div style="font-size:13px;color:#555">'+tzEsc(date)+'</div>':'')+'</div></div>'
+    +'<div class="inv-sec">Billed to</div><p style="margin:6px 0;font-size:15px"><b>'+tzEsc(client)+'</b></p>'
+    +'<table style="width:100%;border-collapse:collapse;margin-top:10px"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #EDE6D6">Item</th><th style="text-align:right;padding:8px;border-bottom:2px solid #EDE6D6">Qty</th><th style="text-align:right;padding:8px;border-bottom:2px solid #EDE6D6">Unit price</th><th style="text-align:right;padding:8px;border-bottom:2px solid #EDE6D6">Amount</th></tr></thead><tbody>'
+    +(rows||'<tr><td colspan="4" style="padding:8px;color:#777">Add an item above.</td></tr>')+'</tbody></table>'
+    +'<div style="text-align:right;margin-top:14px;font-size:15px;line-height:1.9">'
+    +'Subtotal: <b>'+tzEsc(cur)+money(t.subtotal)+'</b><br>'
+    +(t.discount>0?'Discount ('+fmt(t.discPct)+'%): <b>−'+tzEsc(cur)+money(t.discount)+'</b><br>':'')
+    +(t.tax>0?'Tax ('+fmt(t.taxPct)+'%): <b>'+tzEsc(cur)+money(t.tax)+'</b><br>':'')
+    +'<span style="font-size:19px">Total due: <b>'+tzEsc(cur)+money(t.total)+'</b></span></div>'
+    +(notes?'<p style="color:#555;font-size:13px;margin-top:16px">'+tzEsc(notes)+'</p>':'');
+}
+function printInvoice(){
+  updateInvoice();
+  document.body.classList.add('inv-print');
+  toast('In the print dialog, choose “Save as PDF”.');
+  window.print();
+}
+function downloadInvoice(){
+  updateInvoice();
+  const no=(document.getElementById('invNo').value.trim()||'invoice').replace(/[^\w-]+/g,'-');
+  const html='<!doctype html><html><head><meta charset="utf-8"><title>Invoice '+tzEsc(no)+'</title></head><body style="font-family:Arial,sans-serif;padding:32px;color:#111">'+document.getElementById('invPreview').innerHTML+'</body></html>';
+  const url=URL.createObjectURL(new Blob([html],{type:'text/html'}));
+  downloadURI(url,no+'.html');
+  setTimeout(function(){URL.revokeObjectURL(url);},2000);
+}
+/* Profit margin */
+function calcMargin(){
+  const cost=tzNum('mgCost'),price=tzNum('mgPrice');
+  const profit=price-cost;
+  document.getElementById('mgProfit').textContent=money(profit);
+  document.getElementById('mgMargin').textContent=price>0?(profit/price*100).toFixed(2)+'%':'—';
+  document.getElementById('mgMarkup').textContent=cost>0?(profit/cost*100).toFixed(2)+'%':'—';
+  document.getElementById('mgRatio').textContent=cost>0?(price/cost).toFixed(2)+'×':'—';
+  const target=tzNum('mgTarget');
+  document.getElementById('mgTargetPrice').textContent=(cost>0&&target<100&&target>=0)?money(cost/(1-target/100)):'—';
+}
+/* WhatsApp QR */
+function waLink(){
+  const digits=(document.getElementById('waNum').value||'').replace(/\D/g,'');
+  const msg=document.getElementById('waMsg').value.trim();
+  return digits?('https://wa.me/'+digits+(msg?'?text='+encodeURIComponent(msg):'')):'';
+}
+function genWaQR(){
+  const link=waLink();
+  document.getElementById('waLink').value=link;
+  const out=document.getElementById('waOut');out.innerHTML='';
+  if(!link){document.getElementById('waNote').textContent='Enter a WhatsApp number with country code, digits only.';return;}
+  const size=parseInt(document.getElementById('waSize').value,10)||300;
+  new QRCode(out,{text:link,width:size,height:size,correctLevel:QRCode.CorrectLevel.M});
+  document.getElementById('waNote').textContent='Scan it with your phone to test, then download the PNG for print.';
+}
+function dlWaQR(){
+  const c=document.querySelector('#waOut canvas');const img=document.querySelector('#waOut img');
+  if(c)downloadURI(c.toDataURL('image/png'),'whatsapp-qr.png');
+  else if(img)downloadURI(img.src,'whatsapp-qr.png');
+  else toast('Generate the WhatsApp QR first');
+}
+/* Hashtag generator */
+function genHashtags(){
+  const raw=document.getElementById('htTopic').value.toLowerCase();
+  const words=raw.split(/[^a-z0-9]+/).filter(function(w){return w.length>1;});
+  const count=parseInt(document.getElementById('htCount').value,10)||15;
+  const tags=new Set();
+  const cap=function(w){return w.charAt(0).toUpperCase()+w.slice(1);};
+  if(words.length){
+    tags.add('#'+words.map(cap).join(''));
+    words.forEach(function(w){tags.add('#'+w);});
+    for(let i=0;i+1<words.length;i++)tags.add('#'+cap(words[i])+cap(words[i+1]));
+    const suffixes=['Tips','Life','Daily','Community','Lovers','Goals','Inspiration','Guide','World','Vibes'];
+    suffixes.forEach(function(s){tags.add('#'+cap(words[0])+s);});
+    if(words.length>1)suffixes.forEach(function(s){tags.add('#'+cap(words[words.length-1])+s);});
+    ['#'+words.join(''),'#'+words.map(cap).join('')+'Tips','#Love'+cap(words[0])].forEach(function(t){tags.add(t);});
+  }
+  document.getElementById('htOut').value=Array.from(tags).slice(0,count).join(' ');
+  if(!words.length)toast('Type a topic or keywords first');
+}
+/* Username generator */
+function genUsernames(){
+  const base=document.getElementById('unBase').value.toLowerCase().replace(/[^a-z0-9]+/g,'');
+  const style=document.getElementById('unStyle').value;
+  const out=document.getElementById('unOut');
+  if(!base){out.value='';toast('Type your name or a keyword first');return;}
+  const cap=base.charAt(0).toUpperCase()+base.slice(1);
+  let ideas=[];
+  if(style==='clean'){
+    ideas=[base,base+'official','the'+base,base+'hub',base+'.'+'official',base+'_official','its'+base,base+'daily',base+'world',base+'zone',base+'hq',base+'01',base+'2026','real'+base,base+'co'];
+  }else if(style==='gaming'){
+    ideas=[cap+'X',base+'_op','its'+cap,cap+'Plays',base+'gg',cap+'Storm',base+'_yt',cap+'Fury','x'+base+'x',base+'pro',cap+'Sniper',base+'_gaming',cap+'Legend',base+'07',cap+'Beast'];
+  }else{
+    ideas=['its'+base,base+'.official',base+'_hub','the'+base+'show',base+'creates',base+'daily','hello'+base,base+'studio',base+'vibes','meet'+base,base+'notes',base+'journey','with'+base,base+'made',base+'corner'];
+  }
+  const extra=['official','hub','daily','world','zone','studio','creates','life','vibes','corner'];
+  const shuffled=extra.slice().sort(function(){return Math.random()-0.5;});
+  shuffled.forEach(function(s){ideas.push(base+s);ideas.push(base+'_'+s);});
+  out.value=Array.from(new Set(ideas)).slice(0,24).join('\n');
+}
+/* Signature maker */
+let sigDrawing=false,sigLast=null,sigModeState='draw';
+function sigCtx(){return document.getElementById('sigCanvas').getContext('2d');}
+function sigMode(m){
+  sigModeState=m;
+  document.getElementById('sigTypeBox').classList.toggle('hidden',m!=='type');
+  document.getElementById('sigTabDraw').classList.toggle('active',m==='draw');
+  document.getElementById('sigTabType').classList.toggle('active',m==='type');
+  if(m==='type')renderTypedSignature();
+}
+function renderTypedSignature(){
+  const canvas=document.getElementById('sigCanvas');const ctx=sigCtx();
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  const name=document.getElementById('sigName').value.trim()||'Your Name';
+  ctx.fillStyle=document.getElementById('sigColor').value;
+  ctx.font='italic 84px '+document.getElementById('sigFont').value;
+  ctx.textAlign='center';ctx.textBaseline='middle';
+  ctx.fillText(name,canvas.width/2,canvas.height/2);
+}
+function clearSignature(){
+  const canvas=document.getElementById('sigCanvas');
+  sigCtx().clearRect(0,0,canvas.width,canvas.height);
+  if(sigModeState==='type')renderTypedSignature();
+}
+function downloadSignature(){
+  if(sigModeState==='type')renderTypedSignature();
+  downloadURI(document.getElementById('sigCanvas').toDataURL('image/png'),'signature.png');
+}
+function sigPos(e){
+  const canvas=document.getElementById('sigCanvas');
+  const r=canvas.getBoundingClientRect();
+  const cx=(e.touches&&e.touches[0])?e.touches[0].clientX:e.clientX;
+  const cy=(e.touches&&e.touches[0])?e.touches[0].clientY:e.clientY;
+  return {x:(cx-r.left)*(canvas.width/r.width),y:(cy-r.top)*(canvas.height/r.height)};
+}
+function sigStart(e){if(sigModeState!=='draw')return;sigDrawing=true;sigLast=sigPos(e);}
+function sigMove(e){
+  if(!sigDrawing||sigModeState!=='draw')return;
+  if(e.preventDefault)e.preventDefault();
+  const p=sigPos(e);const ctx=sigCtx();
+  ctx.strokeStyle=document.getElementById('sigColor').value;
+  ctx.lineWidth=parseFloat(document.getElementById('sigWidth').value)||3;
+  ctx.lineCap='round';ctx.lineJoin='round';
+  ctx.beginPath();ctx.moveTo(sigLast.x,sigLast.y);ctx.lineTo(p.x,p.y);ctx.stroke();
+  sigLast=p;
+}
+function sigEnd(){sigDrawing=false;sigLast=null;}
 
 </script>
 <script>

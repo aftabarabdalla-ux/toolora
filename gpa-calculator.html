@@ -1,0 +1,1062 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light dark"/>
+<link rel="icon" href="data:,"/>
+<title>GPA Calculator Online — Calculate GPA by Credits & Grade Points Free | ToolZap</title>
+<meta name="description" content="Calculate your GPA instantly with ToolZap's free GPA calculator. Add subjects, credits and grade points on a 4.0 or 10-point scale — no sign-up, fully private."/>
+<link rel="canonical" href="https://toolzap.top/gpa-calculator.html"/>
+<meta name="google-site-verification" content="g_tumCL43IilRW6fDHyJ4SeW2E2uyAsxQVk9yZM_x94" />
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-58RQNPHR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="GPA Calculator Online — Calculate GPA by Credits & Grade Points Free"/>
+<meta property="og:description" content="Calculate your GPA instantly with ToolZap's free GPA calculator. Add subjects, credits and grade points on a 4.0 or 10-point scale — no sign-up, fully private."/>
+<meta property="og:url" content="https://toolzap.top/gpa-calculator.html"/>
+<meta property="og:site_name" content="ToolZap"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="GPA Calculator Online — Calculate GPA by Credits & Grade Points Free"/>
+<meta name="twitter:description" content="Calculate your GPA instantly with ToolZap's free GPA calculator. Add subjects, credits and grade points on a 4.0 or 10-point scale — no sign-up, fully private."/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ToolZap — GPA Calculator","url":"https://toolzap.top/gpa-calculator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","description":"Calculate your GPA instantly with ToolZap's free GPA calculator. Add subjects, credits and grade points on a 4.0 or 10-point scale — no sign-up, fully private.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is GPA calculated?", "acceptedAnswer": {"@type": "Answer", "text": "GPA = total (credit × grade point) ÷ total credits. Each subject's grade point is weighted by how many credits it carries."}}, {"@type": "Question", "name": "What is the difference between GPA and CGPA?", "acceptedAnswer": {"@type": "Answer", "text": "GPA usually covers one semester or term, while CGPA covers all semesters combined. For a cumulative average on a 10-point scale, use the CGPA Calculator."}}, {"@type": "Question", "name": "Which scale should I choose?", "acceptedAnswer": {"@type": "Answer", "text": "Pick the scale your institution uses — 4.0 is common in the US and many universities in Pakistan and Saudi Arabia, while 10-point is common in India. Enter grade points on that same scale."}}, {"@type": "Question", "name": "Is the GPA calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — free, no sign-up, and your grades never leave your browser."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<style>
+:root{
+  --bg:#FFFBF2; --bg2:#FFF6E6; --card:#FFFFFF; --ink:#141210; --muted:#6B6560; --line:#EDE6D6;
+  --accent:#0E7569; --accent2:#FF6B35; --accent-soft:#E6F4F1; --yellow:#FFC531; --radius:20px;
+  --shadow:0 10px 30px rgba(20,18,16,.07);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#121110; --bg2:#1A1815; --card:#1E1C19; --ink:#FFF8EC; --muted:#A8A099; --line:#2E2A26; --accent-soft:#17332F; --shadow:0 10px 30px rgba(0,0,0,.35); }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+button,input,select,textarea{font:inherit}
+button,select,input{ min-height:44px }
+a{color:inherit;text-decoration:none}
+
+/* NAV */
+.topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1180px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;letter-spacing:-.03em}
+.logo-mark{width:38px;height:38px;background:var(--ink);color:var(--bg);display:grid;place-items:center;border-radius:11px;font-family:"Fraunces",serif;font-size:20px}
+.logo span em{font-style:normal;color:var(--accent)}
+.navlinks{display:flex;gap:6px;flex-wrap:wrap}
+.navlinks a{padding:10px 14px;border-radius:999px;font-size:14px;font-weight:600}
+.navlinks a:hover{background:var(--accent-soft)}
+.badge-free{background:var(--yellow);color:#1A1400;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+
+/* HERO */
+.hero{max-width:1180px;margin:0 auto;padding:52px 20px 10px}
+.hero-card{background:#0F2E2A;color:#FFF8EC;border-radius:32px;padding:48px 36px;position:relative;overflow:hidden}
+.hero-card:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:#FFC531;opacity:.14;right:-120px;top:-180px}
+.hero-card:after{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:#FF6B35;opacity:.18;left:38%;bottom:-220px}
+.hero-inner{position:relative;z-index:1;max-width:720px}
+.hero h1{font-family:"Fraunces",serif;font-size:clamp(38px,6vw,64px);line-height:.95;letter-spacing:-.02em;margin:0 0 16px;font-weight:900}
+.hero h1 i{color:var(--yellow);font-style:normal}
+.hero p{font-size:18px;color:#D8EDE9;max-width:560px;margin:0 0 26px}
+.search-wrap{background:#fff;color:#111;border-radius:18px;padding:6px;display:flex;gap:8px;box-shadow:0 20px 40px rgba(0,0,0,.22);max-width:640px}
+.search-wrap input{flex:1;border:0;outline:0;padding:0 16px;font-size:16px;min-width:0}
+.search-wrap button{background:var(--ink);color:#fff;border:0;border-radius:12px;padding:0 22px;font-weight:700;cursor:pointer}
+.hero-stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px}
+.hero-stats b{font-size:22px;display:block;line-height:1}
+.hero-stats span{font-size:13px;color:#BFE3DD}
+.marquee{margin-top:22px;display:flex;gap:8px;flex-wrap:wrap;position:relative;z-index:1}
+.marquee span{border:1px solid rgba(255,255,255,.22);padding:7px 12px;border-radius:999px;font-size:13px}
+
+/* FILTERS + GRID */
+.section{max-width:1180px;margin:0 auto;padding:28px 20px 10px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 20px}
+.chip{border:1px solid var(--line);background:var(--card);padding:10px 16px;border-radius:999px;font-weight:700;font-size:14px;cursor:pointer}
+.chip.active{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.hero-card{padding:32px 22px}.navlinks{display:none}}
+.tool-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;cursor:pointer;transition:.22s;position:relative;overflow:hidden}
+.tool-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#D8CFC0}
+.tool-card:active{transform:translateY(-1px)}
+.icon{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:24px;margin-bottom:14px}
+.tool-card h3{margin:0 0 6px;font-size:17px;letter-spacing:-.02em}
+.tool-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+.tag{position:absolute;top:16px;right:16px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 8px;border-radius:999px;background:var(--bg2);border:1px solid var(--line)}
+.open{margin-top:16px;font-weight:800;font-size:14px;color:var(--accent)}
+.c1{background:#E0F2F1}.c2{background:#FFF1C9}.c3{background:#FFE4D6}.c4{background:#E2E8FF}.c5{background:#FCE7F3}.c6{background:#DCFCE7}
+
+/* WORKSPACE */
+.workspace{max-width:1180px;margin:0 auto;padding:10px 20px 50px;display:none}
+.workspace.show{display:block}
+.ws-card{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px;box-shadow:var(--shadow)}
+.ws-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap;margin-bottom:20px}
+.ws-head h2{margin:0;font-family:"Fraunces",serif;font-size:32px;line-height:1}
+.ws-head p{color:var(--muted);margin:6px 0 0}
+.back{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer}
+label{font-size:13px;font-weight:700;letter-spacing:.02em;display:block;margin:14px 0 6px}
+textarea,input[type=text],input[type=number],input[type=url],input[type=datetime-local],select{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;padding:13px 14px;outline:0}
+textarea{min-height:140px;resize:vertical}
+textarea:focus,input:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+@media(max-width:700px){.row,.row3{grid-template-columns:1fr}}
+.btn{background:var(--ink);color:var(--bg);border:0;border-radius:12px;padding:12px 18px;font-weight:800;cursor:pointer}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-orange{background:var(--accent2);color:#fff}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btnrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center}
+.stat b{font-size:26px;display:block;line-height:1}
+.stat span{font-size:12px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.result{background:var(--accent-soft);border-radius:16px;padding:18px;margin-top:16px}
+.result b{font-size:20px}
+pre{background:#111;color:#E8FFF8;padding:16px;border-radius:14px;overflow:auto;white-space:pre-wrap;word-break:break-word;font-size:13px}
+input[type=range]{width:100%}
+.check{display:flex;align-items:center;gap:10px;padding:10px 0}
+.check input{width:20px;height:20px;min-height:20px}
+.qrbox{display:grid;place-items:center;padding:24px;background:#fff;border-radius:16px;border:1px solid var(--line);margin-top:16px}
+.thumb{width:100%;height:110px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.pdf-pages img{width:100%;border-radius:12px;border:1px solid var(--line);margin-top:12px}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{padding:10px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+.progress{height:10px;background:var(--line);border-radius:999px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--accent)}
+footer{max-width:1180px;margin:0 auto;padding:30px 20px 50px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px 28px;border-top:1px solid var(--line)}
+footer nav{display:flex;gap:4px 18px;flex-wrap:wrap;align-items:center}
+footer nav a{font-weight:600;padding:6px 2px}
+footer nav a:hover,footer nav a:focus-visible{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.hidden{display:none!important}
+
+.cv-sec{font-size:12px;font-weight:800;letter-spacing:.12em;color:#0E7569;border-bottom:1px solid #EDE6D6;padding-bottom:4px;margin:18px 0 8px;text-transform:uppercase}
+.cv-chip{display:inline-block;background:#E6F4F1;border:1px solid #BFE3DD;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;margin:0 6px 6px 0}
+.cv-tab.active{background:var(--accent)!important;color:#fff!important;border-color:var(--accent)!important}
+@media print{body.cv-print *{visibility:hidden!important}body.cv-print #cvPreview,body.cv-print #cvPreview *{visibility:visible!important}body.cv-print #cvPreview{position:absolute!important;left:0;top:0;width:100%;border:0!important;border-radius:0!important;box-shadow:none!important}}
+
+.fulllink{display:inline-block;margin-top:10px;font-weight:800;font-size:13px;color:var(--accent)}
+
+.sig-canvas{width:100%;height:220px;background:#fff;border:2px dashed var(--line);border-radius:16px;touch-action:none;cursor:crosshair;display:block}
+.sig-tab.active{background:var(--accent)!important;color:#fff!important;border-color:var(--accent)!important}
+.inv-sec{font-size:12px;font-weight:800;letter-spacing:.12em;color:#0E7569;border-bottom:1px solid #EDE6D6;padding-bottom:4px;margin:18px 0 8px;text-transform:uppercase}
+@media print{body.inv-print *{visibility:hidden!important}body.inv-print #invPreview,body.inv-print #invPreview *{visibility:visible!important}body.inv-print #invPreview{position:absolute!important;left:0;top:0;width:100%;border:0!important;border-radius:0!important;box-shadow:none!important}}
+</style>
+<style>@media(max-width:700px){.why{grid-template-columns:1fr!important}}</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+  <a class="logo" href="/"><div class="logo-mark">T</div><span>Tool<em>Zap</em></span></a>
+  <nav class="navlinks"><a href="/">All Tools</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></nav>
+  <span class="badge-free">100% Free • No Sign-up</span>
+</div></header>
+<main class="section" style="padding-top:26px">
+  <p style="color:var(--muted);font-size:14px;margin:0"><a href="/" style="font-weight:700;color:var(--accent)">Home</a> &nbsp;/&nbsp; GPA Calculator</p>
+  <h1 style="font-family:Fraunces,serif;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:10px 0 12px">GPA Calculator Online</h1>
+  <p style="font-size:17px;color:var(--muted);max-width:780px">Work out your Grade Point Average in seconds. ToolZap's free GPA calculator weights each subject by its credits, so a high-credit subject counts more than a low-credit one — exactly how universities calculate it. Choose a 4.0 or 10-point scale, add your subjects with their credits and grade points, and see your GPA and total credits instantly. Everything runs in your browser, so your grades stay private.</p>
+  <section class="workspace show" id="workspace" style="padding:26px 0 10px">
+    <div class="ws-card">
+      <div class="ws-head"><div><h2 id="wsTitle">GPA Calculator</h2><p id="wsDesc">GPA by subjects, credits & grade points — 4.0 or 10-point scale.</p></div><a class="back" href="/">← All Tools</a></div>
+      <div id="wsBody"></div>
+    </div>
+  </section>
+  <section style="max-width:780px">
+    <h2 style="font-family:Fraunces,serif;font-size:26px;margin:26px 0 8px">How to use</h2>
+    <ol style="line-height:1.9"><li>Choose your scale — 4.0 or 10-point.</li><li>Enter each subject with its credits and grade point.</li><li>Click “+ Add Subject” for more subjects, then read your GPA — it updates as you type.</li></ol>
+    <h2 style="font-family:Fraunces,serif;font-size:26px;margin:26px 0 8px">Frequently asked questions</h2>
+    <h3 style="font-size:17px;margin:16px 0 4px">How is GPA calculated?</h3><p style="color:var(--muted);margin:0 0 6px">GPA = total (credit × grade point) ÷ total credits. Each subject&#x27;s grade point is weighted by how many credits it carries.</p><h3 style="font-size:17px;margin:16px 0 4px">What is the difference between GPA and CGPA?</h3><p style="color:var(--muted);margin:0 0 6px">GPA usually covers one semester or term, while CGPA covers all semesters combined. For a cumulative average on a 10-point scale, use the CGPA Calculator.</p><h3 style="font-size:17px;margin:16px 0 4px">Which scale should I choose?</h3><p style="color:var(--muted);margin:0 0 6px">Pick the scale your institution uses — 4.0 is common in the US and many universities in Pakistan and Saudi Arabia, while 10-point is common in India. Enter grade points on that same scale.</p><h3 style="font-size:17px;margin:16px 0 4px">Is the GPA calculator free?</h3><p style="color:var(--muted);margin:0 0 6px">Yes — free, no sign-up, and your grades never leave your browser.</p>
+    <h2 style="font-family:Fraunces,serif;font-size:26px;margin:26px 0 8px">Related tools</h2>
+    <div class="btnrow"><a class="btn btn-ghost" href="/cgpa-calculator.html">CGPA Calculator</a><a class="btn btn-ghost" href="/marks-percentage-calculator.html">Marks Percentage Calculator</a><a class="btn btn-ghost" href="/percentage-calculator.html">Percentage Calculator</a><a class="btn btn-ghost" href="/cv-maker.html">CV Maker</a></div>
+  </section>
+  <section style="margin-top:30px">
+    <h2 style="font-family:Fraunces,serif;font-size:26px;margin:0 0 12px">All free tools</h2>
+    <div class="filters" style="margin:0"><a class="chip" href="/word-counter.html">Word Counter</a><a class="chip" href="/character-counter.html">Character Counter</a><a class="chip" href="/qr-code-generator.html">QR Code Generator</a><a class="chip" href="/password-generator.html">Password Generator</a><a class="chip" href="/unit-converter.html">Unit Converter</a><a class="chip" href="/time-zone-converter.html">Time Zone Converter</a><a class="chip" href="/json-formatter.html">JSON Formatter</a><a class="chip" href="/html-encoder-decoder.html">HTML Encoder / Decoder</a><a class="chip" href="/text-case-converter.html">Text Case Converter</a><a class="chip" href="/loan-calculator.html">Loan Calculator</a><a class="chip" href="/discount-calculator.html">Discount Calculator</a><a class="chip" href="/gst-vat-calculator.html">GST / VAT Calculator</a><a class="chip" href="/image-to-pdf.html">Image to PDF</a><a class="chip" href="/pdf-to-jpg.html">PDF to JPG</a><a class="chip" href="/cgpa-calculator.html">CGPA Calculator</a><a class="chip" href="/percentage-calculator.html">Percentage Calculator</a><a class="chip" href="/bmi-calculator.html">BMI Calculator</a><a class="chip" href="/scientific-calculator.html">Scientific Calculator</a><a class="chip" href="/image-compressor-resizer.html">Image Compressor & Resizer</a><a class="chip" href="/typing-speed-test.html">Typing Speed Test</a><a class="chip" href="/pomodoro-timer.html">Pomodoro Timer</a><a class="chip" href="/currency-converter.html">Currency Converter</a><a class="chip" href="/pdf-merge-compress.html">PDF Merge & Compress</a><a class="chip" href="/cv-maker.html">CV Maker</a><a class="chip" href="/gpa-calculator.html">GPA Calculator</a><a class="chip" href="/marks-percentage-calculator.html">Marks Percentage Calculator</a><a class="chip" href="/invoice-generator.html">Invoice Generator</a><a class="chip" href="/profit-margin-calculator.html">Profit Margin Calculator</a><a class="chip" href="/whatsapp-qr-generator.html">WhatsApp QR Generator</a><a class="chip" href="/hashtag-generator.html">Hashtag Generator</a><a class="chip" href="/username-generator.html">Username Generator</a><a class="chip" href="/signature-maker.html">Signature Maker</a></div>
+  </section>
+</main>
+<section class="section">
+  <div style="background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px" class="why">
+    <div><b style="font-size:17px">⚡ Instant</b><p style="color:var(--muted);font-size:14px;margin:6px 0 0">No loading, no accounts. Open a tool and get your answer as you type.</p></div>
+    <div><b style="font-size:17px">🔒 Private by design</b><p style="color:var(--muted);font-size:14px;margin:6px 0 0">Your text, images and PDFs never leave your device — all processing happens in your browser.</p></div>
+    <div><b style="font-size:17px">📱 Works everywhere</b><p style="color:var(--muted);font-size:14px;margin:6px 0 0">Phone, tablet or laptop — the layout adapts so every tool is easy to tap and read.</p></div>
+  </div>
+</section>
+<footer><span>© ToolZap — 32 free online tools for everyday work.<br>Made for students, writers, businesses &amp; developers.</span><nav aria-label="Footer"><a href="/privacy-policy.html">Privacy Policy</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></nav><nav aria-label="Social media"><a href="https://www.facebook.com/aftaba2x/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.youtube.com/user/aftaba2x" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.tiktok.com/@sarkar_aftab" target="_blank" rel="noopener noreferrer">TikTok</a></nav></footer>
+<div id="toast" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:#141210;color:#FFFBF2;padding:13px 20px;border-radius:999px;font-weight:700;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25)"></div>
+<div id="grid" class="hidden"></div><p id="noResult" class="hidden"></p>
+<script>
+const TOOLS=[
+ {id:'word',cat:'text',icon:'📝',cls:'c1',title:'Word Counter',desc:'Count words, sentences, paragraphs & reading time instantly.'},
+ {id:'char',cat:'text',icon:'🔤',cls:'c2',title:'Character Counter',desc:'Characters with & without spaces, letters, numbers & more.'},
+ {id:'qr',cat:'file',icon:'▦',cls:'c3',title:'QR Code Generator',desc:'Turn any text or link into a QR code and download it.'},
+ {id:'pass',cat:'dev',icon:'🔑',cls:'c4',title:'Password Generator',desc:'Strong, random passwords with length & symbol controls.'},
+ {id:'unit',cat:'convert',icon:'⇄',cls:'c5',title:'Unit Converter',desc:'Length, weight, temperature, area, volume & speed.'},
+ {id:'tz',cat:'convert',icon:'🌍',cls:'c6',title:'Time Zone Converter',desc:'Convert date & time between cities around the world.'},
+ {id:'json',cat:'dev',icon:'{ }',cls:'c1',title:'JSON Formatter',desc:'Format, validate & minify JSON with clear error messages.'},
+ {id:'html',cat:'dev',icon:'&lt;/&gt;',cls:'c2',title:'HTML Encoder / Decoder',desc:'Encode special characters or decode HTML entities.'},
+ {id:'case',cat:'text',icon:'Aa',cls:'c3',title:'Text Case Converter',desc:'UPPERCASE, lowercase, Title Case, Sentence case & more.'},
+ {id:'loan',cat:'calc',icon:'🏦',cls:'c4',title:'Loan Calculator',desc:'Monthly payment, total interest & total cost of a loan.'},
+ {id:'discount',cat:'calc',icon:'🏷️',cls:'c5',title:'Discount Calculator',desc:'Sale price and how much you save, in one tap.'},
+ {id:'gst',cat:'calc',icon:'🧾',cls:'c6',title:'GST / VAT Calculator',desc:'Add or remove GST/VAT at any rate — 5%, 15%, 18% & custom.'},
+ {id:'imgpdf',cat:'file',icon:'🖼️',cls:'c1',title:'Image to PDF',desc:'Combine JPG/PNG images into one PDF and download it.'},
+ {id:'pdfjpg',cat:'file',icon:'📄',cls:'c2',title:'PDF to JPG',desc:'Convert each PDF page into a JPG image you can save.'},
+ {id:'cgpa',cat:'calc',icon:'🎓',cls:'c3',title:'CGPA Calculator',desc:'Add subjects, credits & grade points to get CGPA & %.'},
+ {id:'pct',cat:'calc',icon:'%',cls:'c4',title:'Percentage Calculator',desc:'Percent of a number, what percent X is of Y, increase & decrease.'},
+ {id:'bmi',cat:'calc',icon:'⚖️',cls:'c5',title:'BMI Calculator',desc:'Body Mass Index from weight & height — with a visual gauge.'},
+ {id:'sci',cat:'calc',icon:'√x',cls:'c6',title:'Scientific Calculator',desc:'Sin, cos, tan, log, ln, powers, roots, factorial — full keyboard support.'},
+ {id:'imgcomp',cat:'file',icon:'🗜️',cls:'c4',title:'Image Compressor & Resizer',desc:'Shrink JPG/PNG images, resize by width, and download the result.'},
+ {id:'typing',cat:'text',icon:'⌨️',cls:'c6',title:'Typing Speed Test',desc:'Type a paragraph, get live WPM & accuracy, and beat your score.'},
+ {id:'pomodoro',cat:'text',icon:'🍅',cls:'c3',title:'Pomodoro Timer',desc:'25-minute focus sessions with breaks and a cycle counter.'},
+ {id:'currency',cat:'convert',icon:'💱',cls:'c1',title:'Currency Converter',desc:'Live exchange rates for USD, EUR, GBP, SAR, PKR, INR, AED & more.'},
+ {id:'pdfmerge',cat:'file',icon:'📚',cls:'c2',title:'PDF Merge & Compress',desc:'Merge many PDFs into one, or compress a PDF to a smaller size.'}, {id:'cv',cat:'file',icon:'💼',cls:'c5',title:'CV Maker',desc:'Build a professional CV with live preview — form or prompt — and download it as PDF.'},
+ {id:'gpa',cat:'calc',icon:'🎯',cls:'c1',title:'GPA Calculator',desc:'GPA by subjects, credits & grade points — 4.0 or 10-point scale.'},
+ {id:'marks',cat:'calc',icon:'💯',cls:'c2',title:'Marks Percentage Calculator',desc:'Obtained / total marks percentage across all your subjects.'},
+ {id:'invoice',cat:'file',icon:'🧾',cls:'c3',title:'Invoice Generator',desc:'Professional invoice with items, tax & discount — print or save PDF.'},
+ {id:'margin',cat:'calc',icon:'📈',cls:'c4',title:'Profit Margin Calculator',desc:'Profit, margin % and markup % from cost & selling price.'},
+ {id:'waqr',cat:'file',icon:'💬',cls:'c6',title:'WhatsApp QR Generator',desc:'WhatsApp QR code with a pre-filled message for your number.'},
+ {id:'hashtag',cat:'text',icon:'#',cls:'c5',title:'Hashtag Generator',desc:'Relevant hashtags from your topic — copy and paste.'},
+ {id:'username',cat:'text',icon:'@',cls:'c1',title:'Username Generator',desc:'Creative username ideas from your name or keyword.'},
+ {id:'signature',cat:'file',icon:'✍️',cls:'c2',title:'Signature Maker',desc:'Draw or type your signature and download it as PNG.'},
+];
+const PAGES={word:'word-counter.html',char:'character-counter.html',qr:'qr-code-generator.html',pass:'password-generator.html',unit:'unit-converter.html',tz:'time-zone-converter.html',json:'json-formatter.html',html:'html-encoder-decoder.html',case:'text-case-converter.html',loan:'loan-calculator.html',discount:'discount-calculator.html',gst:'gst-vat-calculator.html',imgpdf:'image-to-pdf.html',pdfjpg:'pdf-to-jpg.html',cgpa:'cgpa-calculator.html',pct:'percentage-calculator.html',bmi:'bmi-calculator.html',sci:'scientific-calculator.html',imgcomp:'image-compressor-resizer.html',typing:'typing-speed-test.html',pomodoro:'pomodoro-timer.html',currency:'currency-converter.html',pdfmerge:'pdf-merge-compress.html',cv:'cv-maker.html',gpa:'gpa-calculator.html',marks:'marks-percentage-calculator.html',invoice:'invoice-generator.html',margin:'profit-margin-calculator.html',waqr:'whatsapp-qr-generator.html',hashtag:'hashtag-generator.html',username:'username-generator.html',signature:'signature-maker.html'};
+const grid=document.getElementById('grid');
+function renderGrid(list){
+  grid.innerHTML=list.map(t=>`<article class="tool-card" onclick="openTool('${t.id}')" tabindex="0" role="button" aria-label="${t.title}"><span class="tag">${t.cat}</span><div class="icon ${t.cls}">${t.icon}</div><h3>${t.title}</h3><p>${t.desc}</p><div class="open">Open tool →</div><a class="fulllink" href="/${PAGES[t.id]}" onclick="event.stopPropagation()">Open full page →</a></article>`).join('');
+  document.getElementById('noResult').classList.toggle('hidden', list.length>0);
+}
+renderGrid(TOOLS);
+let curCat='all';
+function filterCat(c){curCat=c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x.dataset.cat===c));applyFilter()}
+function onSearch(){applyFilter()}
+function applyFilter(){
+  const q=document.getElementById('searchInput').value.toLowerCase().trim();
+  renderGrid(TOOLS.filter(t=>(curCat==='all'||t.cat===curCat)&&(t.title.toLowerCase().includes(q)||t.desc.toLowerCase().includes(q))));
+}
+function closeTool(){document.getElementById('workspace').classList.remove('show');document.getElementById('tools').scrollIntoView({behavior:'smooth'})}
+function openTool(id){
+  const t=TOOLS.find(x=>x.id===id);
+  document.getElementById('wsTitle').textContent=t.title;
+  document.getElementById('wsDesc').textContent=t.desc;
+  document.getElementById('wsBody').innerHTML=TEMPLATES[id]||'';
+  document.getElementById('workspace').classList.add('show');
+  document.getElementById('workspace').scrollIntoView({behavior:'smooth'});
+  if(INIT[id]) INIT[id]();
+}
+const fmt=n=>isFinite(n)?Number(n).toLocaleString(undefined,{maximumFractionDigits:2}):'—';
+const money=n=>isFinite(n)?n.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}):'—';
+function copyText(id){const el=document.getElementById(id); if(!el) return; const v=el.value!==undefined?el.value:el.textContent; navigator.clipboard.writeText(v).then(()=>toast('Copied!'))}
+function downloadURI(uri,name){const a=document.createElement('a');a.href=uri;a.download=name;a.click()}
+function toast(msg){const el=document.getElementById('toast');el.textContent=msg;el.style.opacity='1';el.style.transform='translateX(-50%) translateY(0)';clearTimeout(window._tt);window._tt=setTimeout(()=>{el.style.opacity='0';el.style.transform='translateX(-50%) translateY(20px)'},2200)}
+
+const TEMPLATES={
+word:`<label>Your text</label><textarea id="wText" placeholder="Paste or type your text here…"></textarea><div class="stats"><div class="stat"><b id="wWords">0</b><span>Words</span></div><div class="stat"><b id="wChars">0</b><span>Characters</span></div><div class="stat"><b id="wSent">0</b><span>Sentences</span></div><div class="stat"><b id="wRead">0 min</b><span>Reading time</span></div></div><div class="stats"><div class="stat"><b id="wPara">0</b><span>Paragraphs</span></div><div class="stat"><b id="wLong">—</b><span>Longest word</span></div><div class="stat"><b id="wSpeak">0 min</b><span>Speaking time</span></div><div class="stat"><b id="wUnique">0</b><span>Unique words</span></div></div>`,
+char:`<label>Your text</label><textarea id="cText" placeholder="Type here to count characters…"></textarea><div class="stats"><div class="stat"><b id="cTotal">0</b><span>Characters</span></div><div class="stat"><b id="cNoSpace">0</b><span>No spaces</span></div><div class="stat"><b id="cLetters">0</b><span>Letters</span></div><div class="stat"><b id="cNumbers">0</b><span>Numbers</span></div></div><div class="row" style="margin-top:14px"><div><label>Check against a limit</label><input type="number" id="cLimit" value="280"></div><div><label>Remaining</label><div class="result" style="margin:0"><b id="cRemain">280</b> characters left</div></div></div>`,
+qr:`<label>Text or URL</label><input type="text" id="qrText" value="https://example.com" placeholder="https://your-link.com"><div class="row"><div><label>Size</label><select id="qrSize"><option value="200">Small (200px)</option><option value="300" selected>Medium (300px)</option><option value="500">Large (500px)</option></select></div></div><div class="btnrow"><button class="btn btn-accent" onclick="genQR()">Generate QR Code</button><button class="btn" onclick="dlQR()">Download PNG</button></div><div class="qrbox"><div id="qrOut"></div></div><p style="color:var(--muted);font-size:13px">Tip: test the QR with your phone camera before printing.</p>`,
+pass:`<label>Length: <span id="pLenVal">16</span> characters</label><input type="range" id="pLen" min="6" max="64" value="16"><label class="check"><input type="checkbox" id="pUpper" checked> Uppercase (A–Z)</label><label class="check"><input type="checkbox" id="pLower" checked> Lowercase (a–z)</label><label class="check"><input type="checkbox" id="pNum" checked> Numbers (0–9)</label><label class="check"><input type="checkbox" id="pSym" checked> Symbols (!@#$…)</label><div class="btnrow"><button class="btn btn-accent" onclick="genPass()">Generate Password</button><button class="btn" onclick="copyText('pOut')">Copy</button></div><label>Your password</label><input type="text" id="pOut" readonly><div style="margin-top:12px"><div class="progress"><i id="pBar" style="width:60%"></i></div><p id="pStrength" style="font-size:13px;color:var(--muted)">Strength: Strong</p></div>`,
+unit:`<div class="row3"><div><label>Category</label><select id="uCat" onchange="unitCat()"><option value="length">Length</option><option value="weight">Weight</option><option value="temp">Temperature</option><option value="area">Area</option><option value="volume">Volume</option><option value="speed">Speed</option></select></div><div><label>Value</label><input type="number" id="uVal" value="1"></div><div><label>&nbsp;</label><button class="btn" style="width:100%" onclick="unitSwap()">⇄ Swap</button></div></div><div class="row"><div><label>From</label><select id="uFrom"></select></div><div><label>To</label><select id="uTo"></select></div></div><div class="result"><span>Result</span><br><b id="uRes">—</b></div>`,
+tz:`<div class="row"><div><label>Date & time</label><input type="datetime-local" id="tzInput"></div><div><label>Quick set</label><button class="btn btn-ghost" style="width:100%" onclick="tzNow()">Use current time</button></div></div><div class="row"><div><label>From time zone</label><select id="tzFrom"></select></div><div><label>To time zone</label><select id="tzTo"></select></div></div><div class="btnrow"><button class="btn btn-accent" onclick="convTZ()">Convert</button></div><div class="result" id="tzRes">Pick a time and convert.</div>`,
+json:`<label>JSON input</label><textarea id="jIn" placeholder='{"name":"Ali","age":22}' style="min-height:160px"></textarea><div class="btnrow"><button class="btn btn-accent" onclick="jsonFmt(false)">Format / Beautify</button><button class="btn" onclick="jsonFmt(true)">Minify</button><button class="btn btn-ghost" onclick="copyText('jOut')">Copy Output</button></div><label>Output</label><textarea id="jOut" readonly style="min-height:160px"></textarea><p id="jMsg" style="font-weight:700"></p>`,
+html:`<label>Text / HTML</label><textarea id="hIn" placeholder="<p>Hello & welcome</p>"></textarea><div class="btnrow"><button class="btn btn-accent" onclick="htmlConv(true)">Encode →</button><button class="btn" onclick="htmlConv(false)">← Decode</button><button class="btn btn-ghost" onclick="copyText('hOut')">Copy Output</button></div><label>Result</label><textarea id="hOut" readonly></textarea>`,
+case:`<label>Your text</label><textarea id="caseIn" placeholder="type your text here"></textarea><div class="btnrow"><button class="btn" onclick="caseConv('upper')">UPPERCASE</button><button class="btn" onclick="caseConv('lower')">lowercase</button><button class="btn" onclick="caseConv('title')">Title Case</button><button class="btn" onclick="caseConv('sentence')">Sentence case</button><button class="btn" onclick="caseConv('camel')">camelCase</button><button class="btn" onclick="caseConv('snake')">snake_case</button><button class="btn" onclick="caseConv('alt')">aLtErNaTiNg</button><button class="btn" onclick="caseConv('reverse')">Reverse</button></div><label>Result</label><textarea id="caseOut" readonly></textarea><div class="btnrow"><button class="btn btn-accent" onclick="copyText('caseOut')">Copy Result</button></div>`,
+loan:`<div class="row3"><div><label>Loan amount</label><input type="number" id="lAmt" value="200000"></div><div><label>Annual interest rate %</label><input type="number" id="lRate" value="8" step="0.1"></div><div><label>Term (years)</label><input type="number" id="lYears" value="5"></div></div><div class="btnrow"><button class="btn btn-accent" onclick="calcLoan()">Calculate</button></div><div class="stats"><div class="stat"><b id="lMonthly">—</b><span>Monthly payment</span></div><div class="stat"><b id="lInterest">—</b><span>Total interest</span></div><div class="stat"><b id="lTotal">—</b><span>Total payment</span></div><div class="stat"><b id="lPayments">—</b><span>Payments</span></div></div>`,
+discount:`<div class="row"><div><label>Original price</label><input type="number" id="dPrice" value="1000"></div><div><label>Discount %</label><input type="number" id="dPct" value="25"></div></div><div class="btnrow"><button class="btn btn-accent" onclick="calcDisc()">Calculate</button></div><div class="stats"><div class="stat"><b id="dFinal">—</b><span>You pay</span></div><div class="stat"><b id="dSave">—</b><span>You save</span></div><div class="stat"><b id="dPctOut">—</b><span>Discount</span></div><div class="stat"><b id="dOrig">—</b><span>Original</span></div></div>`,
+gst:`<div class="row3"><div><label>Amount</label><input type="number" id="gAmt" value="1000"></div><div><label>Tax rate %</label><select id="gRate"><option>5</option><option>12</option><option selected>15</option><option>18</option><option>20</option><option>28</option></select></div><div><label>Custom rate % (optional)</label><input type="number" id="gCustom" placeholder="e.g. 7.5"></div></div><label>Mode</label><select id="gMode"><option value="add">Add tax to amount (exclusive)</option><option value="remove">Remove tax from amount (inclusive)</option></select><div class="btnrow"><button class="btn btn-accent" onclick="calcGST()">Calculate</button></div><div class="stats"><div class="stat"><b id="gBase">—</b><span>Base amount</span></div><div class="stat"><b id="gTax">—</b><span>Tax amount</span></div><div class="stat"><b id="gTotal">—</b><span>Total</span></div><div class="stat"><b id="gRateOut">—</b><span>Rate used</span></div></div><p style="color:var(--muted);font-size:13px">Saudi VAT is 15% — already selected. Use custom rate for any other country.</p>`,
+imgpdf:`<label>Choose images (JPG / PNG) — you can select many</label><input type="file" id="ipFiles" accept="image/*" multiple><div id="ipPreview" style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px"></div><div class="btnrow"><button class="btn btn-accent" onclick="imagesToPDF()">Create & Download PDF</button></div><p id="ipMsg" style="color:var(--muted);font-size:13px">Each image becomes one page, in the order you selected them.</p>`,
+pdfjpg:`<label>Choose a PDF file</label><input type="file" id="pjFile" accept="application/pdf"><div class="btnrow"><button class="btn btn-accent" onclick="pdfToJpg()">Convert PDF to JPG</button></div><p id="pjMsg" style="color:var(--muted);font-size:13px">Pages will appear below — tap “Download” under each image to save it.</p><div id="pjOut" class="pdf-pages"></div>`,
+pct:`<h3 style="margin:0 0 4px">What is X% of Y?</h3><div class="row3"><div><label>Percent %</label><input type="number" id="pc1Pct" value="15"></div><div><label>Of number</label><input type="number" id="pc1Num" value="200"></div><div><label>Result</label><div class="result" style="margin:0"><b id="pc1Res">30</b></div></div></div><h3 style="margin:22px 0 4px">X is what percent of Y?</h3><div class="row3"><div><label>X</label><input type="number" id="pc2X" value="45"></div><div><label>Y</label><input type="number" id="pc2Y" value="180"></div><div><label>Result</label><div class="result" style="margin:0"><b id="pc2Res">25%</b></div></div></div><h3 style="margin:22px 0 4px">Percentage increase / decrease</h3><div class="row3"><div><label>From</label><input type="number" id="pc3From" value="150"></div><div><label>To</label><input type="number" id="pc3To" value="180"></div><div><label>Change</label><div class="result" style="margin:0"><b id="pc3Res">+20%</b></div></div></div><p style="color:var(--muted);font-size:13px">All three calculators update live as you type.</p>`,
+bmi:`<label>Unit system</label><select id="bmiUnit"><option value="metric">Metric — kg &amp; cm</option><option value="imperial">Imperial — lb &amp; feet/inches</option></select><div id="bmiMetric"><div class="row"><div><label>Weight (kg)</label><input type="number" id="bmiKg" value="70"></div><div><label>Height (cm)</label><input type="number" id="bmiCm" value="175"></div></div></div><div id="bmiImperial" class="hidden"><div class="row3"><div><label>Weight (lb)</label><input type="number" id="bmiLb" value="154"></div><div><label>Feet</label><input type="number" id="bmiFt" value="5"></div><div><label>Inches</label><input type="number" id="bmiIn" value="9"></div></div></div><div class="stats"><div class="stat"><b id="bmiVal">—</b><span>Your BMI</span></div><div class="stat"><b id="bmiCat">—</b><span>Category</span></div><div class="stat"><b id="bmiRange">—</b><span>Healthy weight range</span></div><div class="stat"><b id="bmiDiff">—</b><span>To healthy range</span></div></div><div style="margin-top:18px"><div style="position:relative;height:22px;border-radius:999px;background:linear-gradient(to right,#3B82F6 0%,#3B82F6 24%,#22C55E 24%,#22C55E 49%,#F59E0B 49%,#F59E0B 63%,#EF4444 63%,#EF4444 100%)"><div id="bmiMarker" style="position:absolute;top:-6px;width:4px;height:34px;background:var(--ink);border-radius:2px;left:40%;transition:left .3s"></div></div><div style="display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:6px;font-weight:700"><span>Underweight &lt;18.5</span><span>Healthy 18.5–24.9</span><span>Overweight 25–29.9</span><span>Obese ≥30</span></div></div><p style="color:var(--muted);font-size:13px">BMI is a general guide for adults and does not account for muscle mass or body composition.</p>`,
+sci:`<div style="max-width:520px;margin:0 auto"><div id="sciDisp" style="background:#111;color:#E8FFF8;border-radius:16px;padding:18px 20px;font-size:30px;font-weight:700;text-align:right;min-height:84px;word-break:break-all">0</div><p id="sciHint" style="font-size:12px;color:var(--muted);margin:8px 0 0;text-align:right">Keyboard works too — type numbers, + − * / and press Enter.</p><div id="sciKeys" style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:14px"></div></div>`,
+imgcomp:`<label>Choose an image (JPG / PNG / WebP)</label><input type="file" id="icFile" accept="image/*"><div class="row"><div><label>Quality: <span id="icQVal">80</span>%</label><input type="range" id="icQuality" min="10" max="100" value="80"></div><div><label>Max width (px) — leave blank to keep original</label><input type="number" id="icWidth" placeholder="e.g. 1200"></div></div><div class="btnrow"><button class="btn btn-accent" onclick="compressImage()">Compress Image</button></div><div id="icOut" class="hidden"><div class="stats"><div class="stat"><b id="icBefore">—</b><span>Original size</span></div><div class="stat"><b id="icAfter">—</b><span>Compressed size</span></div><div class="stat"><b id="icSaved">—</b><span>Saved</span></div><div class="stat"><b id="icDims">—</b><span>Dimensions</span></div></div><img id="icPreview" alt="Compressed image preview" style="width:100%;border-radius:12px;border:1px solid var(--line);margin-top:14px"><div class="btnrow"><button class="btn" id="icDl">Download Compressed Image</button></div></div><p id="icMsg" style="color:var(--muted);font-size:13px">Compression happens on your device — the image is never uploaded anywhere.</p>`,
+typing:`<div id="tyStart"><p style="color:var(--muted);margin-top:0">A random paragraph will appear. Start typing to begin the timer — your speed (WPM) and accuracy update live. The test ends when you finish the paragraph.</p><div class="btnrow"><button class="btn btn-accent" onclick="startTyping()">Start Test</button></div></div><div id="tyMain" class="hidden"><div class="stats" style="margin-top:0"><div class="stat"><b id="tyTime">0s</b><span>Time</span></div><div class="stat"><b id="tyWpm">0</b><span>WPM (live)</span></div><div class="stat"><b id="tyAcc">100%</b><span>Accuracy</span></div><div class="stat"><b id="tyProg">0%</b><span>Progress</span></div></div><p id="tyPara" style="font-size:19px;line-height:1.9;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0;letter-spacing:.01em"></p><label>Type here</label><textarea id="tyInput" placeholder="Start typing the paragraph above…" style="min-height:110px"></textarea><div class="btnrow"><button class="btn btn-ghost" onclick="startTyping()">↻ New Paragraph</button></div></div><div id="tyDone" class="hidden"><div class="result" style="text-align:center"><span>Your result</span><br><b style="font-size:40px" id="tyFinalWpm">0 WPM</b><br><span id="tyFinalDetail"></span></div><div class="btnrow" style="justify-content:center"><button class="btn btn-accent" onclick="startTyping()">↻ Try Again</button></div></div>`,
+pomodoro:`<div style="max-width:480px;margin:0 auto;text-align:center"><div class="btnrow" style="justify-content:center"><button class="btn" id="pmFocus" onclick="setPomo('focus')">Focus · 25m</button><button class="btn btn-ghost" id="pmShort" onclick="setPomo('short')">Short Break · 5m</button><button class="btn btn-ghost" id="pmLong" onclick="setPomo('long')">Long Break · 15m</button></div><div id="pmTime" style="font-family:Fraunces,serif;font-size:92px;line-height:1.05;font-weight:900;margin:18px 0 4px">25:00</div><p id="pmLabel" style="color:var(--muted);margin:0 0 6px;font-weight:700">Focus session</p><p style="margin:0 0 14px">Completed focus sessions: <b id="pmCycles">0</b> &nbsp;·&nbsp; Cycle <b id="pmRound">1 of 4</b></p><div class="progress" style="max-width:340px;margin:0 auto 18px"><i id="pmBar" style="width:0%"></i></div><div class="btnrow" style="justify-content:center"><button class="btn btn-accent" id="pmToggle" onclick="togglePomo()" style="min-width:130px">▶ Start</button><button class="btn btn-ghost" onclick="resetPomo()">Reset</button></div><p style="color:var(--muted);font-size:13px">After 4 focus sessions, take a long break. A sound plays when each session ends — keep this tab open.</p></div>`,
+currency:`<div class="row3"><div><label>Amount</label><input type="number" id="cuAmt" value="100"></div><div><label>From</label><select id="cuFrom"></select></div><div><label>To</label><select id="cuTo"></select></div></div><div class="btnrow"><button class="btn" onclick="swapCurrency()">⇄ Swap</button><button class="btn btn-accent" onclick="convCurrency()">Convert</button></div><div class="result"><span id="cuRateLine">Enter an amount and convert.</span><br><b id="cuRes" style="font-size:28px">—</b></div><p id="cuMsg" style="color:var(--muted);font-size:13px">Rates load live from a free public exchange-rate service when you convert.</p>`,
+pdfmerge:`<h3 style="margin:0 0 4px">Merge PDFs</h3><label>Choose 2 or more PDF files — they merge in the order selected</label><input type="file" id="pmFiles" accept="application/pdf" multiple><div id="pmList" style="margin-top:10px"></div><div class="btnrow"><button class="btn btn-accent" onclick="mergePDFs()">Merge &amp; Download PDF</button></div><p id="pmMsg" style="color:var(--muted);font-size:13px"></p><h3 style="margin:26px 0 4px">Compress a PDF</h3><label>Choose one PDF file</label><input type="file" id="pcFile" accept="application/pdf"><div class="btnrow"><button class="btn btn-orange" onclick="compressPDF()">Compress &amp; Download</button></div><p id="pcMsg" style="color:var(--muted);font-size:13px">Compression re-saves the PDF with a streamlined structure. Results vary — image-heavy PDFs shrink the most when images are already optimized; text PDFs may change little.</p>`,
+cgpa:`<div id="cgRows"></div><div class="btnrow"><button class="btn btn-ghost" onclick="addCgRow()">+ Add Subject</button><button class="btn btn-accent" onclick="calcCGPA()">Calculate CGPA</button></div><div class="stats"><div class="stat"><b id="cgResult">—</b><span>CGPA (out of 10)</span></div><div class="stat"><b id="cgPct">—</b><span>Percentage</span></div><div class="stat"><b id="cgCredits">—</b><span>Total credits</span></div><div class="stat"><b id="cgGrade">—</b><span>Performance</span></div></div><p style="color:var(--muted);font-size:13px">Percentage uses the common formula CGPA × 9.5. Grade point is on a 10-point scale (e.g. A+ = 10, A = 9, B = 8).</p>`,
+cv:`<div class="btnrow" style="margin-top:0"><button class="btn btn-accent cv-tab active" id="cvTabForm" onclick="cvMode('form')">✍️ Fill the form</button><button class="btn btn-ghost cv-tab" id="cvTabPrompt" onclick="cvMode('prompt')">💬 Prompt se CV banao</button></div>
+<div id="cvPromptBox" class="hidden">
+<label>Apni details likhein (plain words mein)</label>
+<textarea id="cvPrompt" placeholder="My name is Ahmed, software engineer, 5 years experience, Python and Django, worked at ABC company 2020-2024 as backend developer, BSc Computer Science 2019, skills: Python, SQL, AWS" style="min-height:130px"></textarea>
+<p style="color:var(--muted);font-size:13px">💡 Example: “My name is Ahmed, software engineer, 5 years experience, Python and Django, worked at ABC company 2020-2024 as backend developer, BSc Computer Science 2019, skills: Python, SQL, AWS” — likho aur Generate dabao. Sab kuch baad mein edit kar sakte ho.</p>
+<div class="btnrow"><button class="btn btn-accent" onclick="genCVFromPrompt()">✨ Generate CV</button><button class="btn btn-ghost" onclick="cvMode('form')">Back to form</button></div>
+<p id="cvPromptMsg" style="font-weight:700"></p>
+</div>
+<div id="cvFormBox">
+<div class="row"><div><label>Full name</label><input type="text" id="cvName" value="Ahmed Khan" placeholder="e.g. Ahmed Khan"></div><div><label>Job title</label><input type="text" id="cvTitle" value="Software Engineer" placeholder="e.g. Software Engineer"></div></div>
+<div class="row3"><div><label>Email</label><input type="text" id="cvEmail" placeholder="you@example.com"></div><div><label>Phone</label><input type="text" id="cvPhone" placeholder="+92 300 1234567"></div><div><label>Location</label><input type="text" id="cvLocation" placeholder="City, Country"></div></div>
+<label>Professional summary</label><textarea id="cvSummary" style="min-height:90px" placeholder="A short paragraph about you...">Software Engineer with 5 years of experience building web applications with Python and Django.</textarea>
+<h3 style="margin:20px 0 4px">Work experience</h3><div id="cvExpRows"></div>
+<div class="btnrow"><button class="btn btn-ghost" onclick="addCvExp()">+ Add experience</button></div>
+<h3 style="margin:20px 0 4px">Education</h3><div id="cvEduRows"></div>
+<div class="btnrow"><button class="btn btn-ghost" onclick="addCvEdu()">+ Add education</button></div>
+<label>Skills (comma separated)</label><input type="text" id="cvSkills" value="Python, Django, SQL, AWS" placeholder="Python, SQL, Excel, Communication">
+<div class="btnrow"><button class="btn btn-accent" onclick="printCV()">⬇ Download PDF</button><button class="btn btn-ghost" onclick="cvSample()">Fill sample CV</button></div>
+<p style="color:var(--muted);font-size:13px">Download uses your browser's print dialog — choose “Save as PDF”. Your data never leaves your device.</p>
+</div>
+<h3 style="margin:26px 0 8px">Live preview</h3>
+<div id="cvPreview" style="background:#fff;color:#111;border:1px solid var(--line);border-radius:16px;padding:28px;max-width:800px"></div>`,
+gpa:`<div class="row"><div><label>Grade scale</label><select id="gpaScale"><option value="4">4.0 scale</option><option value="10">10-point scale</option></select></div><div><label>&nbsp;</label><button class="btn btn-ghost" style="width:100%" onclick="addGpaRow()">+ Add Subject</button></div></div><div id="gpaRows"></div><div class="stats"><div class="stat"><b id="gpaResult">—</b><span>Your GPA</span></div><div class="stat"><b id="gpaCredits">—</b><span>Total credits</span></div><div class="stat"><b id="gpaPoints">—</b><span>Quality points</span></div><div class="stat"><b id="gpaScaleOut">4.0</b><span>Scale</span></div></div><p id="gpaMsg" style="color:var(--muted);font-size:13px">GPA = total (credit × grade point) ÷ total credits. Enter grade points on the scale you selected.</p>`,
+marks:`<div class="btnrow" style="margin-top:0"><button class="btn btn-ghost" onclick="addMarksRow()">+ Add Subject</button></div><div id="marksRows"></div><div class="stats"><div class="stat"><b id="marksObtained">—</b><span>Obtained marks</span></div><div class="stat"><b id="marksTotal">—</b><span>Total marks</span></div><div class="stat"><b id="marksPct">—</b><span>Percentage</span></div><div class="stat"><b id="marksGrade">—</b><span>Grade (guide)</span></div></div><p style="color:var(--muted);font-size:13px">Percentage = (obtained ÷ total) × 100. Grade bands are a general guide — your school or board may differ.</p>`,
+invoice:`<div class="row"><div><label>Your business name</label><input type="text" id="invBiz" value="My Business" placeholder="e.g. ToolZap Studio"></div><div><label>Client name</label><input type="text" id="invClient" value="Client Name" placeholder="e.g. Ahmed Khan"></div></div><div class="row3"><div><label>Invoice number</label><input type="text" id="invNo" value="INV-001"></div><div><label>Invoice date</label><input type="text" id="invDate" placeholder="2026-12-09"></div><div><label>Currency symbol</label><input type="text" id="invCur" value="$"></div></div><label>Business details (address, email, phone — optional)</label><input type="text" id="invBizInfo" placeholder="Riyadh, Saudi Arabia · hello@example.com"><h3 style="margin:20px 0 4px">Items</h3><div id="invRows"></div><div class="btnrow"><button class="btn btn-ghost" onclick="addInvRow()">+ Add item</button></div><div class="row"><div><label>Discount %</label><input type="number" id="invDisc" value="0" min="0" max="100"></div><div><label>Tax %</label><input type="number" id="invTax" value="0" min="0"></div></div><label>Notes (optional)</label><input type="text" id="invNotes" placeholder="Thank you for your business."><div class="btnrow"><button class="btn btn-accent" onclick="printInvoice()">⬇ Print / Save PDF</button><button class="btn" onclick="downloadInvoice()">Download invoice</button></div><p style="color:var(--muted);font-size:13px">Print uses your browser dialog — choose “Save as PDF”. Your data never leaves your device.</p><h3 style="margin:26px 0 8px">Live preview</h3><div id="invPreview" style="background:#fff;color:#111;border:1px solid var(--line);border-radius:16px;padding:28px;max-width:800px"></div>`,
+margin:`<div class="row"><div><label>Cost price</label><input type="number" id="mgCost" value="80"></div><div><label>Selling price</label><input type="number" id="mgPrice" value="100"></div></div><div class="stats"><div class="stat"><b id="mgProfit">—</b><span>Profit</span></div><div class="stat"><b id="mgMargin">—</b><span>Profit margin</span></div><div class="stat"><b id="mgMarkup">—</b><span>Markup</span></div><div class="stat"><b id="mgRatio">—</b><span>Price ÷ cost</span></div></div><h3 style="margin:24px 0 4px">Price for a target margin</h3><div class="row"><div><label>Target margin %</label><input type="number" id="mgTarget" value="30"></div><div><label>Required selling price</label><div class="result" style="margin:0"><b id="mgTargetPrice">—</b></div></div></div><p style="color:var(--muted);font-size:13px">Margin is profit as a % of selling price; markup is profit as a % of cost. They are not the same number.</p>`,
+waqr:`<div class="row"><div><label>WhatsApp number (country code + number, digits only)</label><input type="text" id="waNum" value="966500000000" placeholder="e.g. 9665xxxxxxxx or 923xxxxxxxxx"></div><div><label>Size</label><select id="waSize"><option value="200">Small (200px)</option><option value="300" selected>Medium (300px)</option><option value="500">Large (500px)</option></select></div></div><label>Pre-filled message (optional)</label><input type="text" id="waMsg" value="Hi! I found you on ToolZap." placeholder="Hi, I want to order…"><div class="btnrow"><button class="btn btn-accent" onclick="genWaQR()">Generate WhatsApp QR</button><button class="btn" onclick="dlWaQR()">Download PNG</button><button class="btn btn-ghost" onclick="copyText('waLink')">Copy wa.me link</button></div><label>Your wa.me link</label><input type="text" id="waLink" readonly><div class="qrbox"><div id="waOut"></div></div><p id="waNote" style="color:var(--muted);font-size:13px">Use full international format with country code, digits only — no +, spaces or dashes. Test with your phone before printing.</p>`,
+hashtag:`<label>Topic / keywords</label><input type="text" id="htTopic" value="coffee shop riyadh" placeholder="e.g. home workout, coffee shop, travel pakistan"><div class="row"><div><label>How many hashtags</label><select id="htCount"><option value="10">10</option><option value="15" selected>15</option><option value="20">20</option><option value="30">30</option></select></div><div><label>&nbsp;</label><button class="btn btn-accent" style="width:100%" onclick="genHashtags()">Generate Hashtags</button></div></div><label>Your hashtags</label><textarea id="htOut" readonly style="min-height:110px"></textarea><div class="btnrow"><button class="btn" onclick="copyText('htOut')">Copy hashtags</button></div><p style="color:var(--muted);font-size:13px">Built from your keywords — relevant tags, no fake “trending” claims. Remove any tag that does not fit your post.</p>`,
+username:`<label>Your name or keyword</label><input type="text" id="unBase" value="aftab" placeholder="e.g. aftab, coffee, gamer"><div class="row"><div><label>Style</label><select id="unStyle"><option value="clean">Clean</option><option value="creative" selected>Creative</option><option value="gaming">Gaming</option></select></div><div><label>&nbsp;</label><button class="btn btn-accent" style="width:100%" onclick="genUsernames()">Generate Usernames</button></div></div><label>Username ideas (one per line)</label><textarea id="unOut" readonly style="min-height:180px"></textarea><div class="btnrow"><button class="btn" onclick="copyText('unOut')">Copy list</button><button class="btn btn-ghost" onclick="genUsernames()">↻ More ideas</button></div><p style="color:var(--muted);font-size:13px">Check availability on the platform itself — this tool generates ideas, it cannot reserve names.</p>`,
+signature:`<div class="btnrow" style="margin-top:0"><button class="btn btn-accent sig-tab active" id="sigTabDraw" onclick="sigMode('draw')">✍️ Draw</button><button class="btn btn-ghost sig-tab" id="sigTabType" onclick="sigMode('type')">⌨️ Type</button></div><div id="sigTypeBox" class="hidden"><div class="row"><div><label>Your name</label><input type="text" id="sigName" value="Aftab Ahmad" placeholder="Type your name"></div><div><label>Handwriting style</label><select id="sigFont"><option value="cursive">Cursive</option><option value="'Segoe Script',cursive">Script</option><option value="'Brush Script MT',cursive">Brush</option><option value="'Comic Sans MS',cursive">Casual</option></select></div></div></div><label>Signature pad</label><canvas id="sigCanvas" class="sig-canvas" width="900" height="300"></canvas><div class="row"><div><label>Ink colour</label><select id="sigColor"><option value="#141210">Black</option><option value="#1D4ED8">Blue</option><option value="#0E7569">Teal</option></select></div><div><label>Thickness: <span id="sigWidthVal">3</span></label><input type="range" id="sigWidth" min="1" max="8" value="3"></div></div><div class="btnrow"><button class="btn btn-accent" onclick="downloadSignature()">⬇ Download PNG</button><button class="btn btn-ghost" onclick="clearSignature()">Clear</button></div><p style="color:var(--muted);font-size:13px">Transparent background PNG. Your signature is created in your browser and never uploaded.</p>`,
+};
+
+const UNITS={
+ length:{m:1,km:1000,cm:.01,mm:.001,mi:1609.344,yd:.9144,ft:.3048,in:.0254},
+ weight:{kg:1,g:.001,mg:.000001,t:1000,lb:.453592,oz:.0283495},
+ temp:'temp',
+ area:{'sq m':1,'sq km':1000000,'sq ft':.092903,'sq mi':2589988,acre:4046.86,hectare:10000},
+ volume:{L:1,mL:.001,'cu m':1000,gal:3.78541,cup:.236588},
+ speed:{'km/h':1,'m/s':3.6,mph:1.60934,knot:1.852}
+};
+const TZS=['UTC','Asia/Riyadh','Asia/Dubai','Asia/Karachi','Asia/Kolkata','Asia/Dhaka','Asia/Singapore','Asia/Tokyo','Europe/London','Europe/Paris','America/New_York','America/Chicago','America/Denver','America/Los_Angeles','Australia/Sydney','Pacific/Auckland'];
+
+const INIT={
+ word(){const el=document.getElementById('wText');const upd=()=>{const v=el.value;const words=v.trim()?v.trim().split(/\s+/):[];document.getElementById('wWords').textContent=words.length;document.getElementById('wChars').textContent=v.length;document.getElementById('wSent').textContent=v.trim()?(v.match(/[.!?]+/g)||[]).length||1:0;document.getElementById('wPara').textContent=v.trim()?v.split(/\n\s*\n/).filter(Boolean).length:0;document.getElementById('wRead').textContent=(words.length/200).toFixed(1)+' min';document.getElementById('wSpeak').textContent=(words.length/130).toFixed(1)+' min';document.getElementById('wLong').textContent=words.length?words.reduce((a,b)=>b.length>a.length?b:a,''):'—';document.getElementById('wUnique').textContent=new Set(words.map(w=>w.toLowerCase())).size};el.addEventListener('input',upd);upd()},
+ char(){const el=document.getElementById('cText');const upd=()=>{const v=el.value;document.getElementById('cTotal').textContent=v.length;document.getElementById('cNoSpace').textContent=v.replace(/\s/g,'').length;document.getElementById('cLetters').textContent=(v.match(/[A-Za-z\u0600-\u06FF]/g)||[]).length;document.getElementById('cNumbers').textContent=(v.match(/\d/g)||[]).length;const lim=+document.getElementById('cLimit').value||0;document.getElementById('cRemain').textContent=lim-v.length};el.addEventListener('input',upd);document.getElementById('cLimit').addEventListener('input',upd);upd()},
+ qr(){genQR()},
+ pass(){document.getElementById('pLen').addEventListener('input',e=>document.getElementById('pLenVal').textContent=e.target.value);genPass()},
+ unit(){unitCat();document.getElementById('uVal').addEventListener('input',calcUnit);document.getElementById('uFrom').addEventListener('change',calcUnit);document.getElementById('uTo').addEventListener('change',calcUnit)},
+ tz(){const f=document.getElementById('tzFrom'),t=document.getElementById('tzTo');TZS.forEach(z=>{f.innerHTML+=`<option>${z}</option>`;t.innerHTML+=`<option>${z}</option>`});f.value='Asia/Riyadh';t.value='Europe/London';tzNow();convTZ()},
+ loan(){calcLoan()}, discount(){calcDisc()}, gst(){calcGST()},
+ cgpa(){addCgRow('Mathematics',4,9);addCgRow('Science',4,8);addCgRow('English',3,9);calcCGPA()},
+ imgpdf(){document.getElementById('ipFiles').addEventListener('change',e=>{const p=document.getElementById('ipPreview');p.innerHTML='';[...e.target.files].forEach(f=>{const img=document.createElement('img');img.className='thumb';img.src=URL.createObjectURL(f);p.appendChild(img)})})},
+ pct(){['pc1Pct','pc1Num','pc2X','pc2Y','pc3From','pc3To'].forEach(id=>document.getElementById(id).addEventListener('input',calcPct));calcPct()},
+ bmi(){['bmiKg','bmiCm','bmiLb','bmiFt','bmiIn'].forEach(id=>document.getElementById(id).addEventListener('input',calcBMI));document.getElementById('bmiUnit').addEventListener('change',e=>{document.getElementById('bmiMetric').classList.toggle('hidden',e.target.value!=='metric');document.getElementById('bmiImperial').classList.toggle('hidden',e.target.value!=='imperial');calcBMI()});calcBMI()},
+ sci(){buildSci();sciKeyHandler()},
+ imgcomp(){document.getElementById('icQuality').addEventListener('input',e=>document.getElementById('icQVal').textContent=e.target.value)},
+ pomodoro(){pomo.mode='focus';pomo.total=25*60;pomo.left=25*60;pomo.running=false;pomo.done=0;if(pomo.timer){clearInterval(pomo.timer);pomo.timer=null}renderPomo()},
+ currency(){const list=['USD','EUR','GBP','SAR','PKR','INR','AED','KWD','QAR','EGP','TRY','JPY','CNY','CAD','AUD'];const f=document.getElementById('cuFrom'),t=document.getElementById('cuTo');f.innerHTML=list.map(c=>`<option>${c}</option>`).join('');t.innerHTML=list.map(c=>`<option>${c}</option>`).join('');f.value='USD';t.value='SAR';convCurrency()},
+ pdfmerge(){document.getElementById('pmFiles').addEventListener('change',e=>{const l=document.getElementById('pmList');l.innerHTML=[...e.target.files].map((f,i)=>`<div style="padding:8px 12px;border:1px solid var(--line);border-radius:10px;margin-top:6px;font-size:14px">${i+1}. ${f.name} <span style="color:var(--muted)">(${(f.size/1024).toFixed(0)} KB)</span></div>`).join('')})},
+ cv(){
+  document.getElementById('cvExpRows').addEventListener('input',updateCVPreview);
+  document.getElementById('cvEduRows').addEventListener('input',updateCVPreview);
+  ['cvName','cvTitle','cvEmail','cvPhone','cvLocation','cvSummary','cvSkills'].forEach(function(id){const el=document.getElementById(id);if(el)el.addEventListener('input',updateCVPreview);});
+  addCvExp('Backend Developer','ABC Company','2020','2024','Built APIs with Python and Django.');
+  addCvEdu('BSc Computer Science','','2019');
+  window.addEventListener('afterprint',function(){document.body.classList.remove('cv-print');});
+  updateCVPreview();
+ },
+ gpa(){document.getElementById('gpaRows').addEventListener('input',calcGPA);document.getElementById('gpaScale').addEventListener('change',calcGPA);addGpaRow('Mathematics',4,3.7);addGpaRow('Science',4,3.3);addGpaRow('English',3,4.0);calcGPA()},
+ marks(){document.getElementById('marksRows').addEventListener('input',calcMarks);addMarksRow('Mathematics',88,100);addMarksRow('Science',82,100);addMarksRow('English',90,100);calcMarks()},
+ invoice(){['invBiz','invClient','invNo','invDate','invCur','invBizInfo','invDisc','invTax','invNotes'].forEach(function(id){document.getElementById(id).addEventListener('input',updateInvoice);});document.getElementById('invRows').addEventListener('input',updateInvoice);addInvRow('Service / product',1,100);window.addEventListener('afterprint',function(){document.body.classList.remove('inv-print');});updateInvoice()},
+ margin(){['mgCost','mgPrice','mgTarget'].forEach(function(id){document.getElementById(id).addEventListener('input',calcMargin);});calcMargin()},
+ waqr(){genWaQR()},
+ hashtag(){genHashtags()},
+ username(){genUsernames()},
+ signature(){const c=document.getElementById('sigCanvas');c.addEventListener('mousedown',sigStart);c.addEventListener('mousemove',sigMove);c.addEventListener('mouseup',sigEnd);c.addEventListener('mouseleave',sigEnd);c.addEventListener('touchstart',sigStart,{passive:false});c.addEventListener('touchmove',sigMove,{passive:false});c.addEventListener('touchend',sigEnd);document.getElementById('sigWidth').addEventListener('input',function(e){document.getElementById('sigWidthVal').textContent=e.target.value;});['sigName','sigFont','sigColor'].forEach(function(id){document.getElementById(id).addEventListener('input',function(){if(sigModeState==='type')renderTypedSignature();});});},
+};
+
+function genQR(){const txt=document.getElementById('qrText').value||' ';const size=+document.getElementById('qrSize').value;const out=document.getElementById('qrOut');out.innerHTML='';new QRCode(out,{text:txt,width:size,height:size,correctLevel:QRCode.CorrectLevel.M})}
+function dlQR(){const c=document.querySelector('#qrOut canvas');const img=document.querySelector('#qrOut img');if(c)downloadURI(c.toDataURL('image/png'),'qrcode.png');else if(img)downloadURI(img.src,'qrcode.png');else toast('Generate a QR code first')}
+function genPass(){let chars='';if(document.getElementById('pUpper').checked)chars+='ABCDEFGHIJKLMNOPQRSTUVWXYZ';if(document.getElementById('pLower').checked)chars+='abcdefghijklmnopqrstuvwxyz';if(document.getElementById('pNum').checked)chars+='0123456789';if(document.getElementById('pSym').checked)chars+='!@#$%^&*()_+-=[]{};:,.<>?';if(!chars){toast('Select at least one character type');return}const len=+document.getElementById('pLen').value;let p='';const arr=new Uint32Array(len);crypto.getRandomValues(arr);for(let i=0;i<len;i++)p+=chars[arr[i]%chars.length];document.getElementById('pOut').value=p;let score=0;if(len>=12)score++;if(len>=16)score++;if(/[A-Z]/.test(p)&&/[a-z]/.test(p))score++;if(/\d/.test(p))score++;if(/[^A-Za-z0-9]/.test(p))score++;const labels=['Weak','Fair','Good','Strong','Excellent'];document.getElementById('pBar').style.width=(score*20)+'%';document.getElementById('pStrength').textContent='Strength: '+labels[Math.min(score,4)]+' — length '+len}
+function unitCat(){const cat=document.getElementById('uCat').value;const f=document.getElementById('uFrom'),t=document.getElementById('uTo');let opts=[];if(cat==='temp')opts=['Celsius','Fahrenheit','Kelvin'];else opts=Object.keys(UNITS[cat]);f.innerHTML=opts.map(o=>`<option>${o}</option>`).join('');t.innerHTML=opts.map(o=>`<option>${o}</option>`).join('');if(opts[1])t.selectedIndex=1;calcUnit()}
+function unitSwap(){const f=document.getElementById('uFrom'),t=document.getElementById('uTo');const v=f.value;f.value=t.value;t.value=v;calcUnit()}
+function calcUnit(){const cat=document.getElementById('uCat').value;const val=parseFloat(document.getElementById('uVal').value);const from=document.getElementById('uFrom').value,to=document.getElementById('uTo').value;if(isNaN(val)){document.getElementById('uRes').textContent='—';return}let res;if(cat==='temp'){let c=from==='Celsius'?val:from==='Fahrenheit'?(val-32)*5/9:val-273.15;res=to==='Celsius'?c:to==='Fahrenheit'?c*9/5+32:c+273.15}else{res=val*UNITS[cat][from]/UNITS[cat][to]}document.getElementById('uRes').textContent=`${fmt(val)} ${from} = ${fmt(res)} ${to}`}
+function tzNow(){const now=new Date();now.setMinutes(now.getMinutes()-now.getTimezoneOffset());document.getElementById('tzInput').value=now.toISOString().slice(0,16)}
+function convTZ(){const v=document.getElementById('tzInput').value;if(!v)return;const from=document.getElementById('tzFrom').value,to=document.getElementById('tzTo').value;try{const naive=new Date(v);const utcGuess=new Date(naive.toLocaleString('en-US',{timeZone:from}));const diff=naive-utcGuess;const actual=new Date(naive.getTime()+diff);const out=actual.toLocaleString('en-GB',{timeZone:to,weekday:'long',year:'numeric',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:true});const outFrom=actual.toLocaleString('en-GB',{timeZone:from,weekday:'long',year:'numeric',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:true});document.getElementById('tzRes').innerHTML=`<span>${from}</span><br><b>${outFrom}</b><br><br><span>→ ${to}</span><br><b>${out}</b>`}catch(e){document.getElementById('tzRes').textContent='Could not convert — please check the date/time.'}}
+function jsonFmt(min){const inp=document.getElementById('jIn').value;const msg=document.getElementById('jMsg');try{const obj=JSON.parse(inp);document.getElementById('jOut').value=min?JSON.stringify(obj):JSON.stringify(obj,null,2);msg.textContent='✓ Valid JSON';msg.style.color='var(--accent)'}catch(e){msg.textContent='✕ Invalid JSON: '+e.message;msg.style.color='#DC2626';document.getElementById('jOut').value=''}}
+function htmlConv(enc){const v=document.getElementById('hIn').value;if(enc){document.getElementById('hOut').value=v.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#039;')}else{const ta=document.createElement('textarea');ta.innerHTML=v;document.getElementById('hOut').value=ta.value}}
+function caseConv(type){let v=document.getElementById('caseIn').value;let out=v;if(type==='upper')out=v.toUpperCase();if(type==='lower')out=v.toLowerCase();if(type==='title')out=v.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());if(type==='sentence')out=v.toLowerCase().replace(/(^\s*\w|[.!?]\s*\w)/g,c=>c.toUpperCase());if(type==='camel')out=v.toLowerCase().replace(/[^a-zA-Z0-9]+(.)/g,(m,c)=>c.toUpperCase());if(type==='snake')out=v.trim().toLowerCase().replace(/[^a-z0-9]+/g,'_');if(type==='alt')out=v.split('').map((c,i)=>i%2?c.toUpperCase():c.toLowerCase()).join('');if(type==='reverse')out=v.split('').reverse().join('');document.getElementById('caseOut').value=out}
+function calcLoan(){const P=+document.getElementById('lAmt').value||0,r=(+document.getElementById('lRate').value||0)/100/12,n=(+document.getElementById('lYears').value||0)*12;if(!P||!n){return}const m=r===0?P/n:P*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);document.getElementById('lMonthly').textContent=money(m);document.getElementById('lTotal').textContent=money(m*n);document.getElementById('lInterest').textContent=money(m*n-P);document.getElementById('lPayments').textContent=n}
+function calcDisc(){const p=+document.getElementById('dPrice').value||0,d=+document.getElementById('dPct').value||0;const save=p*d/100;document.getElementById('dFinal').textContent=money(p-save);document.getElementById('dSave').textContent=money(save);document.getElementById('dPctOut').textContent=d+'%';document.getElementById('dOrig').textContent=money(p)}
+function calcGST(){const amt=+document.getElementById('gAmt').value||0;const custom=parseFloat(document.getElementById('gCustom').value);const rate=isNaN(custom)?+document.getElementById('gRate').value:custom;const mode=document.getElementById('gMode').value;let base,tax,total;if(mode==='add'){base=amt;tax=amt*rate/100;total=amt+tax}else{total=amt;base=amt/(1+rate/100);tax=total-base}document.getElementById('gBase').textContent=money(base);document.getElementById('gTax').textContent=money(tax);document.getElementById('gTotal').textContent=money(total);document.getElementById('gRateOut').textContent=rate+'%'}
+async function imagesToPDF(){const files=document.getElementById('ipFiles').files;if(!files.length){toast('Choose at least one image');return}const {jsPDF}=window.jspdf;let pdf=null;for(let i=0;i<files.length;i++){const data=await new Promise(res=>{const r=new FileReader();r.onload=()=>res(r.result);r.readAsDataURL(files[i])});const img=new Image();await new Promise(res=>{img.onload=res;img.src=data});const orient=img.width>img.height?'landscape':'portrait';if(i===0){pdf=new jsPDF({orientation:orient,unit:'px',format:[img.width,img.height]})}else{pdf.addPage([img.width,img.height],orient)}pdf.addImage(data,'JPEG',0,0,img.width,img.height)}pdf.save('images.pdf');document.getElementById('ipMsg').textContent='✓ PDF downloaded with '+files.length+' page(s).'}
+async function pdfToJpg(){const f=document.getElementById('pjFile').files[0];if(!f){toast('Choose a PDF first');return}const msg=document.getElementById('pjMsg'),out=document.getElementById('pjOut');out.innerHTML='';msg.textContent='Converting…';try{pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';const buf=await f.arrayBuffer();const pdf=await pdfjsLib.getDocument({data:buf}).promise;for(let p=1;p<=pdf.numPages;p++){const page=await pdf.getPage(p);const vp=page.getViewport({scale:2});const canvas=document.createElement('canvas');canvas.width=vp.width;canvas.height=vp.height;await page.render({canvasContext:canvas.getContext('2d'),viewport:vp}).promise;const url=canvas.toDataURL('image/jpeg',.92);const wrap=document.createElement('div');wrap.innerHTML=`<img src="${url}" alt="Page ${p}"><div class="btnrow"><button class="btn" onclick="downloadURI('${''}','')">Download Page ${p}</button></div>`;wrap.querySelector('button').onclick=()=>downloadURI(url,'page-'+p+'.jpg');out.appendChild(wrap)}msg.textContent='✓ Done — '+pdf.numPages+' page(s) converted.'}catch(e){msg.textContent='Could not convert this PDF. It may be protected or corrupted.'}}
+let cgCount=0;
+function addCgRow(name='',credits='',gp=''){cgCount++;const div=document.createElement('div');div.className='row3 cg-row';div.style.marginTop='10px';div.innerHTML=`<div><label>Subject</label><input type="text" class="cg-name" value="${name}" placeholder="Subject ${cgCount}"></div><div><label>Credits</label><input type="number" class="cg-cr" value="${credits}" placeholder="4"></div><div><label>Grade Point (0–10)</label><input type="number" class="cg-gp" value="${gp}" step="0.1" min="0" max="10" placeholder="9"></div>`;document.getElementById('cgRows').appendChild(div)}
+function calcCGPA(){let tc=0,tw=0;document.querySelectorAll('.cg-row').forEach(r=>{const cr=parseFloat(r.querySelector('.cg-cr').value)||0;const gp=parseFloat(r.querySelector('.cg-gp').value)||0;tc+=cr;tw+=cr*gp});if(!tc){toast('Add credits and grade points first');return}const cg=tw/tc;document.getElementById('cgResult').textContent=cg.toFixed(2);document.getElementById('cgPct').textContent=(cg*9.5).toFixed(1)+'%';document.getElementById('cgCredits').textContent=tc;document.getElementById('cgGrade').textContent=cg>=9?'Outstanding':cg>=8?'Excellent':cg>=7?'Good':cg>=6?'Average':'Needs improvement'}
+
+/* ---- Percentage Calculator ---- */
+function calcPct(){
+  const p1=parseFloat(document.getElementById('pc1Pct').value),n1=parseFloat(document.getElementById('pc1Num').value);
+  document.getElementById('pc1Res').textContent=(isNaN(p1)||isNaN(n1))?'—':fmt(p1/100*n1);
+  const x=parseFloat(document.getElementById('pc2X').value),y=parseFloat(document.getElementById('pc2Y').value);
+  document.getElementById('pc2Res').textContent=(isNaN(x)||isNaN(y)||y===0)?'—':fmt(x/y*100)+'%';
+  const a=parseFloat(document.getElementById('pc3From').value),b=parseFloat(document.getElementById('pc3To').value);
+  if(isNaN(a)||isNaN(b)||a===0){document.getElementById('pc3Res').textContent='—'}
+  else{const d=(b-a)/Math.abs(a)*100;document.getElementById('pc3Res').textContent=(d>0?'+':'')+fmt(d)+'% '+(d>0?'increase':d<0?'decrease':'no change')}
+}
+
+/* ---- BMI Calculator ---- */
+function calcBMI(){
+  const unit=document.getElementById('bmiUnit').value;let kg,cm;
+  if(unit==='metric'){kg=parseFloat(document.getElementById('bmiKg').value);cm=parseFloat(document.getElementById('bmiCm').value)}
+  else{const lb=parseFloat(document.getElementById('bmiLb').value),ft=parseFloat(document.getElementById('bmiFt').value)||0,inch=parseFloat(document.getElementById('bmiIn').value)||0;kg=lb*0.453592;cm=(ft*12+inch)*2.54}
+  const valEl=document.getElementById('bmiVal'),catEl=document.getElementById('bmiCat');
+  if(!kg||!cm||kg<=0||cm<=0){valEl.textContent='—';catEl.textContent='—';document.getElementById('bmiRange').textContent='—';document.getElementById('bmiDiff').textContent='—';return}
+  const m=cm/100,bmi=kg/(m*m);
+  valEl.textContent=bmi.toFixed(1);
+  catEl.textContent=bmi<18.5?'Underweight':bmi<25?'Healthy':bmi<30?'Overweight':'Obese';
+  const lo=18.5*m*m,hi=24.9*m*m,kgUnit=unit==='metric';
+  document.getElementById('bmiRange').textContent=kgUnit?lo.toFixed(1)+' – '+hi.toFixed(1)+' kg':(lo/0.453592).toFixed(0)+' – '+(hi/0.453592).toFixed(0)+' lb';
+  document.getElementById('bmiDiff').textContent=kg<lo?('Gain '+(kgUnit?(lo-kg).toFixed(1)+' kg':((lo-kg)/0.453592).toFixed(1)+' lb')):kg>hi?('Lose '+(kgUnit?(kg-hi).toFixed(1)+' kg':((kg-hi)/0.453592).toFixed(1)+' lb')):'In healthy range ✓';
+  const pct=Math.min(100,Math.max(0,(bmi-14)/(40-14)*100));
+  document.getElementById('bmiMarker').style.left='calc('+pct+'% - 2px)';
+}
+
+/* ---- Scientific Calculator ---- */
+let sciExpr='',sciFresh=true;
+function sciShow(){document.getElementById('sciDisp').textContent=sciExpr||'0'}
+function sciPush(v){if(sciFresh&&( /[0-9.]/.test(v)||v==='(')){sciExpr=''}sciFresh=false;sciExpr+=v;sciShow()}
+function sciClear(){sciExpr='';sciFresh=false;sciShow()}
+function sciBack(){sciExpr=sciExpr.slice(0,-1);sciShow()}
+function sciFunc(fn){if(sciFresh){sciExpr=''}sciFresh=false;sciExpr+=fn+'(';sciShow()}
+function sciFactorial(n){if(n<0||Math.floor(n)!==n||n>170)throw new Error('bad');let f=1;for(let i=2;i<=n;i++)f*=i;return f}
+function sciEval(src){
+  let pos=0;
+  function peek(){return src[pos]}
+  function parseExpr(){let v=parseTerm();while(peek()==='+'||peek()==='-'){const op=src[pos++];const r=parseTerm();v=op==='+'?v+r:v-r}return v}
+  function parseTerm(){let v=parseFactor();while(peek()==='*'||peek()==='/'||peek()==='%'){const op=src[pos++];const r=parseFactor();v=op==='*'?v*r:op==='/'?v/r:v%r}return v}
+  function parseFactor(){let v=parseUnary();if(peek()==='^'){pos++;v=Math.pow(v,parseFactor())}return v}
+  function parseUnary(){if(peek()==='-'){pos++;return -parseUnary()}if(peek()==='+'){pos++;return parseUnary()}return parsePostfix()}
+  function parsePostfix(){let v=parseAtom();while(peek()==='!'){pos++;v=sciFactorial(v)}return v}
+  function parseAtom(){
+    const ch=peek();
+    if(ch==='('){pos++;const v=parseExpr();if(peek()!==')')throw new Error('bad');pos++;return v}
+    if(ch==='π'){pos++;return Math.PI}
+    if(ch==='e'){pos++;return Math.E}
+    if(ch!==undefined&&/[0-9.]/.test(ch)){let s='';while(pos<src.length&&/[0-9.]/.test(src[pos]))s+=src[pos++];const n=parseFloat(s);if(isNaN(n))throw new Error('bad');return n}
+    const m=src.slice(pos).match(/^(sin|cos|tan|log|ln|√)\(/);
+    if(m){pos+=m[0].length;const arg=parseExpr();if(peek()!==')')throw new Error('bad');pos++;
+      if(m[1]==='sin')return Math.sin(arg);if(m[1]==='cos')return Math.cos(arg);if(m[1]==='tan')return Math.tan(arg);
+      if(m[1]==='log')return Math.log10(arg);if(m[1]==='ln')return Math.log(arg);return Math.sqrt(arg)}
+    throw new Error('bad');
+  }
+  const v=parseExpr();
+  if(pos!==src.length)throw new Error('bad');
+  return v;
+}
+function sciEquals(){
+  if(!sciExpr)return;
+  try{
+    const r=sciEval(sciExpr);
+    if(typeof r!=='number'||!isFinite(r))throw new Error('bad');
+    sciExpr=String(Math.round(r*1e12)/1e12);sciFresh=true;sciShow();
+  }catch(err){document.getElementById('sciDisp').textContent='Error';sciExpr='';sciFresh=true}
+}
+function buildSci(){
+  const keys=[
+    ['C','sciClear()','background:#DC2626;color:#fff'],['⌫','sciBack()',''],['(','sciPush(\'(\')',''],[')','sciPush(\')\')',''],['÷','sciPush(\'/\')',''],
+    ['sin','sciFunc(\'sin\')',''],['cos','sciFunc(\'cos\')',''],['tan','sciFunc(\'tan\')',''],['π','sciPush(\'π\')',''],['×','sciPush(\'*\')',''],
+    ['log','sciFunc(\'log\')',''],['ln','sciFunc(\'ln\')',''],['√','sciFunc(\'√\')',''],['xʸ','sciPush(\'^\')',''],['−','sciPush(\'-\')',''],
+    ['7',"sciPush('7')",'font-weight:800'],['8',"sciPush('8')",'font-weight:800'],['9',"sciPush('9')",'font-weight:800'],['x!','sciPush(\'!\')',''],['+','sciPush(\'+\')',''],
+    ['4',"sciPush('4')",'font-weight:800'],['5',"sciPush('5')",'font-weight:800'],['6',"sciPush('6')",'font-weight:800'],['e','sciPush(\'e\')',''],['%','sciPush(\'%\')',''],
+    ['1',"sciPush('1')",'font-weight:800'],['2',"sciPush('2')",'font-weight:800'],['3',"sciPush('3')",'font-weight:800'],['0',"sciPush('0')",'font-weight:800'],['.','sciPush(\'.\')','font-weight:800']
+  ];
+  document.getElementById('sciKeys').innerHTML=keys.map(k=>`<button class="btn btn-ghost" style="${k[2]||''}" onclick="${k[1]}">${k[0]}</button>`).join('')+'<button class="btn btn-accent" style="grid-column:1/-1" onclick="sciEquals()">=</button>';
+}
+function sciKeyHandler(){
+  document.onkeydown=e=>{
+    if(!document.getElementById('sciDisp'))return;
+    if(e.target.matches('input,textarea,select'))return;
+    const k=e.key;
+    if(/^[0-9.+\-*/()^%!]$/.test(k)){sciPush(k);e.preventDefault()}
+    else if(k==='Enter'||k==='='){sciEquals();e.preventDefault()}
+    else if(k==='Backspace'){sciBack();e.preventDefault()}
+    else if(k==='Escape'){sciClear()}
+    else if(k==='p'){sciPush('π')}
+  };
+}
+
+/* ---- Image Compressor & Resizer ---- */
+function fmtSize(b){return b<1024?b+' B':b<1048576?(b/1024).toFixed(1)+' KB':(b/1048576).toFixed(2)+' MB'}
+function compressImage(){
+  const f=document.getElementById('icFile').files[0];
+  if(!f){toast('Choose an image first');return}
+  const q=(+document.getElementById('icQuality').value||80)/100;
+  const maxW=parseFloat(document.getElementById('icWidth').value);
+  const img=new Image();
+  img.onload=()=>{
+    let w=img.naturalWidth,h=img.naturalHeight;
+    if(maxW&&w>maxW){h=Math.round(h*maxW/w);w=maxW}
+    const c=document.createElement('canvas');c.width=w;c.height=h;
+    c.getContext('2d').drawImage(img,0,0,w,h);
+    URL.revokeObjectURL(img.src);
+    c.toBlob(blob=>{
+      if(!blob){toast('Could not compress this image');return}
+      const url=URL.createObjectURL(blob);
+      document.getElementById('icOut').classList.remove('hidden');
+      document.getElementById('icBefore').textContent=fmtSize(f.size);
+      document.getElementById('icAfter').textContent=fmtSize(blob.size);
+      const saved=(1-blob.size/f.size)*100;
+      document.getElementById('icSaved').textContent=(saved>0?saved.toFixed(0)+'% smaller':Math.abs(saved).toFixed(0)+'% larger — try lower quality');
+      document.getElementById('icDims').textContent=w+' × '+h;
+      document.getElementById('icPreview').src=url;
+      const dl=document.getElementById('icDl');dl.onclick=()=>downloadURI(url,'compressed.jpg');
+      document.getElementById('icMsg').textContent='✓ Done — download your compressed image below.';
+    },'image/jpeg',q);
+  };
+  img.onerror=()=>toast('That file could not be read as an image');
+  img.src=URL.createObjectURL(f);
+}
+
+/* ---- Typing Speed Test ---- */
+const TY_PARAS=[
+ 'The quick brown fox jumps over the lazy dog while the morning sun climbs above the quiet hills and the whole village slowly wakes to another busy day of work and laughter.',
+ 'Learning to type quickly is a skill that improves with daily practice. Keep your eyes on the screen, relax your shoulders, and let your fingers find the keys without looking down at them.',
+ 'Technology has changed the way we work, study, and talk to each other. A simple message can now travel across the world in less than a second, connecting friends, families, and businesses everywhere.',
+ 'Success rarely comes from one big moment. It grows from small habits repeated every day: reading a few pages, saving a little money, practicing a skill, and showing up even when motivation is low.',
+ 'The old library stood at the corner of the street, its tall windows glowing warmly in the evening light. Inside, students whispered over open books while the librarian shelved novels near the front desk.',
+ 'When the train finally arrived at the station, travelers hurried across the platform with their bags. Some were going home, some were starting long journeys, and all of them carried stories of their own.'
+];
+let tyText='',tyStartTime=0,tyTimer=null,tyDone=false;
+function startTyping(){
+  tyText=TY_PARAS[Math.floor(Math.random()*TY_PARAS.length)];tyDone=false;tyStartTime=0;
+  if(tyTimer){clearInterval(tyTimer);tyTimer=null}
+  document.getElementById('tyStart').classList.add('hidden');
+  document.getElementById('tyDone').classList.add('hidden');
+  document.getElementById('tyMain').classList.remove('hidden');
+  document.getElementById('tyTime').textContent='0s';document.getElementById('tyWpm').textContent='0';document.getElementById('tyAcc').textContent='100%';document.getElementById('tyProg').textContent='0%';
+  const inp=document.getElementById('tyInput');inp.value='';inp.disabled=false;
+  renderTyPara('');
+  inp.oninput=()=>tyUpdate();
+  inp.focus();
+}
+function renderTyPara(typed){
+  const el=document.getElementById('tyPara');let html='';
+  for(let i=0;i<tyText.length;i++){
+    const ch=tyText[i]===' '?'&nbsp;':tyText[i];
+    if(i<typed.length){const ok=typed[i]===tyText[i];html+='<span style="color:'+(ok?'var(--accent)':'#DC2626')+(ok?'':' ;text-decoration:underline')+'">'+ch+'</span>'}
+    else if(i===typed.length)html+='<span style="background:var(--yellow);border-radius:3px">'+ch+'</span>';
+    else html+='<span style="color:var(--muted)">'+ch+'</span>';
+  }
+  el.innerHTML=html;
+}
+function tyStats(typed){
+  let correct=0;for(let i=0;i<typed.length;i++)if(typed[i]===tyText[i])correct++;
+  const mins=tyStartTime?(Date.now()-tyStartTime)/60000:0;
+  const wpm=mins>0?Math.round((correct/5)/mins):0;
+  const acc=typed.length?Math.round(correct/typed.length*100):100;
+  return{correct,wpm,acc};
+}
+function tyUpdate(){
+  const inp=document.getElementById('tyInput');const typed=inp.value;
+  if(tyDone)return;
+  if(!tyStartTime&&typed.length){tyStartTime=Date.now();tyTimer=setInterval(()=>{const s=Math.floor((Date.now()-tyStartTime)/1000);document.getElementById('tyTime').textContent=s+'s';const st=tyStats(document.getElementById('tyInput').value);document.getElementById('tyWpm').textContent=st.wpm},250)}
+  renderTyPara(typed);
+  const st=tyStats(typed);
+  document.getElementById('tyAcc').textContent=st.acc+'%';
+  document.getElementById('tyWpm').textContent=st.wpm;
+  document.getElementById('tyProg').textContent=Math.round(typed.length/tyText.length*100)+'%';
+  if(typed.length>=tyText.length)finishTyping(st);
+}
+function finishTyping(st){
+  tyDone=true;if(tyTimer){clearInterval(tyTimer);tyTimer=null}
+  const secs=((Date.now()-tyStartTime)/1000).toFixed(1);
+  document.getElementById('tyInput').disabled=true;
+  document.getElementById('tyMain').classList.add('hidden');
+  document.getElementById('tyDone').classList.remove('hidden');
+  document.getElementById('tyFinalWpm').textContent=st.wpm+' WPM';
+  document.getElementById('tyFinalDetail').textContent='Accuracy '+st.acc+'% · Finished in '+secs+' seconds · '+(st.wpm>=60?'Excellent speed!':st.wpm>=40?'Great job — above average.':st.wpm>=25?'Good start — keep practicing.':'Nice try — practice makes you faster.');
+}
+
+/* ---- Pomodoro Timer ---- */
+const pomo={mode:'focus',total:25*60,left:25*60,running:false,timer:null,done:0};
+const POMO_MODES={focus:{mins:25,label:'Focus session'},short:{mins:5,label:'Short break'},long:{mins:15,label:'Long break'}};
+function renderPomo(){
+  const mm=String(Math.floor(pomo.left/60)).padStart(2,'0'),ss=String(pomo.left%60).padStart(2,'0');
+  const t=document.getElementById('pmTime');if(!t)return;
+  t.textContent=mm+':'+ss;
+  document.getElementById('pmLabel').textContent=POMO_MODES[pomo.mode].label+(pomo.running?' — running':'');
+  document.getElementById('pmCycles').textContent=pomo.done;
+  document.getElementById('pmRound').textContent=(pomo.done%4+1)+' of 4';
+  document.getElementById('pmBar').style.width=((pomo.total-pomo.left)/pomo.total*100)+'%';
+  document.getElementById('pmToggle').textContent=pomo.running?'⏸ Pause':'▶ Start';
+  ['pmFocus','pmShort','pmLong'].forEach((id,i)=>{const modes=['focus','short','long'];document.getElementById(id).className='btn'+(pomo.mode===modes[i]?'':' btn-ghost')});
+}
+function setPomo(mode){
+  pomo.mode=mode;pomo.total=POMO_MODES[mode].mins*60;pomo.left=pomo.total;pomo.running=false;
+  if(pomo.timer){clearInterval(pomo.timer);pomo.timer=null}
+  renderPomo();
+}
+function resetPomo(){setPomo(pomo.mode)}
+function togglePomo(){
+  if(pomo.running){pomo.running=false;clearInterval(pomo.timer);pomo.timer=null;renderPomo();return}
+  pomo.running=true;renderPomo();
+  pomo.timer=setInterval(()=>{
+    pomo.left--;
+    if(pomo.left<=0){pomo.left=0;clearInterval(pomo.timer);pomo.timer=null;pomo.running=false;pomoFinish()}
+    renderPomo();
+  },1000);
+}
+function pomoBeep(){
+  try{
+    const ctx=new (window.AudioContext||window.webkitAudioContext)();
+    [0,0.35,0.7].forEach(off=>{const o=ctx.createOscillator(),g=ctx.createGain();o.connect(g);g.connect(ctx.destination);o.frequency.value=880;o.type='sine';const t=ctx.currentTime+off;g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(0.4,t+0.03);g.gain.exponentialRampToValueAtTime(0.0001,t+0.3);o.start(t);o.stop(t+0.32)});
+  }catch(e){}
+}
+function pomoFinish(){
+  pomoBeep();
+  if(pomo.mode==='focus'){pomo.done++;toast('Focus session complete! Time for a break.');setPomo(pomo.done%4===0?'long':'short')}
+  else{toast('Break over — back to focus!');setPomo('focus')}
+}
+
+/* ---- Currency Converter ---- */
+async function convCurrency(){
+  const amt=parseFloat(document.getElementById('cuAmt').value);
+  const from=document.getElementById('cuFrom').value,to=document.getElementById('cuTo').value;
+  const res=document.getElementById('cuRes'),line=document.getElementById('cuRateLine'),msg=document.getElementById('cuMsg');
+  if(isNaN(amt)){res.textContent='—';line.textContent='Enter a valid amount.';return}
+  res.textContent='…';line.textContent='Fetching live rate…';
+  try{
+    const r=await fetch('https://open.er-api.com/v6/latest/'+from);
+    if(!r.ok)throw new Error('api');
+    const data=await r.json();
+    const rate=data&&data.rates?data.rates[to]:null;
+    if(!rate)throw new Error('rate');
+    res.textContent=money(amt*rate)+' '+to;
+    line.textContent='1 '+from+' = '+rate.toLocaleString(undefined,{maximumFractionDigits:4})+' '+to;
+    const d=data.time_last_update_utc?new Date(data.time_last_update_utc):null;
+    msg.textContent='Live rate from Open Exchange Rates API'+(d?' · Updated '+d.toLocaleDateString():'')+'. Rates are indicative, for reference only.';
+  }catch(e){
+    res.textContent='—';line.textContent='Could not load live rates.';
+    msg.textContent='⚠ Live rates are unavailable right now — check your internet connection and try again in a moment.';
+  }
+}
+function swapCurrency(){
+  const f=document.getElementById('cuFrom'),t=document.getElementById('cuTo');const v=f.value;f.value=t.value;t.value=v;convCurrency();
+}
+
+/* ---- PDF Merge & Compress ---- */
+async function mergePDFs(){
+  const files=document.getElementById('pmFiles').files;const msg=document.getElementById('pmMsg');
+  if(files.length<2){toast('Choose at least 2 PDF files');return}
+  if(typeof PDFLib==='undefined'){msg.textContent='The PDF library is still loading — check your connection and try again.';return}
+  msg.textContent='Merging…';
+  try{
+    const merged=await PDFLib.PDFDocument.create();
+    for(const f of files){
+      const doc=await PDFLib.PDFDocument.load(await f.arrayBuffer());
+      const pages=await merged.copyPages(doc,doc.getPageIndices());
+      pages.forEach(p=>merged.addPage(p));
+    }
+    const bytes=await merged.save();
+    const url=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));
+    downloadURI(url,'merged.pdf');
+    msg.textContent='✓ Merged '+files.length+' PDFs ('+merged.getPageCount()+' pages) — download started.';
+  }catch(e){msg.textContent='Could not merge these files. One of them may be protected or not a valid PDF.'}
+}
+async function compressPDF(){
+  const f=document.getElementById('pcFile').files[0];const msg=document.getElementById('pcMsg');
+  if(!f){toast('Choose a PDF first');return}
+  if(typeof PDFLib==='undefined'){msg.textContent='The PDF library is still loading — check your connection and try again.';return}
+  msg.textContent='Compressing…';
+  try{
+    const doc=await PDFLib.PDFDocument.load(await f.arrayBuffer(),{ignoreEncryption:true});
+    const bytes=await doc.save({useObjectStreams:true});
+    const url=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));
+    downloadURI(url,'compressed.pdf');
+    const diff=f.size-bytes.length;
+    msg.textContent=diff>0?('✓ Done — '+fmtSize(f.size)+' → '+fmtSize(bytes.length)+' (saved '+fmtSize(diff)+').'):('✓ Re-saved at '+fmtSize(bytes.length)+'. This PDF was already compact, so the size barely changed.');
+  }catch(e){msg.textContent='Could not compress this PDF. It may be protected or corrupted.'}
+}
+/* ---- CV Maker ---- */
+const CV_TITLES=['software engineer','backend developer','frontend developer','full stack developer','web developer','data analyst','data scientist','accountant','teacher','graphic designer','ui designer','ux designer','project manager','product manager','marketing manager','sales executive','nurse','doctor','civil engineer','electrical engineer','mechanical engineer','hr manager','customer service representative','driver','chef','photographer','content writer','digital marketer','seo specialist','business analyst','android developer','ios developer','devops engineer','qa engineer','software tester','banker','cashier','receptionist','plumber','electrician','carpenter','tailor','mechanic','data entry operator'];
+const CV_SKILLS=['python','django','flask','javascript','typescript','react','angular','vue','node.js','nodejs','sql','mysql','postgresql','mongodb','aws','azure','gcp','docker','kubernetes','git','github','excel','microsoft word','powerpoint','photoshop','illustrator','figma','html','css','java','c++','c#','php','laravel','wordpress','seo','google ads','meta ads','facebook ads','communication','leadership','teamwork','problem solving','time management','accounting','tally','quickbooks','sap','autocad','video editing','premiere pro','data entry','typing','urdu','english','arabic','ms office','microsoft office'];
+const CV_FIELDS=['computer science','software engineering','business administration','business','engineering','arts','commerce','mathematics','physics','economics','accounting','information technology','electrical engineering','mechanical engineering','civil engineering','data science','finance','marketing','english','chemistry','biology','statistics','law','medicine','nursing','education','psychology'];
+function cvEsc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function cvMode(m){
+  document.getElementById('cvFormBox').classList.toggle('hidden',m!=='form');
+  document.getElementById('cvPromptBox').classList.toggle('hidden',m!=='prompt');
+  document.getElementById('cvTabForm').classList.toggle('active',m==='form');
+  document.getElementById('cvTabPrompt').classList.toggle('active',m==='prompt');
+}
+function addCvExp(role,company,start,end,desc){
+  const div=document.createElement('div');div.className='cv-exp-row';
+  div.style.cssText='border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px';
+  div.innerHTML='<div class="row"><div><label>Job title</label><input type="text" class="cv-exp-role" value="'+cvEsc(role||'')+'" placeholder="e.g. Backend Developer"></div><div><label>Company</label><input type="text" class="cv-exp-company" value="'+cvEsc(company||'')+'" placeholder="e.g. ABC Company"></div></div><div class="row3"><div><label>Start year</label><input type="text" class="cv-exp-start" value="'+cvEsc(start||'')+'" placeholder="2020"></div><div><label>End year</label><input type="text" class="cv-exp-end" value="'+cvEsc(end||'')+'" placeholder="2024 / Present"></div><div><label>&nbsp;</label><button class="btn btn-ghost" style="width:100%" onclick="this.closest(\'.cv-exp-row\').remove();updateCVPreview()">Remove</button></div></div><label>What did you do there?</label><input type="text" class="cv-exp-desc" value="'+cvEsc(desc||'')+'" placeholder="e.g. Built APIs with Python and Django">';
+  document.getElementById('cvExpRows').appendChild(div);
+}
+function addCvEdu(degree,school,year){
+  const div=document.createElement('div');div.className='cv-edu-row';
+  div.style.cssText='border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px';
+  div.innerHTML='<div class="row3"><div><label>Degree</label><input type="text" class="cv-edu-degree" value="'+cvEsc(degree||'')+'" placeholder="e.g. BSc Computer Science"></div><div><label>School / University</label><input type="text" class="cv-edu-school" value="'+cvEsc(school||'')+'" placeholder="e.g. Punjab University"></div><div><label>Year</label><input type="text" class="cv-edu-year" value="'+cvEsc(year||'')+'" placeholder="2019"></div></div><div class="btnrow"><button class="btn btn-ghost" onclick="this.closest(\'.cv-edu-row\').remove();updateCVPreview()">Remove</button></div>';
+  document.getElementById('cvEduRows').appendChild(div);
+}
+function cvVal(id){const el=document.getElementById(id);return el?el.value.trim():''}
+function updateCVPreview(){
+  const name=cvVal('cvName')||'Your Name',title=cvVal('cvTitle')||'Job Title';
+  const contact=[cvVal('cvEmail'),cvVal('cvPhone'),cvVal('cvLocation')].filter(Boolean).join('  ·  ');
+  let expHtml='';
+  document.querySelectorAll('.cv-exp-row').forEach(r=>{
+    const role=r.querySelector('.cv-exp-role').value.trim(),co=r.querySelector('.cv-exp-company').value.trim();
+    const st=r.querySelector('.cv-exp-start').value.trim(),en=r.querySelector('.cv-exp-end').value.trim();
+    const ds=r.querySelector('.cv-exp-desc').value.trim();
+    if(!role&&!co)return;
+    expHtml+='<div style="margin-bottom:12px"><b>'+cvEsc(role||'Job Title')+'</b>'+(co?' — '+cvEsc(co):'')+'<span style="float:right;color:#555;font-size:13px">'+cvEsc(st+(st&&en?' – ':'')+en)+'</span>'+(ds?'<div style="color:#444;font-size:14px">'+cvEsc(ds)+'</div>':'')+'</div>';
+  });
+  let eduHtml='';
+  document.querySelectorAll('.cv-edu-row').forEach(r=>{
+    const dg=r.querySelector('.cv-edu-degree').value.trim(),sc=r.querySelector('.cv-edu-school').value.trim(),yr=r.querySelector('.cv-edu-year').value.trim();
+    if(!dg&&!sc)return;
+    eduHtml+='<div style="margin-bottom:8px"><b>'+cvEsc(dg||'Degree')+'</b>'+(sc?' — '+cvEsc(sc):'')+'<span style="float:right;color:#555;font-size:13px">'+cvEsc(yr)+'</span></div>';
+  });
+  const skills=cvVal('cvSkills').split(',').map(s=>s.trim()).filter(Boolean);
+  const skillsHtml=skills.length?skills.map(s=>'<span class="cv-chip">'+cvEsc(s)+'</span>').join(''):'<span style="color:#777;font-size:14px">Add your skills above.</span>';
+  document.getElementById('cvPreview').innerHTML=
+    '<div style="text-align:center;border-bottom:2px solid #0E7569;padding-bottom:14px;margin-bottom:6px">'
+    +'<div style="font-family:Fraunces,serif;font-size:30px;font-weight:900;line-height:1.1">'+cvEsc(name)+'</div>'
+    +'<div style="font-size:16px;font-weight:700;color:#0E7569">'+cvEsc(title)+'</div>'
+    +(contact?'<div style="font-size:13px;color:#555;margin-top:4px">'+cvEsc(contact)+'</div>':'')+'</div>'
+    +'<div class="cv-sec">Summary</div><p style="margin:6px 0;font-size:14px">'+cvEsc(cvVal('cvSummary')||'Write a short professional summary about yourself.')+'</p>'
+    +'<div class="cv-sec">Experience</div>'+(expHtml||'<p style="color:#777;font-size:14px">Add your work experience above.</p>')
+    +'<div class="cv-sec">Education</div>'+(eduHtml||'<p style="color:#777;font-size:14px">Add your education above.</p>')
+    +'<div class="cv-sec">Skills</div><div>'+skillsHtml+'</div>';
+}
+function printCV(){
+  document.body.classList.add('cv-print');
+  toast('In the print dialog, choose “Save as PDF”.');
+  window.print();
+}
+function cvSample(){
+  document.getElementById('cvName').value='Ahmed Khan';
+  document.getElementById('cvTitle').value='Software Engineer';
+  document.getElementById('cvEmail').value='ahmed@example.com';
+  document.getElementById('cvPhone').value='+92 300 1234567';
+  document.getElementById('cvLocation').value='Lahore, Pakistan';
+  document.getElementById('cvSummary').value='Software Engineer with 5 years of experience building web applications with Python and Django.';
+  document.getElementById('cvSkills').value='Python, Django, SQL, AWS';
+  document.getElementById('cvExpRows').innerHTML='';
+  addCvExp('Backend Developer','ABC Company','2020','2024','Built APIs with Python and Django.');
+  document.getElementById('cvEduRows').innerHTML='';
+  addCvEdu('BSc Computer Science','','2019');
+  updateCVPreview();
+}
+/* Prompt parser — 100% client-side, no AI service, no network calls. */
+function parseCVPrompt(raw){
+  const text=(raw||'').replace(/\s+/g,' ').trim();
+  const d={name:'',title:'',email:'',phone:'',location:'',summary:'',years:'',experience:[],education:[],skills:[]};
+  if(!text)return d;
+  const low=text.toLowerCase();
+  const em=text.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i);if(em)d.email=em[0];
+  const ph=text.match(/(?:phone|mobile|tel|contact|call|whatsapp)\s*:?\s*(\+?[\d][\d\s().-]{7,}\d)/i)
+    ||text.match(/(\+\d{1,3}[\s-]?\d{2,4}[\s-]?\d{3,4}[\s-]?\d{3,4})/)
+    ||text.match(/(0\d{2,3}[\s-]?\d{3,4}[\s-]?\d{4})/);
+  if(ph)d.phone=ph[1].replace(/\s+/g,' ').trim();
+  const nm=text.match(/(?:my name is|i am|i'm|name is|name\s*:)\s*([A-Z][a-z]+(?:\s+[A-Z][a-z]+){0,2})/i);
+  if(nm)d.name=nm[1].trim();
+  else{const first=text.split(/[,.]/)[0].trim();if(/^[A-Z][a-z]+(\s+[A-Z][a-z]+){0,2}$/.test(first)&&CV_TITLES.indexOf(first.toLowerCase())===-1)d.name=first;}
+  const yr=text.match(/(\d{1,2})\s*\+?\s*years?(?:\s+of)?\s+experience/i);if(yr)d.years=yr[1];
+  for(const t of CV_TITLES){if(low.includes(t)){d.title=t.replace(/\b\w/g,function(c){return c.toUpperCase()});break;}}
+  if(!d.title){
+    const m=text.match(/(?:i am a|i'm a|am an|worked as|working as|as a)\s+([a-z][a-z ]{2,40}?)(?:,| with|\.| and| at| for| since| who|\d|$)/i);
+    if(m){const cand=m[1].trim();if(cand.length>2&&cand.length<45)d.title=cand.replace(/\b\w/g,function(c){return c.toUpperCase()});}
+  }
+  if(!d.title){
+    const m2=text.match(/([A-Za-z][A-Za-z ]+?)\s+with\s+\d+\s*years?/i);
+    if(m2){const cand=m2[1].replace(/^(my name is|i am|i'm)\s+[^,]+,\s*/i,'').trim();if(cand.length>2&&cand.length<45)d.title=cand.replace(/\b\w/g,function(c){return c.toUpperCase()});}
+  }
+  const skillSet=new Set();
+  const sm=text.match(/skills?\s*[:\-]\s*([^.;\n]+)/i);
+  if(sm)sm[1].split(/,|\band\b|;/).forEach(function(s){s=s.trim().replace(/[.]+$/,'');if(s.length>1&&s.length<30)skillSet.add(s);});
+  const sm2=text.match(/skilled in\s+([^.;\n]+)/i);
+  if(sm2)sm2[1].split(/,|\band\b|;/).forEach(function(s){s=s.trim();if(s.length>1&&s.length<30)skillSet.add(s);});
+  for(const s of CV_SKILLS){if(low.includes(s))skillSet.add(s);}
+  d.skills=Array.from(skillSet).slice(0,12);
+  const expRe=/(?:worked at|work at|employed at|at)\s+([A-Z][\w&.'-]{1,30}(?:\s+[\w&.'-]{1,20}){0,3}?)\s*(?:from\s+)?(\d{4})\s*(?:-|–|—|to)\s*(\d{4}|present|now|current)?\s*(?:as\s+([^,.;]{2,50}))?/gi;
+  let em2;
+  while((em2=expRe.exec(text))!==null){
+    const company=em2[1].trim().replace(/\s+(as|at)$/i,'');
+    if(company.length<2)continue;
+    d.experience.push({role:(em2[4]||d.title||'').trim(),company:company,start:em2[2],end:(em2[3]||'Present'),desc:''});
+  }
+  const DEG='BBA|B\\.?\\s?Sc|B\\.?\\s?A|B\\.?\\s?Com|B\\.?\\s?S|M\\.?\\s?Sc|MBA|M\\.?\\s?A|M\\.?\\s?Com|M\\.?\\s?S|Ph\\.?\\s?D|Bachelor(?:\'s)?|Master(?:\'s)?|Diploma|Intermediate|Matric|HSC|SSC';
+  const addEdu=function(deg,field,year){
+    const full=field?deg+' in '+field:deg;
+    if(!d.education.some(function(e){return e.degree.toLowerCase()===full.toLowerCase();})){
+      d.education.push({degree:full,school:'',year:year||''});
+    }
+  };
+  const degRe1=new RegExp('\\b('+DEG+')(?:\\s+(?:in\\s+|of\\s+)?([A-Za-z][A-Za-z &]{1,38}?))?\\s*,?\\s*(\\d{4})','gi');
+  let dg;
+  while((dg=degRe1.exec(text))!==null){
+    addEdu(dg[1].replace(/\s+/g,' ').trim(),(dg[2]||'').trim(),dg[3]||'');
+  }
+  const degRe2=new RegExp('\\b('+DEG+')(?:\\s+(?:in\\s+|of\\s+)?)('+CV_FIELDS.join('|')+')','gi');
+  while((dg=degRe2.exec(text))!==null){
+    addEdu(dg[1].replace(/\s+/g,' ').trim(),dg[2].trim(),'');
+  }
+  const parts=[];
+  if(d.title)parts.push(d.title+(d.years?(' with '+d.years+' years of experience'):''));
+  if(d.skills.length)parts.push('Skilled in '+d.skills.slice(0,5).join(', '));
+  if(d.experience.length)parts.push('Previously worked at '+d.experience[0].company+(d.experience[0].role?' as '+d.experience[0].role:''));
+  if(parts.length)d.summary=(d.name?d.name+' is a ':'')+parts.join(', ')+'.';
+  else if(d.title)d.summary='Motivated '+d.title+' seeking new opportunities.';
+  return d;
+}
+function fillCVForm(d){
+  const set=function(id,v){const el=document.getElementById(id);if(el&&v)el.value=v;};
+  set('cvName',d.name);set('cvTitle',d.title);set('cvEmail',d.email);set('cvPhone',d.phone);set('cvLocation',d.location);set('cvSummary',d.summary);
+  set('cvSkills',d.skills.join(', '));
+  const expBox=document.getElementById('cvExpRows');expBox.innerHTML='';
+  d.experience.forEach(function(e){addCvExp(e.role,e.company,e.start,e.end,e.desc);});
+  if(!d.experience.length)addCvExp();
+  const eduBox=document.getElementById('cvEduRows');eduBox.innerHTML='';
+  d.education.forEach(function(e){addCvEdu(e.degree,e.school,e.year);});
+  if(!d.education.length)addCvEdu();
+  updateCVPreview();
+}
+function genCVFromPrompt(){
+  const txt=document.getElementById('cvPrompt').value;
+  const msg=document.getElementById('cvPromptMsg');
+  if(!txt.trim()){msg.textContent='Please write your details first — see the example above.';msg.style.color='#DC2626';return;}
+  const d=parseCVPrompt(txt);
+  fillCVForm(d);
+  cvMode('form');
+  const found=[];
+  if(d.name)found.push('name');
+  if(d.title)found.push('job title');
+  if(d.experience.length)found.push(d.experience.length+' job(s)');
+  if(d.education.length)found.push('education');
+  if(d.skills.length)found.push(d.skills.length+' skill(s)');
+  msg.textContent='';
+  toast(found.length?('CV generated — found: '+found.join(', ')+'. Check and edit anything.'):'Could not recognise many details — please check the form and edit.');
+}
+/* ---- Niche tools batch 1 ---- */
+function tzEsc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function tzNum(id){const el=document.getElementById(id);const v=el?parseFloat(el.value):NaN;return isNaN(v)?0:v}
+/* GPA */
+function addGpaRow(subject,credits,gp){
+  const div=document.createElement('div');div.className='gpa-row';
+  div.style.cssText='border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:10px';
+  div.innerHTML='<div class="row3"><div><label>Subject</label><input type="text" class="gpa-subject" value="'+tzEsc(subject||'')+'" placeholder="e.g. Mathematics"></div><div><label>Credits</label><input type="number" class="gpa-credits" value="'+(credits==null?3:credits)+'" min="0" step="0.5"></div><div><label>Grade point</label><input type="number" class="gpa-gp" value="'+(gp==null?3.7:gp)+'" min="0" step="0.1"></div></div><div class="btnrow"><button class="btn btn-ghost" onclick="this.closest(\'.gpa-row\').remove();calcGPA()">Remove</button></div>';
+  document.getElementById('gpaRows').appendChild(div);
+}
+function calcGPA(){
+  const scale=parseFloat(document.getElementById('gpaScale').value)||4;
+  let credits=0,points=0,over=false;
+  document.querySelectorAll('.gpa-row').forEach(function(r){
+    const c=parseFloat(r.querySelector('.gpa-credits').value)||0;
+    const g=parseFloat(r.querySelector('.gpa-gp').value)||0;
+    if(g>scale)over=true;
+    if(c>0&&g>=0){credits+=c;points+=c*g;}
+  });
+  document.getElementById('gpaResult').textContent=credits>0?(points/credits).toFixed(2):'—';
+  document.getElementById('gpaCredits').textContent=credits>0?fmt(credits):'—';
+  document.getElementById('gpaPoints').textContent=credits>0?points.toFixed(2):'—';
+  document.getElementById('gpaScaleOut').textContent=scale===10?'10':'4.0';
+  document.getElementById('gpaMsg').textContent=over?('Note: a grade point is above the '+scale+' scale — check the scale or the value.'):'GPA = total (credit × grade point) ÷ total credits. Enter grade points on the scale you selected.';
+}
+/* Marks percentage */
+function addMarksRow(subject,obtained,total){
+  const div=document.createElement('div');div.className='marks-row';
+  div.style.cssText='border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:10px';
+  div.innerHTML='<div class="row3"><div><label>Subject</label><input type="text" class="marks-subject" value="'+tzEsc(subject||'')+'" placeholder="e.g. English"></div><div><label>Obtained marks</label><input type="number" class="marks-obtained" value="'+(obtained==null?85:obtained)+'" min="0"></div><div><label>Total marks</label><input type="number" class="marks-total" value="'+(total==null?100:total)+'" min="0"></div></div><div class="btnrow"><button class="btn btn-ghost" onclick="this.closest(\'.marks-row\').remove();calcMarks()">Remove</button></div>';
+  document.getElementById('marksRows').appendChild(div);
+}
+function calcMarks(){
+  let obtained=0,total=0;
+  document.querySelectorAll('.marks-row').forEach(function(r){
+    const o=parseFloat(r.querySelector('.marks-obtained').value)||0;
+    const t=parseFloat(r.querySelector('.marks-total').value)||0;
+    if(t>0){obtained+=o;total+=t;}
+  });
+  const pct=total>0?(obtained/total*100):0;
+  document.getElementById('marksObtained').textContent=total>0?fmt(obtained):'—';
+  document.getElementById('marksTotal').textContent=total>0?fmt(total):'—';
+  document.getElementById('marksPct').textContent=total>0?pct.toFixed(2)+'%':'—';
+  document.getElementById('marksGrade').textContent=total>0?(pct>=90?'A+':pct>=80?'A':pct>=70?'B':pct>=60?'C':pct>=50?'D':pct>=40?'E':'F'):'—';
+}
+/* Invoice generator */
+function addInvRow(desc,qty,price){
+  const div=document.createElement('div');div.className='inv-row';
+  div.style.cssText='border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:10px';
+  div.innerHTML='<div class="row3"><div><label>Item / service</label><input type="text" class="inv-desc" value="'+tzEsc(desc||'')+'" placeholder="e.g. Web design"></div><div><label>Quantity</label><input type="number" class="inv-qty" value="'+(qty==null?1:qty)+'" min="0" step="any"></div><div><label>Unit price</label><input type="number" class="inv-price" value="'+(price==null?100:price)+'" min="0" step="any"></div></div><div class="btnrow"><button class="btn btn-ghost" onclick="this.closest(\'.inv-row\').remove();updateInvoice()">Remove</button></div>';
+  document.getElementById('invRows').appendChild(div);
+}
+function invTotals(){
+  let subtotal=0;const items=[];
+  document.querySelectorAll('.inv-row').forEach(function(r){
+    const desc=r.querySelector('.inv-desc').value.trim();
+    const qty=parseFloat(r.querySelector('.inv-qty').value)||0;
+    const price=parseFloat(r.querySelector('.inv-price').value)||0;
+    const line=qty*price;subtotal+=line;
+    items.push({desc:desc,qty:qty,price:price,line:line});
+  });
+  const discPct=Math.min(100,Math.max(0,tzNum('invDisc')));
+  const taxPct=Math.max(0,tzNum('invTax'));
+  const discount=subtotal*discPct/100;
+  const taxable=subtotal-discount;
+  const tax=taxable*taxPct/100;
+  return {items:items,subtotal:subtotal,discPct:discPct,discount:discount,taxPct:taxPct,tax:tax,total:taxable+tax};
+}
+function updateInvoice(){
+  const cur=(document.getElementById('invCur').value||'$').trim()||'$';
+  const t=invTotals();
+  const rows=t.items.filter(function(i){return i.desc||i.line>0;}).map(function(i){
+    return '<tr><td style="padding:8px;border-bottom:1px solid #EDE6D6">'+tzEsc(i.desc||'Item')+'</td><td style="padding:8px;border-bottom:1px solid #EDE6D6;text-align:right">'+fmt(i.qty)+'</td><td style="padding:8px;border-bottom:1px solid #EDE6D6;text-align:right">'+tzEsc(cur)+money(i.price)+'</td><td style="padding:8px;border-bottom:1px solid #EDE6D6;text-align:right">'+tzEsc(cur)+money(i.line)+'</td></tr>';
+  }).join('');
+  const biz=document.getElementById('invBiz').value.trim()||'Your Business';
+  const client=document.getElementById('invClient').value.trim()||'Client';
+  const no=document.getElementById('invNo').value.trim();
+  const date=document.getElementById('invDate').value.trim();
+  const info=document.getElementById('invBizInfo').value.trim();
+  const notes=document.getElementById('invNotes').value.trim();
+  document.getElementById('invPreview').innerHTML=
+    '<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-bottom:2px solid #0E7569;padding-bottom:14px">'
+    +'<div><div style="font-family:Fraunces,serif;font-size:28px;font-weight:900;line-height:1.1">'+tzEsc(biz)+'</div>'
+    +(info?'<div style="font-size:13px;color:#555;margin-top:4px">'+tzEsc(info)+'</div>':'')+'</div>'
+    +'<div style="text-align:right"><div style="font-size:20px;font-weight:900;color:#0E7569">INVOICE</div>'
+    +(no?'<div style="font-size:13px;color:#555">'+tzEsc(no)+'</div>':'')
+    +(date?'<div style="font-size:13px;color:#555">'+tzEsc(date)+'</div>':'')+'</div></div>'
+    +'<div class="inv-sec">Billed to</div><p style="margin:6px 0;font-size:15px"><b>'+tzEsc(client)+'</b></p>'
+    +'<table style="width:100%;border-collapse:collapse;margin-top:10px"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #EDE6D6">Item</th><th style="text-align:right;padding:8px;border-bottom:2px solid #EDE6D6">Qty</th><th style="text-align:right;padding:8px;border-bottom:2px solid #EDE6D6">Unit price</th><th style="text-align:right;padding:8px;border-bottom:2px solid #EDE6D6">Amount</th></tr></thead><tbody>'
+    +(rows||'<tr><td colspan="4" style="padding:8px;color:#777">Add an item above.</td></tr>')+'</tbody></table>'
+    +'<div style="text-align:right;margin-top:14px;font-size:15px;line-height:1.9">'
+    +'Subtotal: <b>'+tzEsc(cur)+money(t.subtotal)+'</b><br>'
+    +(t.discount>0?'Discount ('+fmt(t.discPct)+'%): <b>−'+tzEsc(cur)+money(t.discount)+'</b><br>':'')
+    +(t.tax>0?'Tax ('+fmt(t.taxPct)+'%): <b>'+tzEsc(cur)+money(t.tax)+'</b><br>':'')
+    +'<span style="font-size:19px">Total due: <b>'+tzEsc(cur)+money(t.total)+'</b></span></div>'
+    +(notes?'<p style="color:#555;font-size:13px;margin-top:16px">'+tzEsc(notes)+'</p>':'');
+}
+function printInvoice(){
+  updateInvoice();
+  document.body.classList.add('inv-print');
+  toast('In the print dialog, choose “Save as PDF”.');
+  window.print();
+}
+function downloadInvoice(){
+  updateInvoice();
+  const no=(document.getElementById('invNo').value.trim()||'invoice').replace(/[^\w-]+/g,'-');
+  const html='<!doctype html><html><head><meta charset="utf-8"><title>Invoice '+tzEsc(no)+'</title></head><body style="font-family:Arial,sans-serif;padding:32px;color:#111">'+document.getElementById('invPreview').innerHTML+'</body></html>';
+  const url=URL.createObjectURL(new Blob([html],{type:'text/html'}));
+  downloadURI(url,no+'.html');
+  setTimeout(function(){URL.revokeObjectURL(url);},2000);
+}
+/* Profit margin */
+function calcMargin(){
+  const cost=tzNum('mgCost'),price=tzNum('mgPrice');
+  const profit=price-cost;
+  document.getElementById('mgProfit').textContent=money(profit);
+  document.getElementById('mgMargin').textContent=price>0?(profit/price*100).toFixed(2)+'%':'—';
+  document.getElementById('mgMarkup').textContent=cost>0?(profit/cost*100).toFixed(2)+'%':'—';
+  document.getElementById('mgRatio').textContent=cost>0?(price/cost).toFixed(2)+'×':'—';
+  const target=tzNum('mgTarget');
+  document.getElementById('mgTargetPrice').textContent=(cost>0&&target<100&&target>=0)?money(cost/(1-target/100)):'—';
+}
+/* WhatsApp QR */
+function waLink(){
+  const digits=(document.getElementById('waNum').value||'').replace(/\D/g,'');
+  const msg=document.getElementById('waMsg').value.trim();
+  return digits?('https://wa.me/'+digits+(msg?'?text='+encodeURIComponent(msg):'')):'';
+}
+function genWaQR(){
+  const link=waLink();
+  document.getElementById('waLink').value=link;
+  const out=document.getElementById('waOut');out.innerHTML='';
+  if(!link){document.getElementById('waNote').textContent='Enter a WhatsApp number with country code, digits only.';return;}
+  const size=parseInt(document.getElementById('waSize').value,10)||300;
+  new QRCode(out,{text:link,width:size,height:size,correctLevel:QRCode.CorrectLevel.M});
+  document.getElementById('waNote').textContent='Scan it with your phone to test, then download the PNG for print.';
+}
+function dlWaQR(){
+  const c=document.querySelector('#waOut canvas');const img=document.querySelector('#waOut img');
+  if(c)downloadURI(c.toDataURL('image/png'),'whatsapp-qr.png');
+  else if(img)downloadURI(img.src,'whatsapp-qr.png');
+  else toast('Generate the WhatsApp QR first');
+}
+/* Hashtag generator */
+function genHashtags(){
+  const raw=document.getElementById('htTopic').value.toLowerCase();
+  const words=raw.split(/[^a-z0-9]+/).filter(function(w){return w.length>1;});
+  const count=parseInt(document.getElementById('htCount').value,10)||15;
+  const tags=new Set();
+  const cap=function(w){return w.charAt(0).toUpperCase()+w.slice(1);};
+  if(words.length){
+    tags.add('#'+words.map(cap).join(''));
+    words.forEach(function(w){tags.add('#'+w);});
+    for(let i=0;i+1<words.length;i++)tags.add('#'+cap(words[i])+cap(words[i+1]));
+    const suffixes=['Tips','Life','Daily','Community','Lovers','Goals','Inspiration','Guide','World','Vibes'];
+    suffixes.forEach(function(s){tags.add('#'+cap(words[0])+s);});
+    if(words.length>1)suffixes.forEach(function(s){tags.add('#'+cap(words[words.length-1])+s);});
+    ['#'+words.join(''),'#'+words.map(cap).join('')+'Tips','#Love'+cap(words[0])].forEach(function(t){tags.add(t);});
+  }
+  document.getElementById('htOut').value=Array.from(tags).slice(0,count).join(' ');
+  if(!words.length)toast('Type a topic or keywords first');
+}
+/* Username generator */
+function genUsernames(){
+  const base=document.getElementById('unBase').value.toLowerCase().replace(/[^a-z0-9]+/g,'');
+  const style=document.getElementById('unStyle').value;
+  const out=document.getElementById('unOut');
+  if(!base){out.value='';toast('Type your name or a keyword first');return;}
+  const cap=base.charAt(0).toUpperCase()+base.slice(1);
+  let ideas=[];
+  if(style==='clean'){
+    ideas=[base,base+'official','the'+base,base+'hub',base+'.'+'official',base+'_official','its'+base,base+'daily',base+'world',base+'zone',base+'hq',base+'01',base+'2026','real'+base,base+'co'];
+  }else if(style==='gaming'){
+    ideas=[cap+'X',base+'_op','its'+cap,cap+'Plays',base+'gg',cap+'Storm',base+'_yt',cap+'Fury','x'+base+'x',base+'pro',cap+'Sniper',base+'_gaming',cap+'Legend',base+'07',cap+'Beast'];
+  }else{
+    ideas=['its'+base,base+'.official',base+'_hub','the'+base+'show',base+'creates',base+'daily','hello'+base,base+'studio',base+'vibes','meet'+base,base+'notes',base+'journey','with'+base,base+'made',base+'corner'];
+  }
+  const extra=['official','hub','daily','world','zone','studio','creates','life','vibes','corner'];
+  const shuffled=extra.slice().sort(function(){return Math.random()-0.5;});
+  shuffled.forEach(function(s){ideas.push(base+s);ideas.push(base+'_'+s);});
+  out.value=Array.from(new Set(ideas)).slice(0,24).join('\n');
+}
+/* Signature maker */
+let sigDrawing=false,sigLast=null,sigModeState='draw';
+function sigCtx(){return document.getElementById('sigCanvas').getContext('2d');}
+function sigMode(m){
+  sigModeState=m;
+  document.getElementById('sigTypeBox').classList.toggle('hidden',m!=='type');
+  document.getElementById('sigTabDraw').classList.toggle('active',m==='draw');
+  document.getElementById('sigTabType').classList.toggle('active',m==='type');
+  if(m==='type')renderTypedSignature();
+}
+function renderTypedSignature(){
+  const canvas=document.getElementById('sigCanvas');const ctx=sigCtx();
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  const name=document.getElementById('sigName').value.trim()||'Your Name';
+  ctx.fillStyle=document.getElementById('sigColor').value;
+  ctx.font='italic 84px '+document.getElementById('sigFont').value;
+  ctx.textAlign='center';ctx.textBaseline='middle';
+  ctx.fillText(name,canvas.width/2,canvas.height/2);
+}
+function clearSignature(){
+  const canvas=document.getElementById('sigCanvas');
+  sigCtx().clearRect(0,0,canvas.width,canvas.height);
+  if(sigModeState==='type')renderTypedSignature();
+}
+function downloadSignature(){
+  if(sigModeState==='type')renderTypedSignature();
+  downloadURI(document.getElementById('sigCanvas').toDataURL('image/png'),'signature.png');
+}
+function sigPos(e){
+  const canvas=document.getElementById('sigCanvas');
+  const r=canvas.getBoundingClientRect();
+  const cx=(e.touches&&e.touches[0])?e.touches[0].clientX:e.clientX;
+  const cy=(e.touches&&e.touches[0])?e.touches[0].clientY:e.clientY;
+  return {x:(cx-r.left)*(canvas.width/r.width),y:(cy-r.top)*(canvas.height/r.height)};
+}
+function sigStart(e){if(sigModeState!=='draw')return;sigDrawing=true;sigLast=sigPos(e);}
+function sigMove(e){
+  if(!sigDrawing||sigModeState!=='draw')return;
+  if(e.preventDefault)e.preventDefault();
+  const p=sigPos(e);const ctx=sigCtx();
+  ctx.strokeStyle=document.getElementById('sigColor').value;
+  ctx.lineWidth=parseFloat(document.getElementById('sigWidth').value)||3;
+  ctx.lineCap='round';ctx.lineJoin='round';
+  ctx.beginPath();ctx.moveTo(sigLast.x,sigLast.y);ctx.lineTo(p.x,p.y);ctx.stroke();
+  sigLast=p;
+}
+function sigEnd(){sigDrawing=false;sigLast=null;}
+
+</script>
+<script>
+document.getElementById('wsBody').innerHTML=TEMPLATES['gpa'];
+if(INIT['gpa'])INIT['gpa']();
+</script>
+</body>
+</html>
