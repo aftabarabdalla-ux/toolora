@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark"/>
 <link rel="icon" href="data:,"/>
 <title>Free Online CV Maker — Build a Professional Resume in Minutes | ToolZap</title>
-<meta name="description" content="Make a professional CV online for free with ToolZap's CV maker. Fill the form or type a prompt and let it build your CV — live preview, download as PDF, no sign-up."/>
+<meta name="description" content="Make a professional CV online for free with ToolZap's CV maker: 4 templates, colors, photo, skills and languages. Fill the form or type a prompt — live A4 preview, download PDF or Word, no sign-up."/>
 <link rel="canonical" href="https://toolzap.top/cv-maker.html"/>
 <meta name="google-site-verification" content="g_tumCL43IilRW6fDHyJ4SeW2E2uyAsxQVk9yZM_x94" />
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-58RQNPHR"></script>
@@ -17,13 +17,13 @@
 </script>
 <meta property="og:type" content="website"/>
 <meta property="og:title" content="Free Online CV Maker — Build a Professional Resume in Minutes"/>
-<meta property="og:description" content="Make a professional CV online for free with ToolZap's CV maker. Fill the form or type a prompt and let it build your CV — live preview, download as PDF, no sign-up."/>
+<meta property="og:description" content="Make a professional CV online for free with ToolZap's CV maker: 4 templates, colors, photo, skills and languages. Fill the form or type a prompt — live A4 preview, download PDF or Word, no sign-up."/>
 <meta property="og:url" content="https://toolzap.top/cv-maker.html"/>
 <meta property="og:site_name" content="ToolZap"/>
 <meta name="twitter:card" content="summary"/>
 <meta name="twitter:title" content="Free Online CV Maker — Build a Professional Resume in Minutes"/>
-<meta name="twitter:description" content="Make a professional CV online for free with ToolZap's CV maker. Fill the form or type a prompt and let it build your CV — live preview, download as PDF, no sign-up."/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ToolZap — CV Maker","url":"https://toolzap.top/cv-maker.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","description":"Make a professional CV online for free with ToolZap's CV maker. Fill the form or type a prompt and let it build your CV — live preview, download as PDF, no sign-up.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<meta name="twitter:description" content="Make a professional CV online for free with ToolZap's CV maker: 4 templates, colors, photo, skills and languages. Fill the form or type a prompt — live A4 preview, download PDF or Word, no sign-up."/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ToolZap — CV Maker","url":"https://toolzap.top/cv-maker.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","description":"Make a professional CV online for free with ToolZap's CV maker: 4 templates, colors, photo, skills and languages. Fill the form or type a prompt — live A4 preview, download PDF or Word, no sign-up.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the CV maker really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — completely free, no account, no sign-up, no watermark on your CV."}}, {"@type": "Question", "name": "How does “Prompt se CV banao” work?", "acceptedAnswer": {"@type": "Answer", "text": "You type your details in plain words. A built-in parser (running in your browser, with no AI service and no internet calls) extracts your name, job title, experience, skills, education and contact details and fills the CV for you. Everything stays editable afterwards."}}, {"@type": "Question", "name": "Is my personal information private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The CV is built entirely in your browser. Your name, email, phone and work history are never uploaded or stored anywhere."}}, {"@type": "Question", "name": "How do I download my CV as a PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Click “Download PDF”. Your browser's print dialog opens — choose “Save as PDF” as the destination and only the CV itself will be saved."}}, {"@type": "Question", "name": "How long should my CV be?", "acceptedAnswer": {"@type": "Answer", "text": "For most people one page is enough; two pages is fine if you have several years of relevant experience. Recruiters scan quickly, so keep only experience and skills that support the job you are applying for."}}, {"@type": "Question", "name": "What if I have no work experience?", "acceptedAnswer": {"@type": "Answer", "text": "Lead with your education, then add internships, freelance work, volunteering, or projects. Describe what you did and what you learned — employers hiring fresh graduates expect this."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -138,10 +138,42 @@ footer nav a{font-weight:600;padding:6px 2px}
 footer nav a:hover,footer nav a:focus-visible{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .hidden{display:none!important}
 
-.cv-sec{font-size:12px;font-weight:800;letter-spacing:.12em;color:#0E7569;border-bottom:1px solid #EDE6D6;padding-bottom:4px;margin:18px 0 8px;text-transform:uppercase}
-.cv-chip{display:inline-block;background:#E6F4F1;border:1px solid #BFE3DD;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;margin:0 6px 6px 0}
+/*CVPRO*/
 .cv-tab.active{background:var(--accent)!important;color:#fff!important;border-color:var(--accent)!important}
-@media print{body.cv-print *{visibility:hidden!important}body.cv-print #cvPreview,body.cv-print #cvPreview *{visibility:visible!important}body.cv-print #cvPreview{position:absolute!important;left:0;top:0;width:100%;border:0!important;border-radius:0!important;box-shadow:none!important}}
+.cv-layout{display:grid;grid-template-columns:minmax(320px,1fr) minmax(340px,1.05fr);gap:22px;align-items:start;margin-top:14px}
+.cv-ed-sec{border:1px solid var(--line);border-radius:14px;padding:6px 14px 14px;margin-top:12px;background:var(--card,#fff)}
+.cv-ed-sec summary{font-weight:900;cursor:pointer;padding:10px 0;font-size:15px}
+.cv-rowbox{border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:10px}
+.cv-rowtools{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.cv-rowtools button{padding:6px 10px;font-size:12px}
+.cv-tpl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.cv-tpl-btn{border:2px solid var(--line);border-radius:12px;padding:10px 6px;background:#fff;cursor:pointer;font-weight:800;font-size:12px;text-align:center}
+.cv-tpl-btn.active{border-color:var(--accent);box-shadow:0 0 0 2px rgba(14,117,105,.18)}
+.cv-tpl-thumb{height:52px;border-radius:8px;margin-bottom:7px;border:1px solid #e5e0d2;overflow:hidden;position:relative;background:#fff}
+.cv-swatches{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.cv-swatch{width:34px;height:34px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px #ccc;cursor:pointer;padding:0}
+.cv-swatch.active{box-shadow:0 0 0 3px var(--accent)}
+#cvPreviewWrap{overflow:hidden;background:#e9e4d8;border:1px solid var(--line);border-radius:14px;padding:14px}
+#cvPreview{background:#fff;color:#1c2430;width:794px;min-height:1123px;transform-origin:top left;box-shadow:0 8px 30px rgba(0,0,0,.18);font-family:Inter,Arial,sans-serif;font-size:13.5px;line-height:1.5}
+#cvPreview h1,#cvPreview h2,#cvPreview h3{margin:0}
+.cv-doc{width:794px;min-height:1123px;box-sizing:border-box}
+.cv-h{font-size:12px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;margin:22px 0 10px}
+.cv-job{margin-bottom:16px}
+.cv-job-top{display:flex;justify-content:space-between;gap:14px}
+.cv-job-role{font-weight:900;font-size:15px}
+.cv-job-co{font-weight:700}
+.cv-dates{white-space:nowrap;font-size:12px;font-weight:700}
+.cv-bullets{margin:5px 0 0;padding-left:17px}
+.cv-bullets li{margin:2px 0}
+.cv-skillbar{height:6px;background:rgba(127,127,127,.25);border-radius:99px;margin:3px 0 9px;overflow:hidden}
+.cv-skillbar i{display:block;height:100%;border-radius:99px}
+.cv-pill{display:inline-block;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:800;margin:0 5px 6px 0;color:#fff}
+.cv-photo{object-fit:cover;border-radius:50%}
+.cv-contact div{margin:3px 0;word-break:break-word}
+.cv-mobile-toggle{display:none}
+@media(max-width:980px){.cv-layout{grid-template-columns:1fr}.cv-mobile-toggle{display:flex;gap:8px;margin-top:12px}.cv-layout.cv-show-preview #cvEditorCol{display:none}.cv-layout:not(.cv-show-preview) #cvPreviewCol{display:none}.cv-tpl-grid{grid-template-columns:repeat(2,1fr)}}
+@media print{@page{size:A4;margin:0}body.cv-print *{visibility:hidden!important}body.cv-print #cvPreview,body.cv-print #cvPreview *{visibility:visible!important}body.cv-print #cvPreview{position:absolute!important;left:0;top:0;width:210mm!important;min-height:297mm!important;transform:none!important;box-shadow:none!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}body.cv-print #cvPreviewWrap{border:0!important;padding:0!important;background:#fff!important}}
+/*/CVPRO*/
 
 .fulllink{display:inline-block;margin-top:10px;font-weight:800;font-size:13px;color:var(--accent)}
 
@@ -170,7 +202,7 @@ footer nav a:hover,footer nav a:focus-visible{color:var(--accent);text-decoratio
   </section>
   <section style="max-width:780px">
     <h2 style="font-family:Fraunces,serif;font-size:26px;margin:26px 0 8px">How to use</h2>
-    <ol style="line-height:1.9"><li>Choose “Fill the form” or “Prompt se CV banao”.</li><li>In prompt mode, write your details in plain words and click “Generate CV” — the form fills itself, and you can edit anything.</li><li>Check the live preview, then click “Download PDF” and choose “Save as PDF” in the print dialog.</li></ol>
+    <ol style="line-height:1.9"><li>Pick a template (Modern, Classic, Minimal ATS or Creative) and a theme color.</li><li>Fill the form — or use “Prompt se CV banao” and let it fill the form for you. Add photo, skills with levels, languages, certifications and projects.</li><li>Check the live A4 preview, then click “Download PDF” (Save as PDF, A4, margins None) or download a Word file.</li></ol>
     <h2 style="font-family:Fraunces,serif;font-size:26px;margin:26px 0 8px">Guide: how to make a CV that gets read</h2>
 <p style="color:var(--muted);line-height:1.8">A CV has one job: show an employer, quickly and clearly, that you can do the work. The <a href="/cv-maker.html" style="font-weight:700;color:var(--accent)">CV Maker</a> above gives you the structure — this guide helps you fill it with content that works. Whether you use the form or the “Prompt se CV banao” mode, read through the live preview before downloading, because every field stays editable and small mistakes are easy to fix at that stage.</p>
 <h3 style="font-size:17px;margin:18px 0 4px">What to include, section by section</h3>
@@ -183,7 +215,7 @@ footer nav a:hover,footer nav a:focus-visible{color:var(--accent);text-decoratio
 <h3 style="font-size:17px;margin:18px 0 4px">Using prompt mode well</h3>
 <p style="color:var(--muted);line-height:1.8">Prompt mode reads plain sentences and fills the form for you. It works best when you include your name, job title, years of experience, employers with years, education, and a “skills:” list. For example: “My name is Sara, data analyst, 3 years of experience, worked at XYZ Bank from 2021 to 2024 as junior analyst, MBA 2020, skills: Excel, SQL, Power BI.” After generating, switch back to the form and correct anything the parser missed — especially dates and job titles.</p>
 <h3 style="font-size:17px;margin:18px 0 4px">Before you download</h3>
-<p style="color:var(--muted);line-height:1.8">Tailor the CV to each job: mirror the important words from the job advertisement where they honestly match your experience. Check that your email and phone number are correct — a perfect CV with a wrong phone number gets no calls. Save the PDF with a clear file name such as “Sara-Khan-CV.pdf”, then open it once to confirm the layout looks clean. A photo is not included in this template; add one only if employers in your country or industry normally expect it. If your summary feels too long, paste it into the <a href="/word-counter.html" style="font-weight:700;color:var(--accent)">Word Counter</a> and trim it to under 60 words.</p>
+<p style="color:var(--muted);line-height:1.8">Tailor the CV to each job: mirror the important words from the job advertisement where they honestly match your experience. Check that your email and phone number are correct — a perfect CV with a wrong phone number gets no calls. Save the PDF with a clear file name such as “Sara-Khan-CV.pdf”, then open it once to confirm the layout looks clean. You can add a photo in the editor; include one only if employers in your country or industry normally expect it, and prefer the Minimal ATS template for online application portals. If your summary feels too long, paste it into the <a href="/word-counter.html" style="font-weight:700;color:var(--accent)">Word Counter</a> and trim it to under 60 words.</p>
     <h2 style="font-family:Fraunces,serif;font-size:26px;margin:26px 0 8px">Frequently asked questions</h2>
     <h3 style="font-size:17px;margin:16px 0 4px">Is the CV maker really free?</h3><p style="color:var(--muted);margin:0 0 6px">Yes — completely free, no account, no sign-up, no watermark on your CV.</p><h3 style="font-size:17px;margin:16px 0 4px">How does “Prompt se CV banao” work?</h3><p style="color:var(--muted);margin:0 0 6px">You type your details in plain words. A built-in parser (running in your browser, with no AI service and no internet calls) extracts your name, job title, experience, skills, education and contact details and fills the CV for you. Everything stays editable afterwards.</p><h3 style="font-size:17px;margin:16px 0 4px">Is my personal information private?</h3><p style="color:var(--muted);margin:0 0 6px">Yes. The CV is built entirely in your browser. Your name, email, phone and work history are never uploaded or stored anywhere.</p><h3 style="font-size:17px;margin:16px 0 4px">How do I download my CV as a PDF?</h3><p style="color:var(--muted);margin:0 0 6px">Click “Download PDF”. Your browser&#x27;s print dialog opens — choose “Save as PDF” as the destination and only the CV itself will be saved.</p><h3 style="font-size:17px;margin:16px 0 4px">How long should my CV be?</h3><p style="color:var(--muted);margin:0 0 6px">For most people one page is enough; two pages is fine if you have several years of relevant experience. Recruiters scan quickly, so keep only experience and skills that support the job you are applying for.</p><h3 style="font-size:17px;margin:16px 0 4px">What if I have no work experience?</h3><p style="color:var(--muted);margin:0 0 6px">Lead with your education, then add internships, freelance work, volunteering, or projects. Describe what you did and what you learned — employers hiring fresh graduates expect this.</p>
     <h2 style="font-family:Fraunces,serif;font-size:26px;margin:26px 0 8px">Related tools</h2>
@@ -300,20 +332,56 @@ cv:`<div class="btnrow" style="margin-top:0"><button class="btn btn-accent cv-ta
 <div class="btnrow"><button class="btn btn-accent" onclick="genCVFromPrompt()">✨ Generate CV</button><button class="btn btn-ghost" onclick="cvMode('form')">Back to form</button></div>
 <p id="cvPromptMsg" style="font-weight:700"></p>
 </div>
+<div class="cv-mobile-toggle"><button class="btn btn-accent cv-tab active" id="cvMobEdit" onclick="cvMobileView('edit')">✏️ Edit</button><button class="btn btn-ghost cv-tab" id="cvMobPrev" onclick="cvMobileView('preview')">👁 Preview</button></div>
+<div class="cv-layout" id="cvLayout">
+<div id="cvEditorCol">
 <div id="cvFormBox">
-<div class="row"><div><label>Full name</label><input type="text" id="cvName" value="Ahmed Khan" placeholder="e.g. Ahmed Khan"></div><div><label>Job title</label><input type="text" id="cvTitle" value="Software Engineer" placeholder="e.g. Software Engineer"></div></div>
-<div class="row3"><div><label>Email</label><input type="text" id="cvEmail" placeholder="you@example.com"></div><div><label>Phone</label><input type="text" id="cvPhone" placeholder="+92 300 1234567"></div><div><label>Location</label><input type="text" id="cvLocation" placeholder="City, Country"></div></div>
-<label>Professional summary</label><textarea id="cvSummary" style="min-height:90px" placeholder="A short paragraph about you...">Software Engineer with 5 years of experience building web applications with Python and Django.</textarea>
-<h3 style="margin:20px 0 4px">Work experience</h3><div id="cvExpRows"></div>
-<div class="btnrow"><button class="btn btn-ghost" onclick="addCvExp()">+ Add experience</button></div>
-<h3 style="margin:20px 0 4px">Education</h3><div id="cvEduRows"></div>
-<div class="btnrow"><button class="btn btn-ghost" onclick="addCvEdu()">+ Add education</button></div>
-<label>Skills (comma separated)</label><input type="text" id="cvSkills" value="Python, Django, SQL, AWS" placeholder="Python, SQL, Excel, Communication">
-<div class="btnrow"><button class="btn btn-accent" onclick="printCV()">⬇ Download PDF</button><button class="btn btn-ghost" onclick="cvSample()">Fill sample CV</button></div>
-<p style="color:var(--muted);font-size:13px">Download uses your browser's print dialog — choose “Save as PDF”. Your data never leaves your device.</p>
+<details class="cv-ed-sec" open><summary>🎨 Template &amp; color</summary>
+<div class="cv-tpl-grid">
+<button class="cv-tpl-btn active" data-tpl="modern" onclick="cvSetTemplate('modern',this)"><div class="cv-tpl-thumb"><div style="position:absolute;left:0;top:0;bottom:0;width:34%;background:#0E7569"></div><div style="position:absolute;left:42%;top:10px;right:8px;height:6px;background:#333"></div><div style="position:absolute;left:42%;top:22px;right:16px;height:4px;background:#bbb"></div><div style="position:absolute;left:42%;top:32px;right:10px;height:4px;background:#ddd"></div></div>Modern</button>
+<button class="cv-tpl-btn" data-tpl="classic" onclick="cvSetTemplate('classic',this)"><div class="cv-tpl-thumb"><div style="margin:9px auto 4px;width:55%;height:7px;background:#333"></div><div style="margin:0 auto;width:35%;height:4px;background:#0E7569"></div><div style="margin:9px 10px 0;height:2px;background:#0E7569"></div><div style="margin:7px 12px;height:4px;background:#ddd"></div><div style="margin:5px 12px;height:4px;background:#ddd"></div></div>Classic</button>
+<button class="cv-tpl-btn" data-tpl="minimal" onclick="cvSetTemplate('minimal',this)"><div class="cv-tpl-thumb"><div style="margin:9px 10px 4px;width:50%;height:7px;background:#111"></div><div style="margin:0 10px;height:4px;background:#999"></div><div style="margin:10px;height:1px;background:#111"></div><div style="margin:6px 10px;height:4px;background:#ddd"></div><div style="margin:5px 10px;height:4px;background:#ddd"></div></div>Minimal ATS</button>
+<button class="cv-tpl-btn" data-tpl="creative" onclick="cvSetTemplate('creative',this)"><div class="cv-tpl-thumb"><div style="height:24px;background:linear-gradient(90deg,#0E7569,#12a594)"></div><div style="margin:8px 10px;width:45%;height:6px;background:#333"></div><div style="margin:6px 10px;height:4px;background:#ddd"></div><div style="margin:5px 10px;height:4px;background:#ddd"></div></div>Creative</button>
 </div>
-<h3 style="margin:26px 0 8px">Live preview</h3>
-<div id="cvPreview" style="background:#fff;color:#111;border:1px solid var(--line);border-radius:16px;padding:28px;max-width:800px"></div>`,
+<label>Theme color</label>
+<div class="cv-swatches" id="cvSwatches">
+<button class="cv-swatch active" style="background:#0E7569" onclick="cvSetColor('#0E7569',this)" aria-label="Teal"></button>
+<button class="cv-swatch" style="background:#1D4ED8" onclick="cvSetColor('#1D4ED8',this)" aria-label="Blue"></button>
+<button class="cv-swatch" style="background:#111827" onclick="cvSetColor('#111827',this)" aria-label="Black"></button>
+<button class="cv-swatch" style="background:#7C3AED" onclick="cvSetColor('#7C3AED',this)" aria-label="Purple"></button>
+<button class="cv-swatch" style="background:#B45309" onclick="cvSetColor('#B45309',this)" aria-label="Bronze"></button>
+<button class="cv-swatch" style="background:#BE123C" onclick="cvSetColor('#BE123C',this)" aria-label="Rose"></button>
+<button class="cv-swatch" style="background:#166534" onclick="cvSetColor('#166534',this)" aria-label="Green"></button>
+<button class="cv-swatch" style="background:#334155" onclick="cvSetColor('#334155',this)" aria-label="Slate"></button>
+</div></details>
+<details class="cv-ed-sec" open><summary>👤 Personal details</summary>
+<div class="row"><div><label>Full name</label><input type="text" id="cvName" value="Ahmed Khan" placeholder="e.g. Ahmed Khan"></div><div><label>Job title</label><input type="text" id="cvTitle" value="Software Engineer" placeholder="e.g. Software Engineer"></div></div>
+<div class="row"><div><label>Email</label><input type="text" id="cvEmail" placeholder="you@example.com"></div><div><label>Phone</label><input type="text" id="cvPhone" placeholder="+92 300 1234567"></div></div>
+<div class="row3"><div><label>Location</label><input type="text" id="cvLocation" placeholder="City, Country"></div><div><label>Website</label><input type="text" id="cvWebsite" placeholder="yoursite.com"></div><div><label>LinkedIn</label><input type="text" id="cvLinkedin" placeholder="linkedin.com/in/you"></div></div>
+<label>Photo (optional)</label><input type="file" id="cvPhoto" accept="image/*" onchange="cvPhotoChange(this)">
+<div class="btnrow"><button class="btn btn-ghost" onclick="cvRemovePhoto()">Remove photo</button></div>
+<label>Professional summary</label><textarea id="cvSummary" style="min-height:100px" placeholder="2-4 lines: your experience, strengths and what you bring...">Software Engineer with 5 years of experience building fast, reliable web applications with Python and Django. Known for clean code, clear communication and shipping on time.</textarea>
+</details>
+<details class="cv-ed-sec" open><summary>💼 Work experience</summary><div id="cvExpRows"></div>
+<div class="btnrow"><button class="btn btn-ghost" onclick="addCvExp();updateCVPreview()">+ Add experience</button></div></details>
+<details class="cv-ed-sec" open><summary>🎓 Education</summary><div id="cvEduRows"></div>
+<div class="btnrow"><button class="btn btn-ghost" onclick="addCvEdu();updateCVPreview()">+ Add education</button></div></details>
+<details class="cv-ed-sec" open><summary>⭐ Skills &amp; languages</summary>
+<div id="cvSkillRows"></div>
+<div class="btnrow"><button class="btn btn-ghost" onclick="addCvSkill();updateCVPreview()">+ Add skill</button></div>
+<h4 style="margin:16px 0 0">Languages</h4><div id="cvLangRows"></div>
+<div class="btnrow"><button class="btn btn-ghost" onclick="addCvLang();updateCVPreview()">+ Add language</button></div></details>
+<details class="cv-ed-sec"><summary>🏆 Certifications &amp; projects (optional)</summary>
+<h4 style="margin:8px 0 0">Certifications</h4><div id="cvCertRows"></div>
+<div class="btnrow"><button class="btn btn-ghost" onclick="addCvCert();updateCVPreview()">+ Add certification</button></div>
+<h4 style="margin:16px 0 0">Projects</h4><div id="cvProjRows"></div>
+<div class="btnrow"><button class="btn btn-ghost" onclick="addCvProj();updateCVPreview()">+ Add project</button></div></details>
+<div class="btnrow"><button class="btn btn-accent" onclick="printCV()">⬇ Download PDF</button><button class="btn btn-ghost" onclick="cvDownloadWord()">⬇ Word (.doc)</button><button class="btn btn-ghost" onclick="cvSample()">Fill sample</button><button class="btn btn-ghost" onclick="cvClear()">Clear all</button></div>
+<p style="color:var(--muted);font-size:13px">PDF uses your browser's print dialog — choose “Save as PDF”, A4, margins “None”. Autosaves in your browser only; your data never leaves your device.</p>
+</div></div>
+<div id="cvPreviewCol"><h3 style="margin:0 0 8px">Live preview <span style="color:var(--muted);font-size:12px;font-weight:600">(A4)</span></h3>
+<div id="cvPreviewWrap"><div id="cvPreview"></div></div></div>
+</div>`,
 gpa:`<div class="row"><div><label>Grade scale</label><select id="gpaScale"><option value="4">4.0 scale</option><option value="10">10-point scale</option></select></div><div><label>&nbsp;</label><button class="btn btn-ghost" style="width:100%" onclick="addGpaRow()">+ Add Subject</button></div></div><div id="gpaRows"></div><div class="stats"><div class="stat"><b id="gpaResult">—</b><span>Your GPA</span></div><div class="stat"><b id="gpaCredits">—</b><span>Total credits</span></div><div class="stat"><b id="gpaPoints">—</b><span>Quality points</span></div><div class="stat"><b id="gpaScaleOut">4.0</b><span>Scale</span></div></div><p id="gpaMsg" style="color:var(--muted);font-size:13px">GPA = total (credit × grade point) ÷ total credits. Enter grade points on the scale you selected.</p>`,
 marks:`<div class="btnrow" style="margin-top:0"><button class="btn btn-ghost" onclick="addMarksRow()">+ Add Subject</button></div><div id="marksRows"></div><div class="stats"><div class="stat"><b id="marksObtained">—</b><span>Obtained marks</span></div><div class="stat"><b id="marksTotal">—</b><span>Total marks</span></div><div class="stat"><b id="marksPct">—</b><span>Percentage</span></div><div class="stat"><b id="marksGrade">—</b><span>Grade (guide)</span></div></div><p style="color:var(--muted);font-size:13px">Percentage = (obtained ÷ total) × 100. Grade bands are a general guide — your school or board may differ.</p>`,
 invoice:`<div class="row"><div><label>Your business name</label><input type="text" id="invBiz" value="My Business" placeholder="e.g. ToolZap Studio"></div><div><label>Client name</label><input type="text" id="invClient" value="Client Name" placeholder="e.g. Ahmed Khan"></div></div><div class="row3"><div><label>Invoice number</label><input type="text" id="invNo" value="INV-001"></div><div><label>Invoice date</label><input type="text" id="invDate" placeholder="2026-12-09"></div><div><label>Currency symbol</label><input type="text" id="invCur" value="$"></div></div><label>Business details (address, email, phone — optional)</label><input type="text" id="invBizInfo" placeholder="Riyadh, Saudi Arabia · hello@example.com"><h3 style="margin:20px 0 4px">Items</h3><div id="invRows"></div><div class="btnrow"><button class="btn btn-ghost" onclick="addInvRow()">+ Add item</button></div><div class="row"><div><label>Discount %</label><input type="number" id="invDisc" value="0" min="0" max="100"></div><div><label>Tax %</label><input type="number" id="invTax" value="0" min="0"></div></div><label>Notes (optional)</label><input type="text" id="invNotes" placeholder="Thank you for your business."><div class="btnrow"><button class="btn btn-accent" onclick="printInvoice()">⬇ Print / Save PDF</button><button class="btn" onclick="downloadInvoice()">Download invoice</button></div><p style="color:var(--muted);font-size:13px">Print uses your browser dialog — choose “Save as PDF”. Your data never leaves your device.</p><h3 style="margin:26px 0 8px">Live preview</h3><div id="invPreview" style="background:#fff;color:#111;border:1px solid var(--line);border-radius:16px;padding:28px;max-width:800px"></div>`,
@@ -352,12 +420,14 @@ const INIT={
  currency(){const list=['USD','EUR','GBP','SAR','PKR','INR','AED','KWD','QAR','EGP','TRY','JPY','CNY','CAD','AUD'];const f=document.getElementById('cuFrom'),t=document.getElementById('cuTo');f.innerHTML=list.map(c=>`<option>${c}</option>`).join('');t.innerHTML=list.map(c=>`<option>${c}</option>`).join('');f.value='USD';t.value='SAR';convCurrency()},
  pdfmerge(){document.getElementById('pmFiles').addEventListener('change',e=>{const l=document.getElementById('pmList');l.innerHTML=[...e.target.files].map((f,i)=>`<div style="padding:8px 12px;border:1px solid var(--line);border-radius:10px;margin-top:6px;font-size:14px">${i+1}. ${f.name} <span style="color:var(--muted)">(${(f.size/1024).toFixed(0)} KB)</span></div>`).join('')})},
  cv(){
-  document.getElementById('cvExpRows').addEventListener('input',updateCVPreview);
-  document.getElementById('cvEduRows').addEventListener('input',updateCVPreview);
-  ['cvName','cvTitle','cvEmail','cvPhone','cvLocation','cvSummary','cvSkills'].forEach(function(id){const el=document.getElementById(id);if(el)el.addEventListener('input',updateCVPreview);});
-  addCvExp('Backend Developer','ABC Company','2020','2024','Built APIs with Python and Django.');
-  addCvEdu('BSc Computer Science','','2019');
+  ['cvExpRows','cvEduRows','cvSkillRows','cvLangRows','cvCertRows','cvProjRows'].forEach(function(id){const el=document.getElementById(id);if(el){el.addEventListener('input',updateCVPreview);el.addEventListener('change',updateCVPreview);}});
+  ['cvName','cvTitle','cvEmail','cvPhone','cvLocation','cvWebsite','cvLinkedin','cvSummary'].forEach(function(id){const el=document.getElementById(id);if(el)el.addEventListener('input',updateCVPreview);});
   window.addEventListener('afterprint',function(){document.body.classList.remove('cv-print');});
+  window.addEventListener('resize',cvFitPreview);
+  let saved=null;
+  try{saved=JSON.parse(localStorage.getItem('toolzap-cv-v2')||'null');}catch(e){}
+  if(saved&&saved.name){cvApplyData(saved);}
+  else{cvSample(true);}
   updateCVPreview();
  },
  gpa(){document.getElementById('gpaRows').addEventListener('input',calcGPA);document.getElementById('gpaScale').addEventListener('change',calcGPA);addGpaRow('Mathematics',4,3.7);addGpaRow('Science',4,3.3);addGpaRow('English',3,4.0);calcGPA()},
@@ -678,78 +748,302 @@ async function compressPDF(){
 const CV_TITLES=['software engineer','backend developer','frontend developer','full stack developer','web developer','data analyst','data scientist','accountant','teacher','graphic designer','ui designer','ux designer','project manager','product manager','marketing manager','sales executive','nurse','doctor','civil engineer','electrical engineer','mechanical engineer','hr manager','customer service representative','driver','chef','photographer','content writer','digital marketer','seo specialist','business analyst','android developer','ios developer','devops engineer','qa engineer','software tester','banker','cashier','receptionist','plumber','electrician','carpenter','tailor','mechanic','data entry operator'];
 const CV_SKILLS=['python','django','flask','javascript','typescript','react','angular','vue','node.js','nodejs','sql','mysql','postgresql','mongodb','aws','azure','gcp','docker','kubernetes','git','github','excel','microsoft word','powerpoint','photoshop','illustrator','figma','html','css','java','c++','c#','php','laravel','wordpress','seo','google ads','meta ads','facebook ads','communication','leadership','teamwork','problem solving','time management','accounting','tally','quickbooks','sap','autocad','video editing','premiere pro','data entry','typing','urdu','english','arabic','ms office','microsoft office'];
 const CV_FIELDS=['computer science','software engineering','business administration','business','engineering','arts','commerce','mathematics','physics','economics','accounting','information technology','electrical engineering','mechanical engineering','civil engineering','data science','finance','marketing','english','chemistry','biology','statistics','law','medicine','nursing','education','psychology'];
+let cvState={template:'modern',color:'#0E7569',photo:''};
+let cvSaveTimer=null;
 function cvEsc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function cvVal(id){const el=document.getElementById(id);return el?String(el.value||'').trim():''}
 function cvMode(m){
   document.getElementById('cvFormBox').classList.toggle('hidden',m!=='form');
   document.getElementById('cvPromptBox').classList.toggle('hidden',m!=='prompt');
   document.getElementById('cvTabForm').classList.toggle('active',m==='form');
   document.getElementById('cvTabPrompt').classList.toggle('active',m==='prompt');
 }
-function addCvExp(role,company,start,end,desc){
-  const div=document.createElement('div');div.className='cv-exp-row';
-  div.style.cssText='border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px';
-  div.innerHTML='<div class="row"><div><label>Job title</label><input type="text" class="cv-exp-role" value="'+cvEsc(role||'')+'" placeholder="e.g. Backend Developer"></div><div><label>Company</label><input type="text" class="cv-exp-company" value="'+cvEsc(company||'')+'" placeholder="e.g. ABC Company"></div></div><div class="row3"><div><label>Start year</label><input type="text" class="cv-exp-start" value="'+cvEsc(start||'')+'" placeholder="2020"></div><div><label>End year</label><input type="text" class="cv-exp-end" value="'+cvEsc(end||'')+'" placeholder="2024 / Present"></div><div><label>&nbsp;</label><button class="btn btn-ghost" style="width:100%" onclick="this.closest(\'.cv-exp-row\').remove();updateCVPreview()">Remove</button></div></div><label>What did you do there?</label><input type="text" class="cv-exp-desc" value="'+cvEsc(desc||'')+'" placeholder="e.g. Built APIs with Python and Django">';
+function cvMobileView(v){
+  const l=document.getElementById('cvLayout');if(l)l.classList.toggle('cv-show-preview',v==='preview');
+  const e=document.getElementById('cvMobEdit'),p=document.getElementById('cvMobPrev');
+  if(e)e.classList.toggle('active',v==='edit');if(p)p.classList.toggle('active',v==='preview');
+  cvFitPreview();
+}
+function cvSetTemplate(t,btn){
+  cvState.template=t;
+  document.querySelectorAll('.cv-tpl-btn').forEach(function(b){b.classList.toggle('active',b===btn||b.dataset&&b.dataset.tpl===t);});
+  updateCVPreview();
+}
+function cvSetColor(c,btn){
+  cvState.color=c;
+  document.querySelectorAll('.cv-swatch').forEach(function(b){b.classList.toggle('active',b===btn);});
+  updateCVPreview();
+}
+function cvPhotoChange(input){
+  const f=input&&input.files&&input.files[0];if(!f)return;
+  if(typeof FileReader==='undefined')return;
+  const r=new FileReader();
+  r.onload=function(){cvState.photo=String(r.result||'');updateCVPreview();};
+  r.readAsDataURL(f);
+}
+function cvRemovePhoto(){cvState.photo='';const i=document.getElementById('cvPhoto');if(i)i.value='';updateCVPreview();}
+function cvRowTools(cls){
+  return '<div class="cv-rowtools"><button class="btn btn-ghost" onclick="cvMoveRow(this,-1)">↑ Up</button><button class="btn btn-ghost" onclick="cvMoveRow(this,1)">↓ Down</button><button class="btn btn-ghost" onclick="this.closest(\'.'+cls+'\').remove();updateCVPreview()">Remove</button></div>';
+}
+function cvMoveRow(btn,dir){
+  const row=btn.closest('.cv-rowbox');if(!row||!row.parentNode)return;
+  const sib=dir<0?row.previousElementSibling:row.nextElementSibling;
+  if(!sib)return;
+  if(dir<0)row.parentNode.insertBefore(row,sib);else row.parentNode.insertBefore(sib,row);
+  updateCVPreview();
+}
+function cvBox(cls,html){
+  const div=document.createElement('div');div.className=cls+' cv-rowbox';div.innerHTML=html;return div;
+}
+function addCvExp(role,company,start,end,desc,location){
+  const div=cvBox('cv-exp-row','<div class="row"><div><label>Job title</label><input type="text" class="cv-exp-role" value="'+cvEsc(role||'')+'" placeholder="e.g. Backend Developer"></div><div><label>Company</label><input type="text" class="cv-exp-company" value="'+cvEsc(company||'')+'" placeholder="e.g. ABC Company"></div></div><div class="row3"><div><label>Start</label><input type="text" class="cv-exp-start" value="'+cvEsc(start||'')+'" placeholder="2020"></div><div><label>End</label><input type="text" class="cv-exp-end" value="'+cvEsc(end||'')+'" placeholder="2024 / Present"></div><div><label>Location</label><input type="text" class="cv-exp-loc" value="'+cvEsc(location||'')+'" placeholder="City"></div></div><label>Achievements (one per line)</label><textarea class="cv-exp-desc" style="min-height:70px" placeholder="Built APIs used by 10,000 customers&#10;Cut page load time by 40%">'+cvEsc(desc||'')+'</textarea>'+cvRowTools('cv-exp-row'));
   document.getElementById('cvExpRows').appendChild(div);
 }
-function addCvEdu(degree,school,year){
-  const div=document.createElement('div');div.className='cv-edu-row';
-  div.style.cssText='border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px';
-  div.innerHTML='<div class="row3"><div><label>Degree</label><input type="text" class="cv-edu-degree" value="'+cvEsc(degree||'')+'" placeholder="e.g. BSc Computer Science"></div><div><label>School / University</label><input type="text" class="cv-edu-school" value="'+cvEsc(school||'')+'" placeholder="e.g. Punjab University"></div><div><label>Year</label><input type="text" class="cv-edu-year" value="'+cvEsc(year||'')+'" placeholder="2019"></div></div><div class="btnrow"><button class="btn btn-ghost" onclick="this.closest(\'.cv-edu-row\').remove();updateCVPreview()">Remove</button></div>';
+function addCvEdu(degree,school,year,desc){
+  const div=cvBox('cv-edu-row','<div class="row"><div><label>Degree</label><input type="text" class="cv-edu-degree" value="'+cvEsc(degree||'')+'" placeholder="e.g. BSc Computer Science"></div><div><label>School / University</label><input type="text" class="cv-edu-school" value="'+cvEsc(school||'')+'" placeholder="e.g. Punjab University"></div></div><div class="row"><div><label>Year</label><input type="text" class="cv-edu-year" value="'+cvEsc(year||'')+'" placeholder="2019"></div><div><label>Grade / notes</label><input type="text" class="cv-edu-desc" value="'+cvEsc(desc||'')+'" placeholder="e.g. CGPA 3.6"></div></div>'+cvRowTools('cv-edu-row'));
   document.getElementById('cvEduRows').appendChild(div);
 }
-function cvVal(id){const el=document.getElementById(id);return el?el.value.trim():''}
+function cvLevelOptions(sel){
+  const labels=['','Basic','Beginner','Intermediate','Advanced','Expert'];
+  let h='';for(let i=1;i<=5;i++)h+='<option value="'+i+'"'+(String(sel||4)===String(i)?' selected':'')+'>'+labels[i]+'</option>';
+  return h;
+}
+function addCvSkill(name,level){
+  const div=cvBox('cv-skill-row','<div class="row"><div><label>Skill</label><input type="text" class="cv-skill-name" value="'+cvEsc(name||'')+'" placeholder="e.g. Python"></div><div><label>Level</label><select class="cv-skill-level">'+cvLevelOptions(level)+'</select></div></div>'+cvRowTools('cv-skill-row'));
+  document.getElementById('cvSkillRows').appendChild(div);
+}
+function addCvLang(name,level){
+  const levels=['Native','Fluent','Professional','Intermediate','Basic'];
+  let opts='';levels.forEach(function(l){opts+='<option'+(l===(level||'Fluent')?' selected':'')+'>'+l+'</option>';});
+  const div=cvBox('cv-lang-row','<div class="row"><div><label>Language</label><input type="text" class="cv-lang-name" value="'+cvEsc(name||'')+'" placeholder="e.g. English"></div><div><label>Level</label><select class="cv-lang-level">'+opts+'</select></div></div>'+cvRowTools('cv-lang-row'));
+  document.getElementById('cvLangRows').appendChild(div);
+}
+function addCvCert(name,issuer,year){
+  const div=cvBox('cv-cert-row','<div class="row3"><div><label>Certificate</label><input type="text" class="cv-cert-name" value="'+cvEsc(name||'')+'" placeholder="e.g. AWS Certified"></div><div><label>Issuer</label><input type="text" class="cv-cert-issuer" value="'+cvEsc(issuer||'')+'" placeholder="e.g. Amazon"></div><div><label>Year</label><input type="text" class="cv-cert-year" value="'+cvEsc(year||'')+'" placeholder="2023"></div></div>'+cvRowTools('cv-cert-row'));
+  document.getElementById('cvCertRows').appendChild(div);
+}
+function addCvProj(name,link,desc){
+  const div=cvBox('cv-proj-row','<div class="row"><div><label>Project</label><input type="text" class="cv-proj-name" value="'+cvEsc(name||'')+'" placeholder="e.g. Online Store"></div><div><label>Link</label><input type="text" class="cv-proj-link" value="'+cvEsc(link||'')+'" placeholder="github.com/you/project"></div></div><label>Description</label><input type="text" class="cv-proj-desc" value="'+cvEsc(desc||'')+'" placeholder="What it does and your role">'+cvRowTools('cv-proj-row'));
+  document.getElementById('cvProjRows').appendChild(div);
+}
+function cvRows(cls,fields){
+  const out=[];
+  document.querySelectorAll('.'+cls).forEach(function(r){
+    const o={};let any=false;
+    fields.forEach(function(f){const el=r.querySelector('.'+f[1]);o[f[0]]=el?String(el.value||'').trim():'';if(o[f[0]])any=true;});
+    if(any)out.push(o);
+  });
+  return out;
+}
+function collectCV(){
+  return {
+    template:cvState.template,color:cvState.color,photo:cvState.photo,
+    name:cvVal('cvName'),title:cvVal('cvTitle'),email:cvVal('cvEmail'),phone:cvVal('cvPhone'),
+    location:cvVal('cvLocation'),website:cvVal('cvWebsite'),linkedin:cvVal('cvLinkedin'),summary:cvVal('cvSummary'),
+    experience:cvRows('cv-exp-row',[['role','cv-exp-role'],['company','cv-exp-company'],['start','cv-exp-start'],['end','cv-exp-end'],['desc','cv-exp-desc'],['location','cv-exp-loc']]),
+    education:cvRows('cv-edu-row',[['degree','cv-edu-degree'],['school','cv-edu-school'],['year','cv-edu-year'],['desc','cv-edu-desc']]),
+    skills:cvRows('cv-skill-row',[['name','cv-skill-name'],['level','cv-skill-level']]),
+    languages:cvRows('cv-lang-row',[['name','cv-lang-name'],['level','cv-lang-level']]),
+    certifications:cvRows('cv-cert-row',[['name','cv-cert-name'],['issuer','cv-cert-issuer'],['year','cv-cert-year']]),
+    projects:cvRows('cv-proj-row',[['name','cv-proj-name'],['link','cv-proj-link'],['desc','cv-proj-desc']])
+  };
+}
+function cvBullets(desc){
+  const lines=String(desc||'').split(/\n|;/).map(function(s){return s.replace(/^[-•]\s*/,'').trim();}).filter(Boolean);
+  if(!lines.length)return '';
+  if(lines.length===1)return '<div style="color:#3d4756;margin-top:3px">'+cvEsc(lines[0])+'</div>';
+  return '<ul class="cv-bullets">'+lines.map(function(l){return '<li>'+cvEsc(l)+'</li>';}).join('')+'</ul>';
+}
+function cvContactItems(d,icons){
+  const items=[];
+  if(d.email)items.push((icons?'✉ ':'')+d.email);
+  if(d.phone)items.push((icons?'☎ ':'')+d.phone);
+  if(d.location)items.push((icons?'⌖ ':'')+d.location);
+  if(d.website)items.push((icons?'🌐 ':'')+d.website);
+  if(d.linkedin)items.push((icons?'in ':'')+d.linkedin);
+  return items;
+}
+function cvExpHtml(d,c){
+  if(!d.experience.length)return '<p style="color:#8a93a3">Add your work experience.</p>';
+  return d.experience.map(function(e){
+    const dates=[e.start,e.end].filter(Boolean).join(' – ');
+    return '<div class="cv-job"><div class="cv-job-top"><div><span class="cv-job-role">'+cvEsc(e.role||'Job Title')+'</span>'+(e.company?' <span class="cv-job-co" style="color:'+c+'">· '+cvEsc(e.company)+'</span>':'')+(e.location?'<div style="color:#697386;font-size:12px">'+cvEsc(e.location)+'</div>':'')+'</div>'+(dates?'<div class="cv-dates" style="color:'+c+'">'+cvEsc(dates)+'</div>':'')+'</div>'+cvBullets(e.desc)+'</div>';
+  }).join('');
+}
+function cvEduHtml(d,c){
+  if(!d.education.length)return '<p style="color:#8a93a3">Add your education.</p>';
+  return d.education.map(function(e){
+    return '<div class="cv-job" style="margin-bottom:11px"><div class="cv-job-top"><div><span class="cv-job-role" style="font-size:14px">'+cvEsc(e.degree||'Degree')+'</span>'+(e.school?'<div style="color:#697386">'+cvEsc(e.school)+(e.desc?' · '+cvEsc(e.desc):'')+'</div>':'')+'</div>'+(e.year?'<div class="cv-dates" style="color:'+c+'">'+cvEsc(e.year)+'</div>':'')+'</div></div>';
+  }).join('');
+}
+function cvExtraHtml(d,c,headingStyle){
+  let h='';
+  if(d.certifications.length)h+='<div class="cv-h" style="'+headingStyle+'">Certifications</div>'+d.certifications.map(function(x){return '<div style="margin-bottom:7px"><b>'+cvEsc(x.name)+'</b>'+(x.issuer?' — '+cvEsc(x.issuer):'')+(x.year?' <span style="color:'+c+';font-weight:800">'+cvEsc(x.year)+'</span>':'')+'</div>';}).join('');
+  if(d.projects.length)h+='<div class="cv-h" style="'+headingStyle+'">Projects</div>'+d.projects.map(function(x){return '<div style="margin-bottom:9px"><b>'+cvEsc(x.name)+'</b>'+(x.link?' <span style="color:'+c+'">'+cvEsc(x.link)+'</span>':'')+(x.desc?'<div style="color:#3d4756">'+cvEsc(x.desc)+'</div>':'')+'</div>';}).join('');
+  return h;
+}
+function cvSkillBars(d,barColor,textColor){
+  if(!d.skills.length)return '<p style="opacity:.75">Add your skills.</p>';
+  return d.skills.map(function(s){
+    const pct=Math.max(10,Math.min(100,(parseInt(s.level,10)||4)*20));
+    return '<div style="color:'+textColor+'"><div style="display:flex;justify-content:space-between"><b>'+cvEsc(s.name)+'</b></div><div class="cv-skillbar"><i style="width:'+pct+'%;background:'+barColor+'"></i></div></div>';
+  }).join('');
+}
+function cvLangHtml(d){
+  if(!d.languages.length)return '';
+  return d.languages.map(function(l){return '<div style="display:flex;justify-content:space-between;margin-bottom:5px"><b>'+cvEsc(l.name)+'</b><span style="opacity:.85">'+cvEsc(l.level)+'</span></div>';}).join('');
+}
+function cvRenderModern(d){
+  const c=d.color;
+  const sideH='color:#fff;border-bottom:2px solid rgba(255,255,255,.45);padding-bottom:6px';
+  return '<div class="cv-doc" style="display:flex">'
+    +'<aside style="width:262px;flex:0 0 262px;background:'+c+';color:#fff;padding:38px 28px;box-sizing:border-box">'
+    +(d.photo?'<img class="cv-photo" src="'+d.photo+'" style="width:132px;height:132px;border:4px solid rgba(255,255,255,.7);display:block;margin:0 auto 22px">':'<div style="width:104px;height:104px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font-size:38px;font-weight:900;margin:0 auto 22px">'+cvEsc((d.name||'Y').trim().charAt(0).toUpperCase())+'</div>')
+    +'<div class="cv-h" style="'+sideH+';margin-top:0">Contact</div><div class="cv-contact">'+cvContactItems(d,true).map(function(x){return '<div>'+cvEsc(x)+'</div>';}).join('')+'</div>'
+    +'<div class="cv-h" style="'+sideH+'">Skills</div>'+cvSkillBars(d,'#ffffff','#ffffff')
+    +(d.languages.length?'<div class="cv-h" style="'+sideH+'">Languages</div>'+cvLangHtml(d):'')
+    +'</aside>'
+    +'<main style="flex:1;padding:42px 42px 36px;box-sizing:border-box">'
+    +'<h1 style="font-size:38px;line-height:1.05;letter-spacing:-.02em">'+cvEsc(d.name||'Your Name')+'</h1>'
+    +'<div style="font-size:17px;font-weight:900;color:'+c+';margin-top:6px;text-transform:uppercase;letter-spacing:.08em">'+cvEsc(d.title||'Job Title')+'</div>'
+    +'<div class="cv-h" style="color:'+c+';border-bottom:2px solid '+c+';padding-bottom:6px">Profile</div><p style="margin:0;color:#3d4756">'+cvEsc(d.summary||'Write a short professional summary.')+'</p>'
+    +'<div class="cv-h" style="color:'+c+';border-bottom:2px solid '+c+';padding-bottom:6px">Work Experience</div>'+cvExpHtml(d,c)
+    +'<div class="cv-h" style="color:'+c+';border-bottom:2px solid '+c+';padding-bottom:6px">Education</div>'+cvEduHtml(d,c)
+    +cvExtraHtml(d,c,'color:'+c+';border-bottom:2px solid '+c+';padding-bottom:6px')
+    +'</main></div>';
+}
+function cvRenderClassic(d){
+  const c=d.color;
+  const H='color:'+c+';border-bottom:1.5px solid '+c+';padding-bottom:5px;text-align:left';
+  return '<div class="cv-doc" style="padding:52px 64px;box-sizing:border-box;font-family:Georgia,serif">'
+    +(d.photo?'<img class="cv-photo" src="'+d.photo+'" style="width:104px;height:104px;display:block;margin:0 auto 14px;border:3px solid '+c+'">':'')
+    +'<h1 style="text-align:center;font-size:36px;letter-spacing:.01em">'+cvEsc(d.name||'Your Name')+'</h1>'
+    +'<div style="text-align:center;font-size:16px;color:'+c+';font-weight:700;margin-top:5px">'+cvEsc(d.title||'Job Title')+'</div>'
+    +'<div style="text-align:center;color:#5b6575;font-size:12.5px;margin-top:8px">'+cvContactItems(d,false).map(cvEsc).join(' &nbsp;|&nbsp; ')+'</div>'
+    +'<div style="border-bottom:3px double '+c+';margin:20px 0 4px"></div>'
+    +'<div class="cv-h" style="'+H+'">Professional Summary</div><p style="margin:0;color:#333">'+cvEsc(d.summary||'Write a short professional summary.')+'</p>'
+    +'<div class="cv-h" style="'+H+'">Work Experience</div>'+cvExpHtml(d,c)
+    +'<div class="cv-h" style="'+H+'">Education</div>'+cvEduHtml(d,c)
+    +(d.skills.length?'<div class="cv-h" style="'+H+'">Skills</div><p style="margin:0">'+d.skills.map(function(s){return cvEsc(s.name);}).join(' &nbsp;•&nbsp; ')+'</p>':'')
+    +(d.languages.length?'<div class="cv-h" style="'+H+'">Languages</div>'+cvLangHtml(d):'')
+    +cvExtraHtml(d,c,H)
+    +'</div>';
+}
+function cvRenderMinimal(d){
+  const c='#111827';
+  const H='color:#111;border-bottom:1px solid #111;padding-bottom:4px';
+  return '<div class="cv-doc" style="padding:48px 56px;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif">'
+    +'<h1 style="font-size:30px">'+cvEsc(d.name||'Your Name')+'</h1>'
+    +'<div style="font-size:15px;font-weight:700;margin-top:3px">'+cvEsc(d.title||'Job Title')+'</div>'
+    +'<div style="color:#444;font-size:12.5px;margin-top:6px">'+cvContactItems(d,false).map(cvEsc).join(' | ')+'</div>'
+    +'<div class="cv-h" style="'+H+'">Summary</div><p style="margin:0">'+cvEsc(d.summary||'Write a short professional summary.')+'</p>'
+    +'<div class="cv-h" style="'+H+'">Experience</div>'+cvExpHtml(d,c)
+    +'<div class="cv-h" style="'+H+'">Education</div>'+cvEduHtml(d,c)
+    +(d.skills.length?'<div class="cv-h" style="'+H+'">Skills</div><p style="margin:0">'+d.skills.map(function(s){return cvEsc(s.name);}).join(', ')+'</p>':'')
+    +(d.languages.length?'<div class="cv-h" style="'+H+'">Languages</div><p style="margin:0">'+d.languages.map(function(l){return cvEsc(l.name)+' ('+cvEsc(l.level)+')';}).join(', ')+'</p>':'')
+    +cvExtraHtml(d,c,H)
+    +'</div>';
+}
+function cvRenderCreative(d){
+  const c=d.color;
+  const H='color:'+c+';display:flex;align-items:center;gap:10px';
+  return '<div class="cv-doc">'
+    +'<header style="background:linear-gradient(120deg,'+c+',#111827);color:#fff;padding:40px 48px;display:flex;justify-content:space-between;align-items:center;gap:24px">'
+    +'<div><h1 style="font-size:40px;line-height:1.05">'+cvEsc(d.name||'Your Name')+'</h1><div style="font-size:17px;font-weight:800;margin-top:7px;opacity:.92">'+cvEsc(d.title||'Job Title')+'</div><div class="cv-contact" style="margin-top:12px;font-size:12.5px">'+cvContactItems(d,true).map(function(x){return '<div>'+cvEsc(x)+'</div>';}).join('')+'</div></div>'
+    +(d.photo?'<img class="cv-photo" src="'+d.photo+'" style="width:138px;height:138px;border:5px solid rgba(255,255,255,.75);flex:0 0 138px">':'')
+    +'</header>'
+    +'<main style="padding:30px 48px 38px;box-sizing:border-box">'
+    +'<div class="cv-h" style="'+H+';margin-top:0">About Me</div><p style="margin:0;color:#3d4756;font-size:14.5px">'+cvEsc(d.summary||'Write a short professional summary.')+'</p>'
+    +(d.skills.length?'<div class="cv-h" style="'+H+'">Skills</div><div>'+d.skills.map(function(s){return '<span class="cv-pill" style="background:'+c+'">'+cvEsc(s.name)+'</span>';}).join('')+'</div>':'')
+    +'<div class="cv-h" style="'+H+'">Experience</div><div style="border-left:3px solid '+c+';padding-left:20px">'+cvExpHtml(d,c)+'</div>'
+    +'<div class="cv-h" style="'+H+'">Education</div>'+cvEduHtml(d,c)
+    +(d.languages.length?'<div class="cv-h" style="'+H+'">Languages</div>'+cvLangHtml(d):'')
+    +cvExtraHtml(d,c,H)
+    +'</main></div>';
+}
+function cvFitPreview(){
+  const wrap=document.getElementById('cvPreviewWrap'),prev=document.getElementById('cvPreview');
+  if(!wrap||!prev||!wrap.clientWidth)return;
+  const avail=wrap.clientWidth-28;
+  const scale=Math.min(1,avail/794);
+  prev.style.transform='scale('+scale+')';
+  wrap.style.height=Math.ceil(1123*scale+28)+'px';
+}
+function cvAutosave(d){
+  try{
+    clearTimeout(cvSaveTimer);
+    cvSaveTimer=setTimeout(function(){try{localStorage.setItem('toolzap-cv-v2',JSON.stringify(d));}catch(e){}},350);
+  }catch(e){}
+}
 function updateCVPreview(){
-  const name=cvVal('cvName')||'Your Name',title=cvVal('cvTitle')||'Job Title';
-  const contact=[cvVal('cvEmail'),cvVal('cvPhone'),cvVal('cvLocation')].filter(Boolean).join('  ·  ');
-  let expHtml='';
-  document.querySelectorAll('.cv-exp-row').forEach(r=>{
-    const role=r.querySelector('.cv-exp-role').value.trim(),co=r.querySelector('.cv-exp-company').value.trim();
-    const st=r.querySelector('.cv-exp-start').value.trim(),en=r.querySelector('.cv-exp-end').value.trim();
-    const ds=r.querySelector('.cv-exp-desc').value.trim();
-    if(!role&&!co)return;
-    expHtml+='<div style="margin-bottom:12px"><b>'+cvEsc(role||'Job Title')+'</b>'+(co?' — '+cvEsc(co):'')+'<span style="float:right;color:#555;font-size:13px">'+cvEsc(st+(st&&en?' – ':'')+en)+'</span>'+(ds?'<div style="color:#444;font-size:14px">'+cvEsc(ds)+'</div>':'')+'</div>';
-  });
-  let eduHtml='';
-  document.querySelectorAll('.cv-edu-row').forEach(r=>{
-    const dg=r.querySelector('.cv-edu-degree').value.trim(),sc=r.querySelector('.cv-edu-school').value.trim(),yr=r.querySelector('.cv-edu-year').value.trim();
-    if(!dg&&!sc)return;
-    eduHtml+='<div style="margin-bottom:8px"><b>'+cvEsc(dg||'Degree')+'</b>'+(sc?' — '+cvEsc(sc):'')+'<span style="float:right;color:#555;font-size:13px">'+cvEsc(yr)+'</span></div>';
-  });
-  const skills=cvVal('cvSkills').split(',').map(s=>s.trim()).filter(Boolean);
-  const skillsHtml=skills.length?skills.map(s=>'<span class="cv-chip">'+cvEsc(s)+'</span>').join(''):'<span style="color:#777;font-size:14px">Add your skills above.</span>';
-  document.getElementById('cvPreview').innerHTML=
-    '<div style="text-align:center;border-bottom:2px solid #0E7569;padding-bottom:14px;margin-bottom:6px">'
-    +'<div style="font-family:Fraunces,serif;font-size:30px;font-weight:900;line-height:1.1">'+cvEsc(name)+'</div>'
-    +'<div style="font-size:16px;font-weight:700;color:#0E7569">'+cvEsc(title)+'</div>'
-    +(contact?'<div style="font-size:13px;color:#555;margin-top:4px">'+cvEsc(contact)+'</div>':'')+'</div>'
-    +'<div class="cv-sec">Summary</div><p style="margin:6px 0;font-size:14px">'+cvEsc(cvVal('cvSummary')||'Write a short professional summary about yourself.')+'</p>'
-    +'<div class="cv-sec">Experience</div>'+(expHtml||'<p style="color:#777;font-size:14px">Add your work experience above.</p>')
-    +'<div class="cv-sec">Education</div>'+(eduHtml||'<p style="color:#777;font-size:14px">Add your education above.</p>')
-    +'<div class="cv-sec">Skills</div><div>'+skillsHtml+'</div>';
+  const prev=document.getElementById('cvPreview');if(!prev)return;
+  const d=collectCV();
+  prev.innerHTML=d.template==='classic'?cvRenderClassic(d):d.template==='minimal'?cvRenderMinimal(d):d.template==='creative'?cvRenderCreative(d):cvRenderModern(d);
+  cvFitPreview();
+  cvAutosave(d);
 }
 function printCV(){
+  updateCVPreview();
   document.body.classList.add('cv-print');
-  toast('In the print dialog, choose “Save as PDF”.');
+  toast('In the print dialog, choose “Save as PDF”, A4, margins None.');
   window.print();
 }
-function cvSample(){
-  document.getElementById('cvName').value='Ahmed Khan';
-  document.getElementById('cvTitle').value='Software Engineer';
-  document.getElementById('cvEmail').value='ahmed@example.com';
-  document.getElementById('cvPhone').value='+92 300 1234567';
-  document.getElementById('cvLocation').value='Lahore, Pakistan';
-  document.getElementById('cvSummary').value='Software Engineer with 5 years of experience building web applications with Python and Django.';
-  document.getElementById('cvSkills').value='Python, Django, SQL, AWS';
+function cvDownloadWord(){
+  const d=collectCV();
+  const css=document.querySelector('style')?document.querySelector('style').innerHTML:'';
+  const html='<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><style>'+css+'@page{size:A4;margin:0}body{margin:0}</style></head><body>'+document.getElementById('cvPreview').innerHTML+'</body></html>';
+  const blob=new Blob(['\ufeff',html],{type:'application/msword'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download=((d.name||'CV').replace(/[^\w -]+/g,'').trim()||'CV')+'-CV.doc';
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+  toast('Word file downloaded.');
+}
+function cvApplyData(d){
+  const set=function(id,v){const el=document.getElementById(id);if(el)el.value=v||'';};
+  cvState.template=d.template||'modern';cvState.color=d.color||'#0E7569';cvState.photo=d.photo||'';
+  set('cvName',d.name);set('cvTitle',d.title);set('cvEmail',d.email);set('cvPhone',d.phone);
+  set('cvLocation',d.location);set('cvWebsite',d.website);set('cvLinkedin',d.linkedin);set('cvSummary',d.summary);
   document.getElementById('cvExpRows').innerHTML='';
-  addCvExp('Backend Developer','ABC Company','2020','2024','Built APIs with Python and Django.');
+  (d.experience&&d.experience.length?d.experience:[{}]).forEach(function(e){addCvExp(e.role,e.company,e.start,e.end,e.desc,e.location);});
   document.getElementById('cvEduRows').innerHTML='';
-  addCvEdu('BSc Computer Science','','2019');
+  (d.education&&d.education.length?d.education:[{}]).forEach(function(e){addCvEdu(e.degree,e.school,e.year,e.desc);});
+  document.getElementById('cvSkillRows').innerHTML='';
+  (d.skills&&d.skills.length?d.skills:[{}]).forEach(function(s){addCvSkill(typeof s==='string'?s:s.name,typeof s==='string'?4:s.level);});
+  document.getElementById('cvLangRows').innerHTML='';
+  (d.languages||[]).forEach(function(l){addCvLang(l.name,l.level);});
+  document.getElementById('cvCertRows').innerHTML='';
+  (d.certifications||[]).forEach(function(x){addCvCert(x.name,x.issuer,x.year);});
+  document.getElementById('cvProjRows').innerHTML='';
+  (d.projects||[]).forEach(function(x){addCvProj(x.name,x.link,x.desc);});
+  document.querySelectorAll('.cv-tpl-btn').forEach(function(b){b.classList.toggle('active',b.dataset&&b.dataset.tpl===cvState.template);});
   updateCVPreview();
+}
+function cvSample(silent){
+  cvApplyData({template:cvState.template,color:cvState.color,photo:cvState.photo,
+    name:'Ahmed Khan',title:'Software Engineer',email:'ahmed.khan@example.com',phone:'+92 300 1234567',
+    location:'Lahore, Pakistan',website:'ahmedkhan.dev',linkedin:'linkedin.com/in/ahmedkhan',
+    summary:'Software Engineer with 5 years of experience building fast, reliable web applications with Python and Django. Known for clean code, clear communication and shipping on time.',
+    experience:[
+      {role:'Senior Backend Developer',company:'ABC Technologies',start:'2022',end:'Present',location:'Lahore',desc:'Lead developer for APIs serving 50,000 monthly users\nCut average response time by 45% with caching and query tuning\nMentor a team of 3 junior developers'},
+      {role:'Backend Developer',company:'XYZ Solutions',start:'2020',end:'2022',location:'Karachi',desc:'Built REST APIs with Python, Django and PostgreSQL\nAutomated reporting, saving the team 6 hours every week'}],
+    education:[{degree:'BSc Computer Science',school:'Punjab University',year:'2019',desc:'CGPA 3.6'}],
+    skills:[{name:'Python',level:5},{name:'Django',level:5},{name:'SQL',level:4},{name:'AWS',level:4},{name:'JavaScript',level:3},{name:'Docker',level:3}],
+    languages:[{name:'English',level:'Fluent'},{name:'Urdu',level:'Native'}],
+    certifications:[{name:'AWS Certified Developer',issuer:'Amazon',year:'2023'}],
+    projects:[{name:'Online Store Platform',link:'github.com/ahmed/store',desc:'E-commerce backend with payments and order tracking.'}]});
+  if(!silent)toast('Sample CV loaded — edit anything.');
+}
+function cvClear(){
+  try{localStorage.removeItem('toolzap-cv-v2');}catch(e){}
+  cvApplyData({template:cvState.template,color:cvState.color,photo:'',name:'',title:'',email:'',phone:'',location:'',website:'',linkedin:'',summary:'',experience:[{}],education:[{}],skills:[{}],languages:[],certifications:[],projects:[]});
+  toast('Cleared. Start fresh!');
 }
 /* Prompt parser — 100% client-side, no AI service, no network calls. */
 function parseCVPrompt(raw){
   const text=(raw||'').replace(/\s+/g,' ').trim();
-  const d={name:'',title:'',email:'',phone:'',location:'',summary:'',years:'',experience:[],education:[],skills:[]};
+  const d={name:'',title:'',email:'',phone:'',location:'',summary:'',years:'',experience:[],education:[],skills:[],languages:[]};
   if(!text)return d;
   const low=text.toLowerCase();
   const em=text.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i);if(em)d.email=em[0];
@@ -777,6 +1071,9 @@ function parseCVPrompt(raw){
   if(sm2)sm2[1].split(/,|\band\b|;/).forEach(function(s){s=s.trim();if(s.length>1&&s.length<30)skillSet.add(s);});
   for(const s of CV_SKILLS){if(low.includes(s))skillSet.add(s);}
   d.skills=Array.from(skillSet).slice(0,12);
+  ['English','Urdu','Arabic','Hindi','Spanish','French','German','Punjabi'].forEach(function(l){
+    if(low.indexOf(l.toLowerCase())!==-1&&d.skills.indexOf(l.toLowerCase())===-1)d.languages.push({name:l,level:'Fluent'});
+  });
   const expRe=/(?:worked at|work at|employed at|at)\s+([A-Z][\w&.'-]{1,30}(?:\s+[\w&.'-]{1,20}){0,3}?)\s*(?:from\s+)?(\d{4})\s*(?:-|–|—|to)\s*(\d{4}|present|now|current)?\s*(?:as\s+([^,.;]{2,50}))?/gi;
   let em2;
   while((em2=expRe.exec(text))!==null){
@@ -793,13 +1090,9 @@ function parseCVPrompt(raw){
   };
   const degRe1=new RegExp('\\b('+DEG+')(?:\\s+(?:in\\s+|of\\s+)?([A-Za-z][A-Za-z &]{1,38}?))?\\s*,?\\s*(\\d{4})','gi');
   let dg;
-  while((dg=degRe1.exec(text))!==null){
-    addEdu(dg[1].replace(/\s+/g,' ').trim(),(dg[2]||'').trim(),dg[3]||'');
-  }
+  while((dg=degRe1.exec(text))!==null){addEdu(dg[1].replace(/\s+/g,' ').trim(),(dg[2]||'').trim(),dg[3]||'');}
   const degRe2=new RegExp('\\b('+DEG+')(?:\\s+(?:in\\s+|of\\s+)?)('+CV_FIELDS.join('|')+')','gi');
-  while((dg=degRe2.exec(text))!==null){
-    addEdu(dg[1].replace(/\s+/g,' ').trim(),dg[2].trim(),'');
-  }
+  while((dg=degRe2.exec(text))!==null){addEdu(dg[1].replace(/\s+/g,' ').trim(),dg[2].trim(),'');}
   const parts=[];
   if(d.title)parts.push(d.title+(d.years?(' with '+d.years+' years of experience'):''));
   if(d.skills.length)parts.push('Skilled in '+d.skills.slice(0,5).join(', '));
@@ -809,16 +1102,15 @@ function parseCVPrompt(raw){
   return d;
 }
 function fillCVForm(d){
-  const set=function(id,v){const el=document.getElementById(id);if(el&&v)el.value=v;};
-  set('cvName',d.name);set('cvTitle',d.title);set('cvEmail',d.email);set('cvPhone',d.phone);set('cvLocation',d.location);set('cvSummary',d.summary);
-  set('cvSkills',d.skills.join(', '));
-  const expBox=document.getElementById('cvExpRows');expBox.innerHTML='';
-  d.experience.forEach(function(e){addCvExp(e.role,e.company,e.start,e.end,e.desc);});
-  if(!d.experience.length)addCvExp();
-  const eduBox=document.getElementById('cvEduRows');eduBox.innerHTML='';
-  d.education.forEach(function(e){addCvEdu(e.degree,e.school,e.year);});
-  if(!d.education.length)addCvEdu();
-  updateCVPreview();
+  const cur=collectCV();
+  cvApplyData({template:cur.template,color:cur.color,photo:cur.photo,
+    name:d.name||cur.name,title:d.title||cur.title,email:d.email||cur.email,phone:d.phone||cur.phone,
+    location:d.location||cur.location,website:cur.website,linkedin:cur.linkedin,summary:d.summary||cur.summary,
+    experience:d.experience.length?d.experience:cur.experience,
+    education:d.education.length?d.education:cur.education,
+    skills:d.skills.length?d.skills.map(function(s){return {name:s,level:4};}):cur.skills,
+    languages:d.languages&&d.languages.length?d.languages:cur.languages,
+    certifications:cur.certifications,projects:cur.projects});
 }
 function genCVFromPrompt(){
   const txt=document.getElementById('cvPrompt').value;
