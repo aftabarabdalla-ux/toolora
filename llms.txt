@@ -1,0 +1,60 @@
+# ToolZap
+
+> ToolZap is a free collection of 39 online tools for everyday work — word counters, QR code generators, calculators, converters, PDF and image tools, a CV maker and an invoice generator. Most tools run entirely in the browser, so files and text stay on the user's device. No sign-up, no watermark, no payment.
+
+## Website
+- [ToolZap Homepage](https://toolzap.top/): All 39 free online tools in one place.
+- [About ToolZap](https://toolzap.top/about.html): About ToolZap and its creator, Aftab Ahmad.
+- [Contact](https://toolzap.top/contact.html): Contact ToolZap by email.
+- [Privacy Policy](https://toolzap.top/privacy-policy.html): How ToolZap handles data; most tools process files locally in the browser.
+
+## Text and Writing
+- [Free Word Counter Online — Count Words, Characters & Reading Time](https://toolzap.top/word-counter.html): Count words, characters, sentences and paragraphs instantly with ToolZap's free online word counter. No sign-up, 100% private — your text never leaves your browser.
+- [Character Counter Online — Count Characters, Letters & Numbers Free](https://toolzap.top/character-counter.html): Free online character counter: count characters with and without spaces, letters and numbers instantly. Set a limit and see what is left — perfect for tweets, bios and captions.
+- [Text Case Converter — UPPERCASE, lowercase, Title Case & More Online](https://toolzap.top/text-case-converter.html): Convert text to UPPERCASE, lowercase, Title Case, Sentence case, camelCase or snake_case instantly with ToolZap's free text case converter. No sign-up.
+- [HTML Encoder / Decoder Online — Encode & Decode HTML Entities Free](https://toolzap.top/html-encoder-decoder.html): Encode special characters to HTML entities or decode HTML entities back to text with ToolZap's free HTML encoder and decoder. Fast, private, no sign-up.
+- [JSON Formatter & Validator Online — Beautify and Minify JSON Free](https://toolzap.top/json-formatter.html): Format, validate and minify JSON instantly with ToolZap's free JSON formatter. Clear error messages show exactly where invalid JSON breaks — no sign-up, fully private.
+- [AI Text Humanizer — Make AI Text Sound Natural Free](https://toolzap.top/ai-text-humanizer.html): Rewrite stiff AI-style text into natural, human-sounding writing free in your browser. No sign-up, text never uploaded.
+- [Hashtag Generator — Relevant Hashtags for Instagram & TikTok Free](https://toolzap.top/hashtag-generator.html): Generate relevant hashtags from your topic or keywords with ToolZap's free hashtag generator. Copy with one tap — no sign-up, no fake trending claims.
+- [Username Generator — Creative Username Ideas Online Free](https://toolzap.top/username-generator.html): Generate creative username ideas from your name or keyword with ToolZap's free username generator. Copy your favourites — no sign-up.
+- [ToolZap Assistant — Free AI Chat Help for Online Tools](https://toolzap.top/ai-chat.html): Chat with the ToolZap Assistant free: get help choosing tools, writing, calculations and everyday questions. Runs in your browser, no sign-up.
+
+## QR Codes and Barcodes
+- [Free QR Code Generator — Create QR Codes Online & Download PNG](https://toolzap.top/qr-code-generator.html): Make a QR code for any text or link in seconds with ToolZap's free QR code generator. Choose a size and download it as a PNG — no sign-up, no watermark.
+- [WhatsApp QR Code Generator — wa.me Link QR Code Free](https://toolzap.top/whatsapp-qr-generator.html): Create a WhatsApp QR code for your number with a pre-filled message using ToolZap's free WhatsApp QR generator. Download PNG — no sign-up, no watermark.
+- [WiFi QR Code Generator — Share WiFi Without Typing Password](https://toolzap.top/wifi-qr-generator.html): Create a WiFi QR code free: guests scan and connect instantly, no password typing. Generated in your browser, password never uploaded.
+- [Barcode Generator — Create Barcodes Free Online](https://toolzap.top/barcode-generator.html): Generate CODE128, EAN, UPC and other barcodes free online and download as PNG or SVG. No sign-up.
+
+## Calculators and Converters
+- [Percentage Calculator — Percent of a Number, Increase & Decrease](https://toolzap.top/percentage-calculator.html): Free online percentage calculator: what is X% of Y, X is what percent of Y, and percentage increase or decrease — all live as you type. No sign-up.
+- [Discount Calculator — Sale Price & How Much You Save](https://toolzap.top/discount-calculator.html): Work out sale prices and savings instantly with ToolZap's free discount calculator. Enter the original price and discount percentage — see what you pay and what you save.
+- [GST / VAT Calculator Online — Add or Remove Tax (5%, 15%, 18%)](https://toolzap.top/gst-vat-calculator.html): Add or remove GST/VAT at any rate with ToolZap's free GST/VAT calculator. Saudi VAT 15% is pre-selected, with 5%, 12%, 18%, 20%, 28% and custom rates — no sign-up.
+- [Loan Calculator — Monthly Payment, Total Interest & Total Cost](https://toolzap.top/loan-calculator.html): Calculate your loan's monthly payment, total interest and total cost with ToolZap's free loan calculator. Enter the amount, interest rate and term — instant results.
+- [Profit Margin Calculator — Margin, Markup & Profit Online Free](https://toolzap.top/profit-margin-calculator.html): Calculate profit, profit margin and markup instantly with ToolZap's free profit margin calculator. Enter cost price and selling price — no sign-up.
+- [BMI Calculator — Body Mass Index with Healthy Weight Range](https://toolzap.top/bmi-calculator.html): Calculate your Body Mass Index with ToolZap's free BMI calculator. Metric and imperial units, a visual gauge, healthy weight range and how much to gain or lose.
+- [Scientific Calculator Online — Sin, Cos, Log, Powers & Roots Free](https://toolzap.top/scientific-calculator.html): Free online scientific calculator with sin, cos, tan, log, ln, powers, roots and factorial. Full keyboard support — no sign-up, works in your browser.
+- [Unit Converter Online — Length, Weight, Temperature, Area & More](https://toolzap.top/unit-converter.html): Free online unit converter for length, weight, temperature, area, volume and speed. Convert km to miles, kg to pounds, Celsius to Fahrenheit instantly — no sign-up.
+- [Currency Converter — Live Exchange Rates (USD, SAR, PKR, INR...)](https://toolzap.top/currency-converter.html): Convert currencies with live exchange rates using ToolZap's free currency converter. USD, EUR, GBP, SAR, PKR, INR, AED and more — no sign-up.
+- [Time Zone Converter — Convert Time Between Cities Online Free](https://toolzap.top/time-zone-converter.html): Convert date and time between time zones instantly. Compare Riyadh, Dubai, London, New York, Karachi, Tokyo and more with ToolZap's free time zone converter.
+
+## Education
+- [CGPA Calculator — Calculate CGPA & Percentage Online Free](https://toolzap.top/cgpa-calculator.html): Calculate your CGPA and percentage instantly with ToolZap's free CGPA calculator. Add subjects, credits and grade points on a 10-point scale — no sign-up.
+- [GPA Calculator Online — Calculate GPA by Credits & Grade Points Free](https://toolzap.top/gpa-calculator.html): Calculate your GPA instantly with ToolZap's free GPA calculator. Add subjects, credits and grade points on a 4.0 or 10-point scale — no sign-up, fully private.
+- [Marks Percentage Calculator — Obtained / Total Marks % Online Free](https://toolzap.top/marks-percentage-calculator.html): Calculate your marks percentage instantly with ToolZap's free marks percentage calculator. Add subjects with obtained and total marks — overall percentage and grade, no sign-up.
+- [Typing Speed Test — Check Your WPM & Accuracy Online Free](https://toolzap.top/typing-speed-test.html): Test your typing speed and accuracy free with ToolZap's typing speed test. Live WPM, accuracy and progress — type a paragraph and get your result instantly.
+- [Pomodoro Timer Online — 25-Minute Focus Timer Free](https://toolzap.top/pomodoro-timer.html): Stay focused with ToolZap's free Pomodoro timer: 25-minute focus sessions, 5-minute short breaks and 15-minute long breaks, with a cycle counter and sound alerts.
+
+## Images and PDF
+- [AI Image Background Remover — Remove Background Free Online](https://toolzap.top/image-background-remover.html): Remove the background from any photo free with AI in your browser and download a transparent PNG. Works on products, people and logos. No sign-up, image never uploaded.
+- [Image Compressor & Resizer Online — Shrink JPG/PNG Free](https://toolzap.top/image-compressor-resizer.html): Compress and resize JPG, PNG and WebP images online for free with ToolZap's image compressor. Choose quality and max width, download the result — no upload.
+- [Image to PDF Converter — JPG/PNG to PDF Online Free](https://toolzap.top/image-to-pdf.html): Combine JPG and PNG images into one PDF online for free with ToolZap's image to PDF converter. Each image becomes a page — no sign-up, files never leave your browser.
+- [PDF to JPG Converter — Convert PDF Pages to JPG Images Free](https://toolzap.top/pdf-to-jpg.html): Convert every PDF page into a JPG image with ToolZap's free PDF to JPG converter. Download each page separately — no sign-up, files processed in your browser.
+- [Merge PDF Online Free — Combine & Compress PDF Files](https://toolzap.top/pdf-merge-compress.html): Merge multiple PDFs into one file and compress PDFs to a smaller size with ToolZap's free PDF tools. No sign-up — your files never leave your browser.
+- [Image to Text Converter — Extract Text from Image Free OCR](https://toolzap.top/image-to-text-ocr.html): Extract text from photos, screenshots and scanned images free online with OCR in your browser. No sign-up, image stays on your device.
+- [Color Picker from Image — Get HEX & RGB Codes Free](https://toolzap.top/color-picker-from-image.html): Pick colours from any image and get HEX, RGB and HSL codes instantly, free in your browser. No sign-up, image never uploaded.
+
+## Business and Career
+- [Free Online CV Maker — Build a Professional Resume in Minutes](https://toolzap.top/cv-maker.html): Make a professional CV online for free with ToolZap's CV maker: 4 templates, colors, photo, skills and languages. Fill the form or type a prompt — live A4 preview, download PDF or Word, no sign-up.
+- [Free Invoice Generator Online — Create & Download Invoices (PDF)](https://toolzap.top/invoice-generator.html): Create a professional invoice online for free with ToolZap's invoice generator. Add business, client, items, tax and discount — live preview, print or save as PDF, no sign-up.
+- [Signature Maker Online — Draw or Type Your Signature & Download PNG](https://toolzap.top/signature-maker.html): Create your signature online for free with ToolZap's signature maker. Draw with mouse or finger, or type your name in a handwriting style — download PNG, no sign-up.
+- [Strong Password Generator Online — Free Random Passwords](https://toolzap.top/password-generator.html): Generate strong, random passwords with ToolZap's free password generator. Control the length and choose uppercase, lowercase, numbers and symbols — made securely in your browser.
