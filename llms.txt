@@ -1,9 +1,9 @@
 # ToolZap
 
-> ToolZap is a free collection of 39 online tools for everyday work — word counters, QR code generators, calculators, converters, PDF and image tools, a CV maker and an invoice generator. Most tools run entirely in the browser, so files and text stay on the user's device. No sign-up, no watermark, no payment.
+> ToolZap is a free collection of 40 online tools for everyday work — word counters, QR code generators, calculators, converters, PDF and image tools, a CV maker and an invoice generator. Most tools run entirely in the browser, so files and text stay on the user's device. No sign-up, no watermark, no payment.
 
 ## Website
-- [ToolZap Homepage](https://toolzap.top/): All 39 free online tools in one place.
+- [ToolZap Homepage](https://toolzap.top/): All 40 free online tools in one place.
 - [About ToolZap](https://toolzap.top/about.html): About ToolZap and its creator, Aftab Ahmad.
 - [Contact](https://toolzap.top/contact.html): Contact ToolZap by email.
 - [Privacy Policy](https://toolzap.top/privacy-policy.html): How ToolZap handles data; most tools process files locally in the browser.
@@ -55,6 +55,7 @@
 
 ## Business and Career
 - [Free Online CV Maker — Build a Professional Resume in Minutes](https://toolzap.top/cv-maker.html): Make a professional CV online for free with ToolZap's CV maker: 4 templates, colors, photo, skills and languages. Fill the form or type a prompt — live A4 preview, download PDF or Word, no sign-up.
+- [Card Maker](https://toolzap.top/card-maker.html): Create free birthday, wedding and anniversary cards with designs, fonts and photo, download as PNG or share on WhatsApp.
 - [Free Invoice Generator Online — Create & Download Invoices (PDF)](https://toolzap.top/invoice-generator.html): Create a professional invoice online for free with ToolZap's invoice generator. Add business, client, items, tax and discount — live preview, print or save as PDF, no sign-up.
 - [Signature Maker Online — Draw or Type Your Signature & Download PNG](https://toolzap.top/signature-maker.html): Create your signature online for free with ToolZap's signature maker. Draw with mouse or finger, or type your name in a handwriting style — download PNG, no sign-up.
 - [Strong Password Generator Online — Free Random Passwords](https://toolzap.top/password-generator.html): Generate strong, random passwords with ToolZap's free password generator. Control the length and choose uppercase, lowercase, numbers and symbols — made securely in your browser.
