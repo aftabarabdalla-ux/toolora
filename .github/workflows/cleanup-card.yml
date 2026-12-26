@@ -1,0 +1,28 @@
+name: Cleanup Card Maker wording (one-off)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import re,os
+          s=open('card-maker.html',encoding='utf-8').read()
+          s,n1=re.subn(r'New Tool Preview','New Tool',s,flags=re.I)
+          s,n2=re.subn(r'Card Maker preview build','ToolZap Card Maker - free birthday, wedding and anniversary cards',s,flags=re.I)
+          print('badge',n1,'footer',n2)
+          assert n1>=1 and n2>=1
+          for i,l in enumerate(s.split('\n'),1):
+              if 'preview' in l.lower(): print('REMAINING',i,l.strip()[:200])
+          open('card-maker.html','w',encoding='utf-8').write(s)
+          os.remove('.github/workflows/cleanup-card.yml')
+          print('DONE')
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -m "Remove preview wording from Card Maker" && git push
